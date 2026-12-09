@@ -41,7 +41,10 @@ MAX_NEW_IMAGES = int(os.environ.get("MAX_NEW_IMAGES", "400"))   # per run; backl
 IMAGE_GAP_S = float(os.environ.get("IMAGE_GAP_S", "2"))         # static CDN images; pages stay at 5 s
 STATE_TIMEOUT_S = int(os.environ.get("STATE_TIMEOUT_S", str(25 * 60)))
 
-WAF_STATES = {"MA", "MO", "OH", "OK"}   # served bot-checks to plain fetches before
+# States you want skipped in CI (e.g. WAF_STATES="MA MO" in the workflow env). Empty by default:
+# the first probe showed MA/MO/OH/OK reachable from the runner, and a refused state is skipped
+# automatically anyway (HTTP 403 / bot-check page -> logged, old data kept).
+WAF_STATES = set(os.environ.get("WAF_STATES", "").upper().split())
 
 # Listing page per state (used by `probe`, and to tell "direct game link" from "listing link").
 STATE_URLS = {
@@ -98,6 +101,25 @@ def load_json(path, default):
 
 
 # ───────────────────────── PROBE ─────────────────────────
+def probe_browser(url):
+    """Open the page once in a normal headless browser (same honest User-Agent, no stealth).
+    Some sites refuse bare `requests` (403/404) but serve a real browser. Returns
+    'PASS' / 'BLOCKED <status>' / 'ERROR ...'. Never tries to get around a refusal."""
+    try:
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as pw:
+            b = pw.chromium.launch(headless=True, args=["--no-sandbox"])
+            pg = b.new_context(user_agent=lf.USER_AGENT, locale="en-US").new_page()
+            time.sleep(lf.RATE_LIMIT_S)
+            resp = pg.goto(url, wait_until="domcontentloaded", timeout=45000)
+            status = resp.status if resp else 0
+            html = pg.content().lower()
+            b.close()
+        if status in (403, 429, 503) or (len(html) < 80000 and any(m in html for m in lf.BLOCK_MARKERS)):
+            return f"BLOCKED {status}"
+        return "PASS" if status == 200 else f"ERROR {status}"
+    except Exception as e:
+        return f"ERROR {type(e).__name__}"
 def probe(states):
     """One polite GET per state listing page. Tells us PASS / BLOCKED / ERROR from THIS ip.
     (It tests access only — not whether our parser still matches the page.)"""
@@ -122,11 +144,16 @@ def probe(states):
             row.update(result="ERROR", note=f"{type(e).__name__}: {str(e)[:120]}")
         print(f"  {st}: {row['result']} {row.get('http', '')} {row.get('note', '')}")
         rows.append(row)
+    for r in rows:                                   # second opinion for non-PASS states
+        if r["result"] != "PASS":
+            r["browser"] = probe_browser(r["url"])
+            print(f"  {r['state']}: real-browser check -> {r['browser']}")
     DATA_DIR.mkdir(exist_ok=True)
     PROBE_FILE.write_text(json.dumps(rows, indent=2), encoding="utf-8")
     write_summary("Probe (can this runner reach the state site?)",
-                  ["State", "Result", "HTTP", "Note"],
-                  [[r["state"], r["result"], r.get("http", ""), r.get("note", "")] for r in rows])
+                  ["State", "Result", "HTTP", "Browser re-check", "Note"],
+                  [[r["state"], r["result"], r.get("http", ""), r.get("browser", ""), r.get("note", "")]
+                   for r in rows])
     return rows
 
 
