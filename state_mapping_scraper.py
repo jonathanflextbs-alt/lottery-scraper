@@ -240,14 +240,18 @@ def init_browser(stealth=False):
         except Exception as e:
             print(f"⚠️  Persistent/stealth launch failed ({type(e).__name__}: {e}) — "
                   f"using the normal browser")
-    try:
-        _browser = _playwright.chromium.launch(headless=False, channel="chrome")
-    except Exception:
+    _browser = None
+    for opts in (dict(headless=False, channel="chrome"),    # installed Chrome, visible
+                 dict(headless=False),                       # bundled Chromium, visible (human can tick a check)
+                 dict(headless=True)):                       # last resort (servers without a display)
         try:
-            _browser = _playwright.chromium.launch(headless=True)
-        except Exception as e:
-            print(f"❌ Could not launch any browser: {e}")
-            raise
+            _browser = _playwright.chromium.launch(**opts)
+            break
+        except Exception:
+            continue
+    if _browser is None:
+        print("❌ Could not launch any browser")
+        raise RuntimeError("no browser could be launched (run: py -m playwright install chromium)")
     try:
         context = _browser.new_context(
             user_agent=(
@@ -3749,10 +3753,9 @@ def scrape_massachusetts():
 
 
 def _neo_parse(html, base, listing_url, code):
-    """Parser for the NE / MI "slider sections" site template (same platform, Next.js + Contentful).
-    VERIFIED on the user's real nelottery.com/scratch "$2 Games" section dump (15 cards, all in the
-    DOM even though the slider only shows ~9). MI uses the same link pattern
-    (/games/NNNN-instore-instant-<slug>) but its /instant-games page is UNVERIFIED until a dump exists.
+    """Parser for the NE / MI "slider sections" site template (Next.js + Contentful).
+    VERIFIED on a real "$2 Games" section dump (15 cards, all in the DOM even though the slider shows
+    ~9) and a live CI run (103 MI games, all with direct links).
       <section><h2>$2 Games</h2> ... <ul role=list><li><article>
           <a aria-label="Freezin' Greetings" href="/games/0774-instore-instant-freezin-greetings">
              <img src="https://images.ctfassets.net/...webp"> ... "Win Up To $10,000"
@@ -3820,14 +3823,76 @@ def _neo_scrape(code, listing_url, base):
     return results
 
 
+def _ne_parse(html, base, listing_url, code):
+    """NE — nelottery.com/scratch is a static JOOMLA page (NOT the Next.js template MI uses).
+    VERIFIED on the user's real page dump. One <div class="row"> per price tier:
+        <div class="scratch_ball ..."><div>$5</div></div>          <- price of every card in the row
+        <div class="card"><img src="/images/scratch/tiles/1367_tile.jpg#joomlaImage://...">
+          <a class="stretched-link" href="/scratch-detail?gameid=1088"></a>
+          <p class="card-text"><strong>Daily Crossword 5X</strong></p>   (+ <span>New!</span> sometimes)
+    game_number = NE's own gameid (1088), per-game URL = the detail page. No top prize on the listing."""
+    soup = BeautifulSoup(html, "html.parser")
+    out, seen = [], set()
+    for ball in soup.select(".scratch_ball"):
+        row = ball.find_parent("div", class_="row")      # the NEAREST row = this price tier only
+        pm = re.search(r"\$\s*(\d+(?:\.\d+)?)", ball.get_text(" ", strip=True))
+        if row is None or not pm:
+            continue
+        for card in row.select("div.card"):
+            a = card.select_one('a[href*="scratch-detail"]')
+            if not a:
+                continue
+            try:
+                gm = re.search(r"gameid=(\d+)", a.get("href", ""))
+                if not gm or gm.group(1) in seen:
+                    continue
+                strong = card.select_one(".card-text strong") or card.select_one("strong")
+                if strong is None:
+                    log_issue(code, "name_extract", "card without <strong> name", url=listing_url,
+                              context={"gameid": gm.group(1)})
+                    continue
+                for junk in strong.select("span"):      # the red "New!" badge
+                    junk.decompose()
+                name = clean(strong.get_text(" ", strip=True))
+                if not name:
+                    continue
+                seen.add(gm.group(1))
+                img = card.find("img")
+                src = (img.get("src") or "").split("#")[0] if img else ""
+                image_url = abs_url(src, base) if src else None
+                if not image_url:
+                    log_issue(code, "image_extract", "card has no <img>", url=listing_url,
+                              context={"gameid": gm.group(1), "name": name})
+                out.append({"game_number": gm.group(1), "name": name,
+                            "url": abs_url(a["href"], base), "image_url": image_url,
+                            "price": f"${pm.group(1)}"})
+            except Exception as e:
+                log_issue(code, "card_parse", f"unexpected error: {type(e).__name__}: {e}",
+                          context={"card_html": str(card)[:200]})
+    return out
+
+
 def scrape_nebraska():
-    """NE — https://nelottery.com/scratch  (old /homeapp/scratch/gamessummary URL is a 404)."""
-    return _neo_scrape("NE", "https://nelottery.com/scratch", "https://nelottery.com")
+    """NE — https://nelottery.com/scratch  (static Joomla page, see _ne_parse)."""
+    code, url, base = "NE", "https://nelottery.com/scratch", "https://nelottery.com"
+    print(f"  [{code}] Loading {url}")
+    html = fetch(url, js_mode=False, code=code, stage="listing_fetch")
+    if not html:
+        return []
+    if pause_if_challenge(code, url) == "solved":
+        html = fetch(url, js_mode=False, code=code, stage="listing_fetch")
+        if not html:
+            return []
+    results = _ne_parse(html, base, url, code)
+    if not results:
+        log_issue(code, "listing_parse", "0 cards with a scratch-detail?gameid= link — structure "
+                  "may have changed", url=url)
+    print(f"  [{code}] Found {len(results)} entries")
+    return results
 
 
 def scrape_michigan():
-    """MI — https://michiganlottery.com/instant-games  (same slider-section template as NE;
-    UNVERIFIED on MI's real DOM — send a section dump if the count looks low)."""
+    """MI — https://michiganlottery.com/instant-games  (slider sections; 103 games in the first CI run)."""
     return _neo_scrape("MI", "https://michiganlottery.com/instant-games", "https://michiganlottery.com")
 
 
