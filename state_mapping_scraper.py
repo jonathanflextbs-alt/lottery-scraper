@@ -175,24 +175,30 @@ def abs_url(v, base):
     return normalize_url(v, base)
 
 
+_PLACEHOLDER_IMG = re.compile(
+    r"(^data:)|((blank|spacer|placeholder|pixel|transparent|loading|lazy|1x1|grey|gray)"
+    r"[^/]*\.(gif|png|jpe?g|svg|webp)(\?|$))", re.I)
+
+
 def img_of(el, base):
-    """Best ticket-image URL inside `el` (or `el` itself if it is an <img>):
-    src → data-src → data-lazy-src → data-original → first srcset entry.
-    Skips data: placeholders. Returns None (never raises) if nothing usable."""
+    """Best ticket-image URL inside `el` (or `el` itself if it is an <img>).
+    Lazy-load aware: data-src / data-lazy-src / data-original are tried BEFORE src (src is often a
+    blank placeholder), then src, then the first srcset entry. Placeholders (data: URIs, blank.gif,
+    spacer, 1x1, loading...) are skipped. Returns None (never raises) if nothing usable."""
     try:
         if el is None:
             return None
         img = el if getattr(el, "name", None) == "img" else el.find("img")
         if not img:
             return None
-        for attr in ("src", "data-src", "data-lazy-src", "data-original"):
+        for attr in ("data-src", "data-lazy-src", "data-original", "data-lazy", "src"):
             v = img.get(attr)
-            if v and not v.startswith("data:"):
-                return abs_url(v, base)
+            if v and not _PLACEHOLDER_IMG.search(v.strip()):
+                return abs_url(v.strip(), base)
         ss = img.get("data-srcset") or img.get("srcset")
         if ss:
             first = ss.split(",")[0].strip().split(" ")[0]
-            if first and not first.startswith("data:"):
+            if first and not _PLACEHOLDER_IMG.search(first):
                 return abs_url(first, base)
     except Exception:
         pass
@@ -522,19 +528,9 @@ def normalize_url(href, base):
 
 
 def extract_image(card, base):
-    """Best-effort: find a ticket image inside a card element. Returns
-    None (never raises) if nothing usable is found — image extraction
-    is a bonus, never a reason to drop a game from the results."""
-    try:
-        img = card.find("img")
-        if not img:
-            return None
-        src = img.get("src") or img.get("data-src")  # some sites lazy-load via data-src
-        if not src or src.startswith("data:"):
-            return None
-        return src if src.startswith("http") else normalize_url(src, base)
-    except Exception:
-        return None
+    """Best-effort ticket image inside a card (lazy-load + placeholder aware, see img_of).
+    Returns None — never raises; a missing image is never a reason to drop a game."""
+    return img_of(card, base)
 
 
 # ══════════════════════════════════════════════════════════════════
@@ -566,6 +562,7 @@ STATE_CONFIGS = {
         url="https://www.arizonalottery.com/scratchers/#all",
         base="https://www.arizonalottery.com",
         mode="static",
+        scroll=True,   # ticket images are lazy-loaded — scroll so they decode (see scrape_generic)
         # Verified live: sidebar links are "#1401 Set for Life" pointing to
         # /scratchers/1401-set-for-life/ — but some entries drop the '#'
         # (e.g. "1493 Ka-Pow"), so pull the number from the URL slug
@@ -676,6 +673,13 @@ def scrape_generic(code, cfg):
     html = fetch(cfg["url"], js_mode=(cfg["mode"] == "js"), code=code, stage="listing_fetch")
     if not html:
         return []
+    if cfg.get("scroll"):
+        # lazy-loaded images: scroll until the number of REAL (non-placeholder, decoded) images stops growing
+        sel = cfg["card_selector"] + " img"
+        count = lambda: _page.eval_on_selector_all(
+            sel, "els => els.filter(e => { const u = e.currentSrc || e.src || ''; "
+                 "return u && !u.startsWith('data:') && e.naturalWidth > 2; }).length")
+        html = scroll_until_stable(code, count, max_scrolls=25, stable_after=3, wait_ms=900) or html
 
     try:
         soup = BeautifulSoup(html, "html.parser")
@@ -692,6 +696,7 @@ def scrape_generic(code, cfg):
 
     href_pattern = cfg.get("href_pattern")
     results_by_url = {}
+    images_by_url = {}        # url -> first real image found on any link to that game
     empty_name_urls = set()   # URLs seen but not yet resolved with a real name
     unresolved_context = {}   # url -> last raw_text seen, for the final log message
 
@@ -706,6 +711,9 @@ def scrape_generic(code, cfg):
             if exclude_ancestor and card.find_parent(exclude_ancestor):
                 continue  # e.g. skip links that are inside an "Ended Games" <table>
             full_url = normalize_url(href, cfg["base"])
+            img_here = extract_image(card, cfg["base"])      # ANY link to this game may carry the image
+            if img_here and full_url not in images_by_url:
+                images_by_url[full_url] = img_here
             if full_url in results_by_url:
                 continue  # already have a good entry for this URL — skip duplicate
 
@@ -766,6 +774,9 @@ def scrape_generic(code, cfg):
                   context={"last_raw_text": unresolved_context.get(url, "")})
 
     results = list(results_by_url.values())
+    for r in results:                                   # image found on a different link to the same game
+        if not r.get("image_url"):
+            r["image_url"] = images_by_url.get(r["url"])
     print(f"  [{code}] Found {len(results)} entries")
     return results
 
@@ -790,6 +801,80 @@ def get_page_image(soup, base):
     except Exception:
         pass
     return None
+
+
+DETAIL_IMAGE_STATES = set(os.environ.get("DETAIL_IMAGE_STATES", "IL").upper().split())
+# States whose LISTING shows a logo / small tile but whose DETAIL page has the real ticket image.
+# Add more via env, e.g. DETAIL_IMAGE_STATES="IL NE".
+
+
+def _cached_image(code, number):
+    d = Path("images")
+    if not d.exists() or not number:
+        return None
+    return next(d.glob(f"{code.lower()}_{re.sub(r'[^A-Za-z0-9_-]', '', str(number))}.*"), None)
+
+
+def _detail_page_image(soup, base, name):
+    """Real ticket image on a game's detail page. Order: <img> whose alt shares words with the game
+    name (logos/icons/sprites skipped) -> og:image -> get_page_image(). UNVERIFIED per state until a
+    detail-page dump is checked; fill_detail_images() rejects an image that repeats across games."""
+    try:
+        words = {w for w in re.findall(r"[a-z0-9]+", (name or "").lower()) if len(w) > 2}
+        for img in soup.find_all("img"):
+            alt = (img.get("alt") or "").lower()
+            src = img.get("data-src") or img.get("src") or ""
+            if not src or _PLACEHOLDER_IMG.search(src) or re.search(r"logo|icon|sprite|banner|badge", src, re.I):
+                continue
+            if words and len(words & set(re.findall(r"[a-z0-9]+", alt))) >= max(1, len(words) // 2):
+                return abs_url(src, base)
+    except Exception:
+        pass
+    return get_page_image(soup, base)
+
+
+def fill_detail_images(code, results, max_fetch=300):
+    """For games whose image is NOT cached yet: open the detail page (polite gap in CI) and take the
+    ticket image from there; also fills a missing game_number from the 'Game Number' table row.
+    The listing image stays in `listing_image_url`. An image that shows up for 3+ different games is
+    a site-wide default, not a ticket -> discarded and logged."""
+    from collections import Counter
+    from urllib.parse import urlsplit
+    todo = [r for r in results if r.get("url") and not _cached_image(code, r.get("game_number"))][:max_fetch]
+    if not todo:
+        print(f"  [{code}] detail images: all cached, no detail pages needed")
+        return
+    print(f"  [{code}] detail images: opening {len(todo)} detail pages")
+    found = {}
+    for i, r in enumerate(todo, 1):
+        html = fetch(r["url"], js_mode=False, code=code, stage="detail_fetch")
+        if not html:
+            continue
+        try:
+            soup = BeautifulSoup(html, "html.parser")
+            u = urlsplit(r["url"])
+            img = _detail_page_image(soup, f"{u.scheme}://{u.netloc}", r.get("name"))
+            if img:
+                found[r["url"]] = img
+            if not r.get("game_number"):
+                for row in soup.find_all("tr"):
+                    t = [clean(c.get_text()) for c in row.find_all(["th", "td"])]
+                    if len(t) >= 2 and t[0].lower() == "game number":
+                        r["game_number"] = re.sub(r"\D", "", t[1]) or None
+                        break
+        except Exception as e:
+            log_issue(code, "detail_parse", f"{type(e).__name__}: {e}", url=r["url"])
+        if i % 20 == 0:
+            print(f"    ...{i}/{len(todo)}")
+    cnt = Counter(found.values())
+    for r in todo:
+        img = found.get(r["url"])
+        if img and cnt[img] < 3:
+            r["listing_image_url"] = r.get("image_url")
+            r["image_url"] = img
+        elif img:
+            log_issue(code, "image_extract", "same image on 3+ games = site-wide default, not a ticket "
+                      "— keeping the listing image", url=r["url"], context={"image": img})
 
 
 def scrape_texas():
@@ -874,97 +959,91 @@ def scrape_texas():
     return results
 
 
+def _il_parse(html, base, listing_url, code):
+    """IL — illinoislottery.com/games-hub/instant-tickets . VERIFIED on the user's real page dump
+    (20 cards of "1 - 20 of 54"). Card markup:
+      <div class="simple-game-card">
+        <a href="/games-hub/instant-tickets/<slug>" aria-label="The Price is Right">
+          <div class="simple-game-card__banner" style="background-image:url(/content/dam/.../IL-7685_Logo@2x.png)">
+        .simple-game-card-prize__text  "$<strong>1,000,000</strong>"   (Win up to)
+        .simple-game-card-prize__price "$<strong>5</strong>"  / ticket
+    game_number = the number inside the logo filename (IL-7685_Logo) — it matches the detail page's
+    "Game Number" row (7673 for $2,000,000 Multiplier Bonanza, verified earlier).
+    The banner is only a LOGO -> kept as image_url fallback; the real ticket image is taken from the
+    detail page (see fill_detail_images / DETAIL_IMAGE_STATES)."""
+    soup = BeautifulSoup(html, "html.parser")
+    out = []
+    for card in soup.select("div.simple-game-card"):
+        try:
+            a = card.find("a", href=re.compile(r"/games-hub/instant-tickets/[^/?#]+"))
+            if not a:
+                continue
+            url = abs_url(a["href"].split("#")[0], base)
+            name = clean(a.get("aria-label") or "")
+            if not name:
+                name = clean(a["href"].rstrip("/").split("/")[-1].replace("-", " ").title())
+                log_issue(code, "name_extract", "no aria-label — name built from the URL slug", url=url)
+            banner = card.select_one(".simple-game-card__banner")
+            style = banner.get("style", "") if banner else ""
+            um = re.search(r"url\(['\"]?([^'\")]+)", style)
+            logo = abs_url(um.group(1), base) if um else None
+            nm = re.search(r"IL-(\d{3,5})", um.group(1)) if um else None
+            if not nm:
+                log_issue(code, "number_extract", "no IL-#### in the logo filename (detail page "
+                          "'Game Number' row will be tried)", url=url)
+
+            def strong(sel):
+                el = card.select_one(sel + " strong")
+                return "$" + clean(el.get_text()) if el else None
+
+            sub = [clean(x.get_text(" ")) for x in card.select(".simple-game-card-prize__subtext")]
+            note = next((x for x in sub if x and "/ ticket" not in x), None)
+            out.append({"game_number": nm.group(1) if nm else None, "name": name, "url": url,
+                        "image_url": logo, "price": strong(".simple-game-card-prize__price"),
+                        "top_prize": strong(".simple-game-card-prize__text"), "note": note})
+        except Exception as e:
+            log_issue(code, "card_parse", f"unexpected error: {type(e).__name__}: {e}",
+                      context={"card_html": str(card)[:200]})
+    return out
+
+
 def scrape_illinois():
     """
-    IL listing pages are static and paginated (?page=0,1,2...), but only
-    expose the URL slug — no name or game_number on the listing itself.
-    Each detail page has a static "Game Number | XXXX" table row and an
-    <h1> with the real name — verified live (Game Number: 7673 for
-    "$2,000,000 Multiplier Bonanza").
-    NOTE: the table-row extraction assumes a plain <table><tr><th>/<td>
-    layout, inferred from converted page content rather than raw HTML —
-    if game_number comes back empty for many entries, check the debug
-    log's context and this may need adjusting to a <dl>/<dt> structure
-    instead.
+    IL — https://www.illinoislottery.com/games-hub/instant-tickets  (54 games, 20 per page,
+    pages = ?page=1, ?page=2 ...). One request per page; everything except the ticket IMAGE comes
+    from the listing. The ticket image is fetched from each game's detail page (only for games whose
+    image is not cached yet — see fill_detail_images). Prize-remaining data lives on
+    /about-the-games/unpaid-instant-games-prizes (not parsed yet — needs a dump of that page).
     """
     code = "IL"
     BASE_URL = "https://www.illinoislottery.com"
     LISTING_BASE = f"{BASE_URL}/games-hub/instant-tickets"
-
-    print(f"  [{code}] Loading paginated listing...")
-    urls, seen = [], set()
-    page = 0
-    while True:
-        url = f"{LISTING_BASE}?filter=all&page={page}"
+    results, seen, total = [], set(), None
+    for page in range(0, 12):
+        url = LISTING_BASE if page == 0 else f"{LISTING_BASE}?page={page}"
+        print(f"  [{code}] Loading listing page {page}")
         html = fetch(url, js_mode=False, code=code, stage="listing_fetch")
+        if html and page == 0 and pause_if_challenge(code, url) == "solved":
+            html = fetch(url, js_mode=False, code=code, stage="listing_fetch")
         if not html:
             break
-        try:
-            soup = BeautifulSoup(html, "html.parser")
-            page_links = soup.find_all("a", href=re.compile(r"/games-hub/instant-tickets/[a-z0-9-]+$"))
-        except Exception as e:
-            log_issue(code, "listing_parse", f"parse error on page {page}: {e}", url=url)
+        entries = _il_parse(html, BASE_URL, url, code)
+        new = [e for e in entries if e["url"] not in seen]
+        for e in new:
+            seen.add(e["url"])
+        results.extend(new)
+        of_el = BeautifulSoup(html, "html.parser").select_one(".itg-container__pagination-of-text")
+        tm = re.search(r"of\s+(\d+)", of_el.get_text()) if of_el else None
+        total = int(tm.group(1)) if tm else total
+        print(f"    page {page}: +{len(new)} (total {len(results)}" + (f" of {total}" if total else "") + ")")
+        if not new or (total and len(results) >= total):
             break
-        new_count = 0
-        for link in page_links:
-            try:
-                href = link.get("href", "")
-                full_url = normalize_url(href, BASE_URL)
-                if full_url == LISTING_BASE or full_url in seen:
-                    continue
-                seen.add(full_url)
-                urls.append(full_url)
-                new_count += 1
-            except Exception as e:
-                log_issue(code, "listing_parse", f"error reading one link on page {page}: {e}")
-                continue
-        print(f"    page {page}: +{new_count} (total {len(urls)})")
-        if new_count == 0:
-            break
-        page += 1
-        if page > 10:  # safety cap — avoid infinite loop if pagination logic breaks
-            log_issue(code, "listing_fetch", "hit safety cap of 10 pages — pagination may not "
-                      "have actually ended")
-            break
-        time.sleep(0.5)
-
-    if not urls:
-        log_issue(code, "listing_parse", "no game URLs found across any page")
-        return []
-
-    print(f"  [{code}] Found {len(urls)} unique game URLs, fetching game numbers...")
-    results = []
-    for i, url in enumerate(urls, 1):
-        html = fetch(url, js_mode=False, code=code, stage="detail_fetch")
-        if not html:
-            continue
-        try:
-            soup = BeautifulSoup(html, "html.parser")
-            h1 = soup.find("h1")
-            name = clean(h1.get_text()) if h1 else None
-            game_no = None
-            for row in soup.find_all("tr"):
-                cells = row.find_all(["th", "td"])
-                texts = [clean(c.get_text()) for c in cells]
-                if len(texts) >= 2 and texts[0].lower() == "game number":
-                    game_no = texts[1]
-                    break
-            if not game_no:
-                log_issue(code, "number_extract",
-                          "no 'Game Number' row found in any <table> on detail page",
-                          url=url)
-            if not name:
-                log_issue(code, "name_extract", "no <h1> found on detail page", url=url)
-            image_url = get_page_image(soup, BASE_URL)
-            results.append({"game_number": game_no, "name": name or "UNKNOWN", "url": url,
-                             "image_url": image_url})
-        except Exception as e:
-            log_issue(code, "detail_parse", f"unexpected error: {type(e).__name__}: {e}", url=url)
-            continue
-        if i % 20 == 0:
-            print(f"    ...{i}/{len(urls)}")
-        time.sleep(0.8)
-
+    if not results:
+        log_issue(code, "listing_parse", "no .simple-game-card found on any page", url=LISTING_BASE)
+    elif total and len(results) != total:
+        log_issue(code, "count_check", f"parsed {len(results)} games but the site says {total}",
+                  url=LISTING_BASE)
+    print(f"  [{code}] Found {len(results)} entries")
     return results
 
 
@@ -1413,103 +1492,102 @@ def scrape_idaho():
     return results
 
 
+def _ar_parse(html, base, listing_url, code):
+    """AR — Drupal 7 view, VERIFIED on the user's real page-1 dump (12 cards, 6 pages):
+      <article class="node node-instant-game"> ... <a href="/games/200000-bonus-0"><img
+         src=".../instant/front/ar-927-front.jpg" alt="$200,000 Bonus - Game No. 927"></a>
+         <h2><a href="/games/200000-bonus-0">$200,000 Bonus</a></h2>
+    game_number from alt "Game No. 927" (fallback: ar-927-front in the file name). The listing image
+    is already the ticket front. No price/prizes on the listing (detail pages)."""
+    soup = BeautifulSoup(html, "html.parser")
+    out = []
+    for art in soup.select("article.node-instant-game"):
+        try:
+            a = art.select_one("h2 a[href*='/games/']")
+            if not a:
+                continue
+            name = clean(a.get_text())
+            url = normalize_url(a.get("href", ""), base)
+            if not name:
+                log_issue(code, "name_extract", "empty <h2> link text", url=url)
+                continue
+            img = art.find("img")
+            src = (img.get("src") or "") if img else ""
+            m = re.search(r"Game No\.?\s*(\d+)", (img.get("alt") or "") if img else "") or \
+                re.search(r"/ar-(\d+)-front", src)
+            if not m:
+                log_issue(code, "number_extract", "no 'Game No.' in alt and no ar-###-front in the "
+                          "image name", url=url, context={"img_src": src})
+            out.append({"game_number": m.group(1) if m else None, "name": name, "url": url,
+                        "image_url": img_of(art, base)})
+        except Exception as e:
+            log_issue(code, "card_parse", f"unexpected error: {type(e).__name__}: {e}",
+                      context={"card_html": str(art)[:200]})
+    return out
+
+
 def scrape_arkansas():
     """
-    AR's listing is static Drupal 7 HTML with classic ?page=N pager
-    links, but confirmed live: requesting ?page=1 directly returns the
-    SAME content as page 0 (verified by comparing both fetches byte-
-    for-byte identical) — something between the site and the fetch
-    layer isn't honoring the query param as a plain GET. Switched to
-    clicking the real "next ›" pager link via the persistent browser
-    session instead, which works regardless of why the URL param
-    alone doesn't. 6 pages confirmed via the "Pages" list (1..6).
-    Each game has an <a><h2>Name</h2></a> heading link (real text) and
-    a sibling <img> whose filename encodes the number:
-    "ar-914-front.jpg" -> 914.
+    AR — https://www.myarkansaslottery.com/games/instant?amount=All&page=N   (N = 0..5, 12 per page)
+    The pager links carry `amount=All`; without it the view ignored ?page= and returned page 0 again
+    (the old bug). If a page still comes back with only already-seen games the scraper falls back to
+    clicking the real "next ›" link in the browser.
     """
     code = "AR"
     BASE_URL = "https://www.myarkansaslottery.com"
-    LISTING_URL = f"{BASE_URL}/games/instant"
+    FIRST = f"{BASE_URL}/games/instant?amount=All"
     MAX_PAGES = 15
 
-    print(f"  [{code}] Loading listing page")
-    html = fetch(LISTING_URL, js_mode=False, code=code, stage="listing_fetch")
-    if not html:
-        return []
-
-    results, seen = [], set()
-    page_num = 1
-    while page_num <= MAX_PAGES:
-        try:
-            current_html = _page.content()
-            soup = BeautifulSoup(current_html, "html.parser")
-            headings = soup.select("h2 a[href*='/games/']")
-        except Exception as e:
-            log_issue(code, "listing_parse", f"parse error on page {page_num}: {e}",
-                      url=LISTING_URL)
-            break
-
-        new_count = 0
-        for a in headings:
-            try:
-                href = a.get("href", "")
-                full_url = normalize_url(href, BASE_URL)
-                if full_url in seen:
-                    continue
-                name = clean(a.get_text())
-                if not name:
-                    log_issue(code, "name_extract", "empty heading text", url=full_url)
-                    continue
-
-                img = a.find_previous("img")
-                number = None
-                image_url = None
-                if img and img.get("src"):
-                    src = img["src"]
-                    image_url = src if src.startswith("http") else normalize_url(src, BASE_URL)
-                    m = re.search(r'/ar-(\d+)-front\.', src)
-                    if m:
-                        number = m.group(1)
-                if not number:
-                    log_issue(code, "number_extract",
-                              "couldn't extract number from preceding image filename",
-                              url=full_url, context={"img_src": img.get("src") if img else None})
-
-                seen.add(full_url)
-                results.append({"game_number": number, "name": name, "url": full_url,
-                                 "image_url": image_url})
-                new_count += 1
-            except Exception as e:
-                log_issue(code, "card_parse", f"unexpected error: {type(e).__name__}: {e}")
-                continue
-
-        print(f"    page {page_num}: +{new_count} (total {len(results)})")
-        if page_num == 1 and new_count == 0:
-            log_issue(code, "listing_parse", "0 games matched on the first page — site "
-                      "structure may have changed", url=LISTING_URL)
-            break
-
-        clicked = False
-        for sel in ["a:has-text('next ›')", "a[title='Go to next page']",
-                    "li.pager-next a", "a.pager-next"]:
+    def click_next():
+        for sel in ["li.pager-next a", "a[title='Go to next page']", "a:has-text('next ›')"]:
             try:
                 btn = _page.locator(sel).first
                 if btn.count() > 0 and btn.is_visible():
                     btn.scroll_into_view_if_needed()
-                    time.sleep(0.3)
+                    time.sleep(0.5)
                     btn.click()
-                    time.sleep(2)
-                    clicked = True
-                    break
+                    time.sleep(2.5)
+                    return True
             except Exception:
                 continue
-        if not clicked:
+        return False
+
+    results, seen, use_click = [], set(), False
+    for page in range(MAX_PAGES):
+        url = FIRST if page == 0 else f"{FIRST}&page={page}"
+        print(f"  [{code}] Loading page {page + 1}")
+        if page == 0 or not use_click:
+            html = fetch(url, js_mode=False, code=code, stage="listing_fetch")
+        else:
+            html = _page.content() if click_next() else None
+        if html and page == 0 and pause_if_challenge(code, url) == "solved":
+            html = fetch(url, js_mode=False, code=code, stage="listing_fetch")
+        if not html:
             break
-        page_num += 1
-
-    if page_num > MAX_PAGES:
+        entries = _ar_parse(html, BASE_URL, url, code)
+        new = [e for e in entries if e["url"] not in seen]
+        if page == 0 and not entries:
+            log_issue(code, "listing_parse", "0 article.node-instant-game on the first page — site "
+                      "structure may have changed", url=url)
+            break
+        if page >= 1 and not new and not use_click:
+            log_issue(code, "listing_fetch", "?page= returned only already-seen games — switching "
+                      "to clicking 'next ›'", url=url)
+            use_click = True
+            fetch(FIRST, js_mode=False, code=code, stage="listing_fetch")
+            ok = all(click_next() for _ in range(page))
+            html = _page.content() if ok else None
+            entries = _ar_parse(html, BASE_URL, url, code) if html else []
+            new = [e for e in entries if e["url"] not in seen]
+        for e in new:
+            seen.add(e["url"])
+        results.extend(new)
+        print(f"    page {page + 1}: +{len(new)} (total {len(results)})")
+        has_next = bool(BeautifulSoup(html or "", "html.parser").select_one("li.pager-next"))
+        if not new or not has_next:
+            break
+    else:
         log_issue(code, "listing_fetch", f"hit safety cap of {MAX_PAGES} pages")
-
     print(f"  [{code}] Found {len(results)} entries")
     return results
 
@@ -3974,6 +4052,11 @@ def main():
                 traceback.print_exc()
                 results = []
 
+            if code in DETAIL_IMAGE_STATES and results:
+                try:
+                    fill_detail_images(code, results)
+                except Exception as e:
+                    log_issue(code, "detail_fetch", f"detail-image step failed: {type(e).__name__}: {e}")
             out = MAPPING_DIR / f"{code.lower()}_mapping.json"
             out.write_text(json.dumps(results, indent=2, ensure_ascii=False), encoding="utf-8")
             no_num = sum(1 for r in results if not r.get("game_number"))

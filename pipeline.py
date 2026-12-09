@@ -63,7 +63,7 @@ STATE_URLS = {
     "CO": "https://www.coloradolottery.com/en/games/scratch/",
     "NM": "https://www.nmlottery.com/games/scratchers/",
     "ID": "https://www.idaholottery.com/games/Scratch",
-    "AR": "https://www.myarkansaslottery.com/games/instant",
+    "AR": "https://www.myarkansaslottery.com/games/instant?amount=All",
     "CA": "https://www.calottery.com/en/scratchers",
     "VA": "https://www.valottery.com/scratcher-search",
     "OH": "https://www.ohiolottery.com/games/scratch-offs",
@@ -200,6 +200,14 @@ def normalise(state, e, listing_url):
         "launch_date": e.get("launch_date"),
         "prizes": prizes,
     }
+    if e.get("note"):
+        g["note"] = e["note"]
+    if e.get("listing_image_url"):
+        g["listing_image_url"] = e["listing_image_url"]      # image_url came from the detail page
+    # keys that make joining with LottoEdge data trivial (same rules as merge_state_urls.py)
+    digits = re.sub(r"\D", "", gid).lstrip("0")
+    g["name_norm"] = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9\s]", " ", re.sub(r"[$,]", "", str(g["name"] or "").lower()))).strip()
+    g["merge_key"] = f"{state}:{digits}" if digits else f"{state}:{g['name_norm']}"
     g.update(lf.calc_roi(g))
     return g
 
