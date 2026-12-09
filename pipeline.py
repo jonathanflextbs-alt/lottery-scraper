@@ -218,6 +218,8 @@ def run_tier_b(st, ci=True):
     if out.exists():
         out.unlink()
     env = dict(os.environ)
+    env["PYTHONUTF8"] = "1"                      # Windows consoles: emoji in log lines must not crash
+    env["PYTHONIOENCODING"] = "utf-8"
     if ci:
         env["LOTTERY_CI"] = "1"
     cmd = [sys.executable, "state_mapping_scraper.py", st]
