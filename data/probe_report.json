@@ -1,0 +1,50 @@
+[
+  {
+    "state": "AR",
+    "url": "https://www.myarkansaslottery.com/games/instant",
+    "checked_at": "2026-12-09T18:22:08+00:00",
+    "result": "BLOCKED",
+    "http": 403,
+    "browser": "BLOCKED 403"
+  },
+  {
+    "state": "AZ",
+    "url": "https://www.arizonalottery.com/scratchers/",
+    "checked_at": "2026-12-09T18:22:13+00:00",
+    "result": "BLOCKED",
+    "http": 403,
+    "browser": "BLOCKED 403"
+  },
+  {
+    "state": "IL",
+    "url": "https://www.illinoislottery.com/games-hub/instant-tickets",
+    "checked_at": "2026-12-09T18:22:18+00:00",
+    "result": "BLOCKED",
+    "http": 403,
+    "browser": "BLOCKED 403"
+  },
+  {
+    "state": "MS",
+    "url": "https://www.mslottery.com/gamestatus/active/",
+    "checked_at": "2026-12-09T18:22:23+00:00",
+    "result": "BLOCKED",
+    "http": 403,
+    "browser": "BLOCKED 403"
+  },
+  {
+    "state": "MI",
+    "url": "https://www.michiganlottery.com/games?GAME_TYPE=INSTANT",
+    "checked_at": "2026-12-09T18:22:28+00:00",
+    "result": "ERROR",
+    "http": 404,
+    "browser": "ERROR 404"
+  },
+  {
+    "state": "NE",
+    "url": "https://nelottery.com/homeapp/scratch/gamessummary",
+    "checked_at": "2026-12-09T18:22:34+00:00",
+    "result": "ERROR",
+    "http": 404,
+    "browser": "ERROR 404"
+  }
+]
