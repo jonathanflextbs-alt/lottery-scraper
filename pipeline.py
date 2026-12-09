@@ -41,18 +41,18 @@ MAX_NEW_IMAGES = int(os.environ.get("MAX_NEW_IMAGES", "400"))   # per run; backl
 IMAGE_GAP_S = float(os.environ.get("IMAGE_GAP_S", "2"))         # static CDN images; pages stay at 5 s
 STATE_TIMEOUT_S = int(os.environ.get("STATE_TIMEOUT_S", str(25 * 60)))
 
-# States you want skipped in CI (e.g. WAF_STATES="MA MO" in the workflow env). Empty by default:
-# the first probe showed MA/MO/OH/OK reachable from the runner, and a refused state is skipped
-# automatically anyway (HTTP 403 / bot-check page -> logged, old data kept).
-WAF_STATES = set(os.environ.get("WAF_STATES", "").upper().split())
+# States skipped in CI because probe + real-browser re-check both got HTTP 403 from the runner
+# (Dec 2026): AR AZ IL MS. They are Tier C -> run from your PC with `pipeline.py local AR AZ IL MS`.
+# Override from the workflow env, e.g. WAF_STATES="" to try them anyway.
+WAF_STATES = set(os.environ.get("WAF_STATES", "AR AZ IL MS").upper().split())
 
 # Listing page per state (used by `probe`, and to tell "direct game link" from "listing link").
 STATE_URLS = {
     "PA": "https://www.palottery.pa.gov/Scratch-Offs/Active-Games.aspx",
     "AZ": "https://www.arizonalottery.com/scratchers/",
     "IA": "https://ialottery.com/Pages/Games-Scratch/ScratchGamesListing.aspx",
-    "NE": "https://nelottery.com/homeapp/scratch/gamessummary",
-    "MI": "https://www.michiganlottery.com/games?GAME_TYPE=INSTANT",
+    "NE": "https://nelottery.com/scratch",
+    "MI": "https://michiganlottery.com/instant-games",
     "NC": "https://nclottery.com/scratch-off",
     "SC": "https://www.sceducationlottery.com/Games/InstantGames",
     "TX": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/index.html",
