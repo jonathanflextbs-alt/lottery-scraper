@@ -1,18 +1,260 @@
 {
   "MI": {
-    "checked_at": "2026-12-09T19:01:30+00:00",
+    "checked_at": "2026-12-09T23:40:30+00:00",
     "status": "ok",
     "tier": "B",
     "count": 103,
-    "last_success": "2026-12-09T19:05:11+00:00",
+    "last_success": "2026-12-09T23:40:43+00:00",
     "direct_links": 103
   },
   "NE": {
-    "checked_at": "2026-12-09T20:24:55+00:00",
+    "checked_at": "2026-12-09T23:40:52+00:00",
     "status": "ok",
     "tier": "B",
     "count": 26,
-    "last_success": "2026-12-09T20:25:55+00:00",
+    "last_success": "2026-12-09T23:40:55+00:00",
     "direct_links": 26
+  },
+  "AR": {
+    "checked_at": "2026-12-09T22:59:23+00:00",
+    "status": "skipped",
+    "tier": "C",
+    "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
+  },
+  "AZ": {
+    "checked_at": "2026-12-09T22:59:23+00:00",
+    "status": "skipped",
+    "tier": "C",
+    "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
+  },
+  "CA": {
+    "checked_at": "2026-12-09T22:59:23+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 50,
+    "last_success": "2026-12-09T23:06:27+00:00",
+    "direct_links": 50
+  },
+  "CO": {
+    "checked_at": "2026-12-09T23:06:27+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 85,
+    "last_success": "2026-12-09T23:06:30+00:00",
+    "direct_links": 85
+  },
+  "CT": {
+    "checked_at": "2026-12-09T23:06:30+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 85,
+    "last_success": "2026-12-09T23:09:58+00:00",
+    "direct_links": 85
+  },
+  "DC": {
+    "checked_at": "2026-12-09T23:09:58+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 257,
+    "last_success": "2026-12-09T23:19:14+00:00",
+    "direct_links": 257
+  },
+  "DE": {
+    "checked_at": "2026-12-09T23:19:14+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 38,
+    "last_success": "2026-12-09T23:19:41+00:00",
+    "direct_links": 0
+  },
+  "FL": {
+    "checked_at": "2026-12-09T23:19:41+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 78,
+    "last_success": "2026-12-09T23:20:08+00:00",
+    "direct_links": 78
+  },
+  "GA": {
+    "checked_at": "2026-12-09T23:20:08+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 136,
+    "last_success": "2026-12-09T23:22:17+00:00",
+    "direct_links": 0
+  },
+  "IA": {
+    "checked_at": "2026-12-09T23:22:17+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 53,
+    "last_success": "2026-12-09T23:22:19+00:00",
+    "direct_links": 53
+  },
+  "ID": {
+    "checked_at": "2026-12-09T23:22:19+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 36,
+    "last_success": "2026-12-09T23:22:23+00:00",
+    "direct_links": 36
+  },
+  "IL": {
+    "checked_at": "2026-12-09T23:22:23+00:00",
+    "status": "skipped",
+    "tier": "C",
+    "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
+  },
+  "IN": {
+    "checked_at": "2026-12-09T23:22:23+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 84,
+    "last_success": "2026-12-09T23:22:29+00:00",
+    "direct_links": 84
+  },
+  "KS": {
+    "checked_at": "2026-12-09T23:22:29+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 107,
+    "last_success": "2026-12-09T23:36:35+00:00",
+    "direct_links": 107
+  },
+  "KY": {
+    "checked_at": "2026-12-09T23:36:35+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 87,
+    "last_success": "2026-12-09T23:36:39+00:00",
+    "direct_links": 0
+  },
+  "LA": {
+    "checked_at": "2026-12-09T23:36:39+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 32,
+    "last_success": "2026-12-09T23:40:15+00:00",
+    "direct_links": 32
+  },
+  "MA": {
+    "checked_at": "2026-12-09T23:40:15+00:00",
+    "status": "error",
+    "note": "RuntimeError: 0 games (no debug info)"
+  },
+  "MD": {
+    "checked_at": "2026-12-09T23:40:24+00:00",
+    "status": "ok",
+    "tier": "A",
+    "count": 93,
+    "last_success": "2026-12-09T23:40:30+00:00",
+    "direct_links": 0
+  },
+  "MN": {
+    "checked_at": "2026-12-09T23:40:43+00:00",
+    "status": "error",
+    "note": "RuntimeError: 0 games (no 'Learn More' links found \u2014 site structure may have changed)"
+  },
+  "MO": {
+    "checked_at": "2026-12-09T23:40:46+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 73,
+    "last_success": "2026-12-09T23:40:49+00:00",
+    "direct_links": 73
+  },
+  "MS": {
+    "checked_at": "2026-12-09T23:40:49+00:00",
+    "status": "skipped",
+    "tier": "C",
+    "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
+  },
+  "NC": {
+    "checked_at": "2026-12-09T23:40:49+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 71,
+    "last_success": "2026-12-09T23:40:52+00:00",
+    "direct_links": 71
+  },
+  "NH": {
+    "checked_at": "2026-12-09T23:40:55+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 88,
+    "last_success": "2026-12-09T23:41:04+00:00",
+    "direct_links": 88
+  },
+  "NJ": {
+    "checked_at": "2026-12-09T23:41:04+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 69,
+    "last_success": "2026-12-09T23:41:13+00:00",
+    "direct_links": 69
+  },
+  "NM": {
+    "checked_at": "2026-12-09T23:41:13+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 60,
+    "last_success": "2026-12-09T23:41:16+00:00",
+    "direct_links": 0
+  },
+  "NY": {
+    "checked_at": "2026-12-09T23:41:16+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 46,
+    "last_success": "2026-12-09T23:41:42+00:00",
+    "direct_links": 46
+  },
+  "OH": {
+    "checked_at": "2026-12-09T23:41:42+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 159,
+    "last_success": "2026-12-10T00:02:45+00:00",
+    "direct_links": 159
+  },
+  "OK": {
+    "checked_at": "2026-12-10T00:02:45+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 4,
+    "last_success": "2026-12-10T00:02:57+00:00",
+    "direct_links": 4
+  },
+  "PA": {
+    "checked_at": "2026-12-10T00:02:57+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 68,
+    "last_success": "2026-12-10T00:03:00+00:00",
+    "direct_links": 68
+  },
+  "RI": {
+    "checked_at": "2026-12-10T00:03:00+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 48,
+    "last_success": "2026-12-10T00:03:08+00:00",
+    "direct_links": 0
+  },
+  "SC": {
+    "checked_at": "2026-12-10T00:03:08+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 41,
+    "last_success": "2026-12-10T00:03:11+00:00",
+    "direct_links": 41
+  },
+  "SD": {
+    "checked_at": "2026-12-10T00:03:11+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 6,
+    "last_success": "2026-12-10T00:03:19+00:00",
+    "direct_links": 6
   }
 }

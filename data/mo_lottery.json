@@ -1,0 +1,3270 @@
+{
+  "state": "MO",
+  "tier": "B",
+  "updated_at": "2026-12-09T23:40:49+00:00",
+  "count": 73,
+  "direct_game_links": 73,
+  "games": [
+    {
+      "state": "MO",
+      "game_id": "574",
+      "name": "$100,000 BONUS PAYOUT",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=574",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/574.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 6,
+          "remaining": 6
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 6,
+          "remaining": 6
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 29,
+          "remaining": 28
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 720,
+          "remaining": 692
+        }
+      ],
+      "name_norm": "100000 bonus payout",
+      "merge_key": "MO:574",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "570",
+      "name": "HOLIDAY WINNINGS",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=570",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/570.png",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 5,
+          "remaining": 4
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 20,
+          "remaining": 14
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 20,
+          "remaining": 13
+        }
+      ],
+      "name_norm": "holiday winnings",
+      "merge_key": "MO:570",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "571",
+      "name": "PEPPERMINT PAYOUT",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=571",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/571.png",
+      "top_prize": 100015.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100015.0,
+          "prize_text": "$100,015",
+          "start": 3,
+          "remaining": 2
+        },
+        {
+          "prize": 20015.0,
+          "prize_text": "$20,015",
+          "start": 3,
+          "remaining": 2
+        },
+        {
+          "prize": 5015.0,
+          "prize_text": "$5,015",
+          "start": 8,
+          "remaining": 6
+        },
+        {
+          "prize": 1010.0,
+          "prize_text": "$1,010",
+          "start": 50,
+          "remaining": 34
+        }
+      ],
+      "name_norm": "peppermint payout",
+      "merge_key": "MO:571",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "572",
+      "name": "GNOME FOR THE HOLIDAYS",
+      "price": 2.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=572",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/572.png",
+      "top_prize": 25000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": 4,
+          "remaining": 2
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 4,
+          "remaining": 3
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 60,
+          "remaining": 45
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 248,
+          "remaining": 169
+        }
+      ],
+      "name_norm": "gnome for the holidays",
+      "merge_key": "MO:572",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "573",
+      "name": "HAPPY HOLIDAYS",
+      "price": 1.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=573",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/573.png",
+      "top_prize": 1000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 12,
+          "remaining": 11
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 30,
+          "remaining": 21
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": 138,
+          "remaining": 90
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": 1717,
+          "remaining": 1155
+        }
+      ],
+      "name_norm": "happy holidays",
+      "merge_key": "MO:573",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "568",
+      "name": "THE PERFECT GIFT",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=568",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/568.png",
+      "top_prize": 300000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 300000.0,
+          "prize_text": "$300,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 30000.0,
+          "prize_text": "$30,000",
+          "start": 4,
+          "remaining": 2
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 7,
+          "remaining": 4
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 12,
+          "remaining": 8
+        }
+      ],
+      "name_norm": "the perfect gift",
+      "merge_key": "MO:568",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "569",
+      "name": "ITS GOLD OUTSIDE",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=569",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/569.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 3,
+          "remaining": 2
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 3,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 13,
+          "remaining": 8
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 65,
+          "remaining": 38
+        }
+      ],
+      "name_norm": "its gold outside",
+      "merge_key": "MO:569",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "567",
+      "name": "SPACE INVADERS™",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=567",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/567.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 4,
+          "remaining": 3
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 16,
+          "remaining": 10
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 65,
+          "remaining": 38
+        }
+      ],
+      "name_norm": "space invaders",
+      "merge_key": "MO:567",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "561",
+      "name": "HIT $50",
+      "price": 1.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=561",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/561.png",
+      "top_prize": 2500.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2500.0,
+          "prize_text": "$2,500",
+          "start": 7,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 10,
+          "remaining": 5
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 15,
+          "remaining": 7
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": 1923,
+          "remaining": 766
+        }
+      ],
+      "name_norm": "hit 50",
+      "merge_key": "MO:561",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "563",
+      "name": "RED HOT MONEY",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=563",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/563.png",
+      "top_prize": 2000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000000.0,
+          "prize_text": "$2,000,000",
+          "start": 2,
+          "remaining": 2
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 3
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 5,
+          "remaining": 5
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 11,
+          "remaining": 8
+        }
+      ],
+      "name_norm": "red hot money",
+      "merge_key": "MO:563",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "586",
+      "name": "300X",
+      "price": 30.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=586",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/586.png",
+      "top_prize": 3000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 3000000.0,
+          "prize_text": "$3,000,000",
+          "start": 3,
+          "remaining": 3
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 3,
+          "remaining": 3
+        },
+        {
+          "prize": 30000.0,
+          "prize_text": "$30,000",
+          "start": 9,
+          "remaining": 8
+        },
+        {
+          "prize": 6000.0,
+          "prize_text": "$6,000",
+          "start": 57,
+          "remaining": 50
+        }
+      ],
+      "name_norm": "300x",
+      "merge_key": "MO:586",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "564",
+      "name": "WIN IT ALL",
+      "price": 2.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=564",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/564.png",
+      "top_prize": 25000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": 5,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 6,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 89,
+          "remaining": 36
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 891,
+          "remaining": 336
+        }
+      ],
+      "name_norm": "win it all",
+      "merge_key": "MO:564",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "562",
+      "name": "FULL OF $500S",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=562",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/562.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 3,
+          "remaining": 0
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 6,
+          "remaining": 2
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 3384,
+          "remaining": 1106
+        }
+      ],
+      "name_norm": "full of 500s",
+      "merge_key": "MO:562",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "548",
+      "name": "BLACK DIAMOND",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=548",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/548.png",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 50,
+          "remaining": 24
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 740,
+          "remaining": 381
+        }
+      ],
+      "name_norm": "black diamond",
+      "merge_key": "MO:548",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "557",
+      "name": "$2,000,000* BANKROLL",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=557",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/557.png",
+      "top_prize": 2000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000000.0,
+          "prize_text": "$2,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 2
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 5,
+          "remaining": 3
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 11,
+          "remaining": 5
+        }
+      ],
+      "name_norm": "2000000 bankroll",
+      "merge_key": "MO:557",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "559",
+      "name": "$100,000 FORTUNE",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=559",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/559.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 5,
+          "remaining": 3
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 9,
+          "remaining": 4
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 26,
+          "remaining": 13
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 153,
+          "remaining": 60
+        }
+      ],
+      "name_norm": "100000 fortune",
+      "merge_key": "MO:559",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "558",
+      "name": "MONEY BAGS MULTIPLIER",
+      "price": 2.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=558",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/558.png",
+      "top_prize": 25000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 8,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 88,
+          "remaining": 26
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 908,
+          "remaining": 291
+        }
+      ],
+      "name_norm": "money bags multiplier",
+      "merge_key": "MO:558",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "555",
+      "name": "AMERICA 250",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=555",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/555.png",
+      "top_prize": 250000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 250000.0,
+          "prize_text": "$250,000",
+          "start": 6,
+          "remaining": 2
+        },
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": 16,
+          "remaining": 7
+        },
+        {
+          "prize": 2026.0,
+          "prize_text": "$2,026",
+          "start": 48,
+          "remaining": 24
+        },
+        {
+          "prize": 1776.0,
+          "prize_text": "$1,776",
+          "start": 507,
+          "remaining": 236
+        }
+      ],
+      "name_norm": "america 250",
+      "merge_key": "MO:555",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "556",
+      "name": "JOKERS WILD",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=556",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/556.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 6,
+          "remaining": 3
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 6,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 29,
+          "remaining": 14
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 720,
+          "remaining": 284
+        }
+      ],
+      "name_norm": "jokers wild",
+      "merge_key": "MO:556",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "566",
+      "name": "HOT 7S",
+      "price": 1.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=566",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/566.png",
+      "top_prize": 7777.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 7777.0,
+          "prize_text": "$7,777",
+          "start": 6,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 6,
+          "remaining": 0
+        },
+        {
+          "prize": 777.0,
+          "prize_text": "$777",
+          "start": 34,
+          "remaining": 3
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 48,
+          "remaining": 8
+        }
+      ],
+      "name_norm": "hot 7s",
+      "merge_key": "MO:566",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "560",
+      "name": "$100,000 BINGO MULTIPLIER 25X",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=560",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/560.png",
+      "top_prize": 100005.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100005.0,
+          "prize_text": "$100,005",
+          "start": 4,
+          "remaining": 1
+        },
+        {
+          "prize": 20175.0,
+          "prize_text": "$20,175",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 10100.0,
+          "prize_text": "$10,100",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 5120.0,
+          "prize_text": "$5,120",
+          "start": 8,
+          "remaining": 3
+        }
+      ],
+      "name_norm": "100000 bingo multiplier 25x",
+      "merge_key": "MO:560",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "552",
+      "name": "U.S. SOCCER",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=552",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/552.png",
+      "top_prize": 500.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 2275,
+          "remaining": 287
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": 2987,
+          "remaining": 394
+        },
+        {
+          "prize": 75.0,
+          "prize_text": "$75",
+          "start": 5686,
+          "remaining": 707
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": 18894,
+          "remaining": 2273
+        }
+      ],
+      "name_norm": "u s soccer",
+      "merge_key": "MO:552",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "550",
+      "name": "$250,000 CROSSWORD",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=550",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/550.png",
+      "top_prize": 250000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 250000.0,
+          "prize_text": "$250,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": 10,
+          "remaining": 6
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 46,
+          "remaining": 28
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 650,
+          "remaining": 385
+        }
+      ],
+      "name_norm": "250000 crossword",
+      "merge_key": "MO:550",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "553",
+      "name": "LOOSE CHANGE",
+      "price": 1.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=553",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/553.png",
+      "top_prize": 2500.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2500.0,
+          "prize_text": "$2,500",
+          "start": 7,
+          "remaining": 3
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 11,
+          "remaining": 4
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 17,
+          "remaining": 6
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": 2116,
+          "remaining": 846
+        }
+      ],
+      "name_norm": "loose change",
+      "merge_key": "MO:553",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "549",
+      "name": "$30,000 DOUBLE MATCH",
+      "price": 2.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=549",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/549.png",
+      "top_prize": 30000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 30000.0,
+          "prize_text": "$30,000",
+          "start": 5,
+          "remaining": 3
+        },
+        {
+          "prize": 3000.0,
+          "prize_text": "$3,000",
+          "start": 20,
+          "remaining": 8
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 72,
+          "remaining": 27
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 296,
+          "remaining": 104
+        }
+      ],
+      "name_norm": "30000 double match",
+      "merge_key": "MO:549",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "538",
+      "name": "MONEY",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=538",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/538.png",
+      "top_prize": 2000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000000.0,
+          "prize_text": "$2,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 4,
+          "remaining": 2
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 10,
+          "remaining": 5
+        }
+      ],
+      "name_norm": "money",
+      "merge_key": "MO:538",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "546",
+      "name": "SAPPHIRE 7S",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=546",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/546.png",
+      "top_prize": 77777.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 77777.0,
+          "prize_text": "$77,777",
+          "start": 5,
+          "remaining": 1
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 4,
+          "remaining": 0
+        },
+        {
+          "prize": 7777.0,
+          "prize_text": "$7,777",
+          "start": 12,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 17,
+          "remaining": 0
+        }
+      ],
+      "name_norm": "sapphire 7s",
+      "merge_key": "MO:546",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "554",
+      "name": "500X PAYOUT",
+      "price": 50.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=554",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/554.png",
+      "top_prize": 5000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 5000000.0,
+          "prize_text": "$5,000,000",
+          "start": 3,
+          "remaining": 2
+        },
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 3,
+          "remaining": 3
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 50,
+          "remaining": 39
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 260,
+          "remaining": 193
+        }
+      ],
+      "name_norm": "500x payout",
+      "merge_key": "MO:554",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "544",
+      "name": "LOTERIA",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=544",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/544.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 2
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 27,
+          "remaining": 12
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 524,
+          "remaining": 186
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 151,
+          "remaining": 53
+        }
+      ],
+      "name_norm": "loteria",
+      "merge_key": "MO:544",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "526",
+      "name": "$1,000,000* MONEY BLAST",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=526",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/526.png",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 2,
+          "remaining": 0
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 1
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 16,
+          "remaining": 6
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 262,
+          "remaining": 118
+        }
+      ],
+      "name_norm": "1000000 money blast",
+      "merge_key": "MO:526",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "576",
+      "name": "MILLIONAIRE RICHES",
+      "price": 50.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=576",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/576.png",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 15,
+          "remaining": 12
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 40,
+          "remaining": 30
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 250,
+          "remaining": 184
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 734,
+          "remaining": 550
+        }
+      ],
+      "name_norm": "millionaire riches",
+      "merge_key": "MO:576",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "524",
+      "name": "$50 & $100 BLOWOUT",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=524",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/524.png",
+      "top_prize": 100.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": 83991,
+          "remaining": 43923
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": 372009,
+          "remaining": 195627
+        }
+      ],
+      "name_norm": "50 100 blowout",
+      "merge_key": "MO:524",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "545",
+      "name": "10X THE CASH",
+      "price": 1.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=545",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/545.png",
+      "top_prize": 5000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 6,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 10,
+          "remaining": 2
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 14,
+          "remaining": 4
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": 1855,
+          "remaining": 384
+        }
+      ],
+      "name_norm": "10x the cash",
+      "merge_key": "MO:545",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "536",
+      "name": "$100,000 TAXES PAID",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=536",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/536.png",
+      "top_prize": 138889.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 138889.0,
+          "prize_text": "$138,889",
+          "start": 5,
+          "remaining": 1
+        },
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 2500.0,
+          "prize_text": "$2,500",
+          "start": 17,
+          "remaining": 5
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 141,
+          "remaining": 34
+        }
+      ],
+      "name_norm": "100000 taxes paid",
+      "merge_key": "MO:536",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "537",
+      "name": "20X THE MONEY",
+      "price": 2.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=537",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/537.png",
+      "top_prize": 25000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 8,
+          "remaining": 3
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 88,
+          "remaining": 28
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 891,
+          "remaining": 212
+        }
+      ],
+      "name_norm": "20x the money",
+      "merge_key": "MO:537",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "539",
+      "name": "40TH ANNIVERSARY",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=539",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/539.png",
+      "top_prize": 2000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000000.0,
+          "prize_text": "$2,000,000",
+          "start": 2,
+          "remaining": 0
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 86000.0,
+          "prize_text": "$86,000",
+          "start": 4,
+          "remaining": 2
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 5,
+          "remaining": 2
+        }
+      ],
+      "name_norm": "40th anniversary",
+      "merge_key": "MO:539",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "540",
+      "name": "$1,000 FRENZY",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=540",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/540.png",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 5,
+          "remaining": 3
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 50,
+          "remaining": 17
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 1595,
+          "remaining": 708
+        }
+      ],
+      "name_norm": "1000 frenzy",
+      "merge_key": "MO:540",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "541",
+      "name": "$500 FRENZY",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=541",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/541.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 0
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 6,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 30,
+          "remaining": 4
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 2527,
+          "remaining": 140
+        }
+      ],
+      "name_norm": "500 frenzy",
+      "merge_key": "MO:541",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "542",
+      "name": "$100 FRENZY",
+      "price": 2.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=542",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/542.png",
+      "top_prize": 25000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 2500.0,
+          "prize_text": "$2,500",
+          "start": 5,
+          "remaining": 3
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 24,
+          "remaining": 12
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": 13954,
+          "remaining": 7051
+        }
+      ],
+      "name_norm": "100 frenzy",
+      "merge_key": "MO:542",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "543",
+      "name": "$50 FRENZY",
+      "price": 1.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=543",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/543.png",
+      "top_prize": 2500.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2500.0,
+          "prize_text": "$2,500",
+          "start": 6,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 8,
+          "remaining": 2
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 12,
+          "remaining": 1
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": 1466,
+          "remaining": 193
+        }
+      ],
+      "name_norm": "50 frenzy",
+      "merge_key": "MO:543",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "528",
+      "name": "COSMIC CROSSWORD",
+      "price": 3.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=528",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/528.png",
+      "top_prize": 50000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 10,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 28,
+          "remaining": 5
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 115,
+          "remaining": 17
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 568,
+          "remaining": 106
+        }
+      ],
+      "name_norm": "cosmic crossword",
+      "merge_key": "MO:528",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "533",
+      "name": "MYSTERY PRIZE CROSSWORD",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=533",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/533.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 8,
+          "remaining": 2
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 8,
+          "remaining": 1
+        },
+        {
+          "prize": 2500.0,
+          "prize_text": "$2,500",
+          "start": 32,
+          "remaining": 4
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 40,
+          "remaining": 6
+        }
+      ],
+      "name_norm": "mystery prize crossword",
+      "merge_key": "MO:533",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "527",
+      "name": "MONEY MONEY MONEY",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=527",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/527.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 6,
+          "remaining": 0
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 6,
+          "remaining": 0
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 29,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 720,
+          "remaining": 73
+        }
+      ],
+      "name_norm": "money money money",
+      "merge_key": "MO:527",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "551",
+      "name": "SUPER 7S",
+      "price": 30.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=551",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/551.png",
+      "top_prize": 3000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 3000000.0,
+          "prize_text": "$3,000,000",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 3,
+          "remaining": 2
+        },
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": 9,
+          "remaining": 4
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 62,
+          "remaining": 34
+        }
+      ],
+      "name_norm": "super 7s",
+      "merge_key": "MO:551",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "523",
+      "name": "MAGNIFICENT MILLIONS",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=523",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/523.png",
+      "top_prize": 2000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000000.0,
+          "prize_text": "$2,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 0
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 11,
+          "remaining": 3
+        }
+      ],
+      "name_norm": "magnificent millions",
+      "merge_key": "MO:523",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "520",
+      "name": "TETRIS",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=520",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/520.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 0
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 2,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 10,
+          "remaining": 3
+        }
+      ],
+      "name_norm": "tetris",
+      "merge_key": "MO:520",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "521",
+      "name": "WIN IT ALL",
+      "price": 2.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=521",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/521.png",
+      "top_prize": 25000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": 5,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 6,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 91,
+          "remaining": 7
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 887,
+          "remaining": 115
+        }
+      ],
+      "name_norm": "win it all",
+      "merge_key": "MO:521",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "517",
+      "name": "FAT WALLET",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=517",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/517.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 1
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 4,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 18,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 80,
+          "remaining": 8
+        }
+      ],
+      "name_norm": "fat wallet",
+      "merge_key": "MO:517",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "511",
+      "name": "GOLD RUSH",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=511",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/511.png",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 2,
+          "remaining": 0
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 5,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 50,
+          "remaining": 14
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 771,
+          "remaining": 227
+        }
+      ],
+      "name_norm": "gold rush",
+      "merge_key": "MO:511",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "518",
+      "name": "FAST $50S",
+      "price": 1.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=518",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/518.png",
+      "top_prize": 2500.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2500.0,
+          "prize_text": "$2,500",
+          "start": 7,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 10,
+          "remaining": 2
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 15,
+          "remaining": 2
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": 2015,
+          "remaining": 361
+        }
+      ],
+      "name_norm": "fast 50s",
+      "merge_key": "MO:518",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "509",
+      "name": "50X",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=509",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/509.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 6,
+          "remaining": 0
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 10,
+          "remaining": 3
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 30,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 682,
+          "remaining": 41
+        }
+      ],
+      "name_norm": "50x",
+      "merge_key": "MO:509",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "532",
+      "name": "$2,000,000* PLATINUM PAYOUT",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=532",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/532.png",
+      "top_prize": 2000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000000.0,
+          "prize_text": "$2,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 2
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 11,
+          "remaining": 4
+        }
+      ],
+      "name_norm": "2000000 platinum payout",
+      "merge_key": "MO:532",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "519",
+      "name": "$100 & $200 BLOWOUT",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=519",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/519.png",
+      "top_prize": 200.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": 52343,
+          "remaining": 6882
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": 231869,
+          "remaining": 31249
+        }
+      ],
+      "name_norm": "100 200 blowout",
+      "merge_key": "MO:519",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "515",
+      "name": "TRIPLE 333",
+      "price": 2.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=515",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/515.png",
+      "top_prize": 33333.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 33333.0,
+          "prize_text": "$33,333",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 3333.0,
+          "prize_text": "$3,333",
+          "start": 5,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 46,
+          "remaining": 11
+        },
+        {
+          "prize": 333.0,
+          "prize_text": "$333",
+          "start": 448,
+          "remaining": 125
+        }
+      ],
+      "name_norm": "triple 333",
+      "merge_key": "MO:515",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "508",
+      "name": "$250 MILLION EXTRAVAGANZA",
+      "price": 50.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=508",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/508.png",
+      "top_prize": 5000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 5000000.0,
+          "prize_text": "$5,000,000",
+          "start": 3,
+          "remaining": 2
+        },
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 3,
+          "remaining": 2
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 50,
+          "remaining": 30
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 260,
+          "remaining": 153
+        }
+      ],
+      "name_norm": "250 million extravaganza",
+      "merge_key": "MO:508",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "516",
+      "name": "$2,000,000* JACKPOT FORTUNE",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=516",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/516.png",
+      "top_prize": 2000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000000.0,
+          "prize_text": "$2,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 3
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 11,
+          "remaining": 5
+        }
+      ],
+      "name_norm": "2000000 jackpot fortune",
+      "merge_key": "MO:516",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "512",
+      "name": "BREAK THE BANK",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=512",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/512.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 6,
+          "remaining": 1
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 6,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 29,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 720,
+          "remaining": 39
+        }
+      ],
+      "name_norm": "break the bank",
+      "merge_key": "MO:512",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "506",
+      "name": "EXTREME GREEN",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=506",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/506.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 5,
+          "remaining": 1
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 9,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 26,
+          "remaining": 3
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 153,
+          "remaining": 15
+        }
+      ],
+      "name_norm": "extreme green",
+      "merge_key": "MO:506",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "488",
+      "name": "200X CASH BLITZ",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=488",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/488.png",
+      "top_prize": 2000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000000.0,
+          "prize_text": "$2,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 2
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 11,
+          "remaining": 8
+        }
+      ],
+      "name_norm": "200x cash blitz",
+      "merge_key": "MO:488",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "497",
+      "name": "CASH BOX BINGO",
+      "price": 3.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=497",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/497.png",
+      "top_prize": 55558.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 55558.0,
+          "prize_text": "$55,558",
+          "start": 6,
+          "remaining": 0
+        },
+        {
+          "prize": 25003.0,
+          "prize_text": "$25,003",
+          "start": 3,
+          "remaining": 0
+        },
+        {
+          "prize": 10003.0,
+          "prize_text": "$10,003",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 3003.0,
+          "prize_text": "$3,003",
+          "start": 12,
+          "remaining": 2
+        }
+      ],
+      "name_norm": "cash box bingo",
+      "merge_key": "MO:497",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "492",
+      "name": "MONOPOLY DOUBLER™",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=492",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/492.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 3,
+          "remaining": 0
+        },
+        {
+          "prize": 2000.0,
+          "prize_text": "$2,000",
+          "start": 8,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 20,
+          "remaining": 4
+        }
+      ],
+      "name_norm": "monopoly doubler",
+      "merge_key": "MO:492",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "493",
+      "name": "$1,000,000* CASH CRAZE",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=493",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/493.png",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 5,
+          "remaining": 0
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 50,
+          "remaining": 11
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 755,
+          "remaining": 162
+        }
+      ],
+      "name_norm": "1000000 cash craze",
+      "merge_key": "MO:493",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "495",
+      "name": "$100,000 CASH CRAZE",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=495",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/495.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 1
+        },
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 2500.0,
+          "prize_text": "$2,500",
+          "start": 18,
+          "remaining": 7
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 296,
+          "remaining": 83
+        }
+      ],
+      "name_norm": "100000 cash craze",
+      "merge_key": "MO:495",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "502",
+      "name": "DIAMONDS & GOLD",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=502",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/502.png",
+      "top_prize": 2000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000000.0,
+          "prize_text": "$2,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 3
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 11,
+          "remaining": 7
+        }
+      ],
+      "name_norm": "diamonds gold",
+      "merge_key": "MO:502",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "490",
+      "name": "BIG CASH RICHES",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=490",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/490.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 7,
+          "remaining": 0
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 6,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 29,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 769,
+          "remaining": 114
+        }
+      ],
+      "name_norm": "big cash riches",
+      "merge_key": "MO:490",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "494",
+      "name": "$3 MILLION* SUPREME",
+      "price": 30.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=494",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/494.png",
+      "top_prize": 3000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 3000000.0,
+          "prize_text": "$3,000,000",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 3,
+          "remaining": 0
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 18,
+          "remaining": 4
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 42,
+          "remaining": 15
+        }
+      ],
+      "name_norm": "3 million supreme",
+      "merge_key": "MO:494",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "486",
+      "name": "HEAPS OF $500S",
+      "price": 5.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=486",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/486.png",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 6,
+          "remaining": 2
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 8,
+          "remaining": 1
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": 4092,
+          "remaining": 874
+        }
+      ],
+      "name_norm": "heaps of 500s",
+      "merge_key": "MO:486",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "471",
+      "name": "$1,000,000 WINNINGS",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=471",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/471.png",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 2,
+          "remaining": 0
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 5,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 50,
+          "remaining": 7
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 745,
+          "remaining": 116
+        }
+      ],
+      "name_norm": "1000000 winnings",
+      "merge_key": "MO:471",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "453",
+      "name": "300X",
+      "price": 30.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=453",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/453.png",
+      "top_prize": 3000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 3000000.0,
+          "prize_text": "$3,000,000",
+          "start": 3,
+          "remaining": 0
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 3,
+          "remaining": 1
+        },
+        {
+          "prize": 30000.0,
+          "prize_text": "$30,000",
+          "start": 9,
+          "remaining": 0
+        },
+        {
+          "prize": 6000.0,
+          "prize_text": "$6,000",
+          "start": 57,
+          "remaining": 11
+        }
+      ],
+      "name_norm": "300x",
+      "merge_key": "MO:453",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "448",
+      "name": "$1,000,000 CASH PAYOUT",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=448",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/448.png",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 5,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 50,
+          "remaining": 10
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 739,
+          "remaining": 177
+        }
+      ],
+      "name_norm": "1000000 cash payout",
+      "merge_key": "MO:448",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "421",
+      "name": "500X",
+      "price": 50.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=421",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/421_p4_itvm_card.gif",
+      "top_prize": 5000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 5000000.0,
+          "prize_text": "$5,000,000",
+          "start": 3,
+          "remaining": 0
+        },
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 6,
+          "remaining": 0
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 50,
+          "remaining": 5
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 250,
+          "remaining": 39
+        }
+      ],
+      "name_norm": "500x",
+      "merge_key": "MO:421",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "405",
+      "name": "$1,000,000 MONEY MULTIPLIER",
+      "price": 10.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=405",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/tile/405.png",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": 5,
+          "remaining": 0
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": 50,
+          "remaining": 6
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": 741,
+          "remaining": 102
+        }
+      ],
+      "name_norm": "1000000 money multiplier",
+      "merge_key": "MO:405",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "MO",
+      "game_id": "359",
+      "name": "24K GOLD",
+      "price": 20.0,
+      "url": "https://www.molottery.com/scratchers.do?method=d&game=359",
+      "link_type": "game",
+      "image_url": "https://www.molottery.com/media/scratchers/ITVM/359.gif",
+      "top_prize": 2000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000000.0,
+          "prize_text": "$2,000,000",
+          "start": 2,
+          "remaining": 1
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": 4,
+          "remaining": 1
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": 5,
+          "remaining": 0
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": 11,
+          "remaining": 2
+        }
+      ],
+      "name_norm": "24k gold",
+      "merge_key": "MO:359",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    }
+  ]
+}

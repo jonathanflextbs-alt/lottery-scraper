@@ -1,0 +1,6617 @@
+{
+  "state": "KY",
+  "tier": "B",
+  "updated_at": "2026-12-09T23:36:39+00:00",
+  "count": 87,
+  "direct_game_links": 0,
+  "games": [
+    {
+      "state": "KY",
+      "game_id": "848",
+      "name": "$1,000,000 Luck",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY848CV-V7.jpg",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.57,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 862000.0,
+          "prize_text": "$862,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": null,
+          "remaining": 7
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 28
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 342
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 3556
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 9080
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 31960
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 31861
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 32054
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 32359
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 129035
+        }
+      ],
+      "name_norm": "1000000 luck",
+      "merge_key": "KY:848",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "113",
+      "name": "$100,000 Jackpot",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY113CV.jpg",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.67,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 91
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 179
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 3104
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 5063
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 14268
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 55094
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 203512
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 225694
+        }
+      ],
+      "name_norm": "100000 jackpot",
+      "merge_key": "KY:113",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "170",
+      "name": "$100,000 Winter Spectacular",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY170_CV_v8.jpg",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.83,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": null,
+          "remaining": 3
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 147
+        },
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 286
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 2212
+        },
+        {
+          "prize": 75.0,
+          "prize_text": "$75",
+          "start": null,
+          "remaining": 4710
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 33108
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 18932
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 56912
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 151847
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 228650
+        }
+      ],
+      "name_norm": "100000 winter spectacular",
+      "merge_key": "KY:170",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "841",
+      "name": "$1000 Loaded!",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY841CV-V5.jpg-resize.jpg",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.27,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 1584
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 3808
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 14473
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 14493
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 29224
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 59210
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 148895
+        }
+      ],
+      "name_norm": "1000 loaded",
+      "merge_key": "KY:841",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "152",
+      "name": "$10 Set For Life",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY152FOGCV_V6.jpg",
+      "top_prize": 1040000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.92,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 686000.0,
+          "prize_text": "$686,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": null,
+          "remaining": 13
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 225
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 406
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 540
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 675
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 6838
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 54815
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 55201
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 137701
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 167923
+        }
+      ],
+      "name_norm": "10 set for life",
+      "merge_key": "KY:152",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "710",
+      "name": "$1 Break Fort Knox",
+      "price": 1.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/1_BreakFortKnox_710.jpg",
+      "top_prize": 5000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.85,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 8
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 1303
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 4911
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 16314
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 26458
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 53579
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 214663
+        },
+        {
+          "prize": 2.0,
+          "prize_text": "$2",
+          "start": null,
+          "remaining": 564419
+        },
+        {
+          "prize": 1.0,
+          "prize_text": "$1",
+          "start": null,
+          "remaining": 792611
+        }
+      ],
+      "name_norm": "1 break fort knox",
+      "merge_key": "KY:710",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "155",
+      "name": "$1 Set For Life",
+      "price": 1.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY155FOGCV_V5.jpg",
+      "top_prize": 104000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.83,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 68000.0,
+          "prize_text": "$68,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 630
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 1602
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 16825
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 16865
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 33824
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 153357
+        },
+        {
+          "prize": 2.0,
+          "prize_text": "$2",
+          "start": null,
+          "remaining": 346036
+        },
+        {
+          "prize": 1.0,
+          "prize_text": "$1",
+          "start": null,
+          "remaining": 508470
+        }
+      ],
+      "name_norm": "1 set for life",
+      "merge_key": "KY:155",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "810",
+      "name": "$2,000,000 Diamond Dazzler",
+      "price": 30.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY810.jpg",
+      "top_prize": 2000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.12,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1742000.0,
+          "prize_text": "$1,742,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": null,
+          "remaining": 25
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 36
+        },
+        {
+          "prize": 2500.0,
+          "prize_text": "$2,500",
+          "start": null,
+          "remaining": 82
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 544
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 5677
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 9907
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 11127
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 43724
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 43883
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 306899
+        }
+      ],
+      "name_norm": "2000000 diamond dazzler",
+      "merge_key": "KY:810",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "147",
+      "name": "$200,000 Crossword",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY-147_CV_PEC1.jpg",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.38,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 49
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 92
+        },
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 988
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 25981
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 7439
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 19634
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 117583
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 176563
+        }
+      ],
+      "name_norm": "200000 crossword",
+      "merge_key": "KY:147",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "115",
+      "name": "$200,000 Lion's Share",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY115CV_v3.jpg",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.38,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": null,
+          "remaining": 4
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 580
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 1334
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 14766
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 16572
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 19047
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 76063
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 153096
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 57836
+        }
+      ],
+      "name_norm": "200000 lion s share",
+      "merge_key": "KY:115",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "141",
+      "name": "$200,000 Max",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY141CVV9.jpg",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.87,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 373
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 346
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 1298
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 4103
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 23707
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 11862
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 72365
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 73207
+        }
+      ],
+      "name_norm": "200000 max",
+      "merge_key": "KY:141",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "793",
+      "name": "$200,000 Nest Egg ®",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY793CV-V7.jpg",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.37,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 4
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 168
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 1371
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 6254
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 12727
+        },
+        {
+          "prize": 60.0,
+          "prize_text": "$60",
+          "start": null,
+          "remaining": 25490
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 50684
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 102622
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 259317
+        }
+      ],
+      "name_norm": "200000 nest egg",
+      "merge_key": "KY:793",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "158",
+      "name": "$200,000 Wild Cherries",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY158_CV_V8.jpg",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.72,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 38
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 199
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 1195
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 6100
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 4471
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 16213
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 124908
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 250621
+        }
+      ],
+      "name_norm": "200000 wild cherries",
+      "merge_key": "KY:158",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "151",
+      "name": "$20 Set For Life",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY151FOGCV_V4.jpg",
+      "top_prize": 2080000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.4,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1372000.0,
+          "prize_text": "$1,372,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": null,
+          "remaining": 17
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 403
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 803
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 4171
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 23995
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 23892
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 63723
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 63949
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 191568
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 192345
+        }
+      ],
+      "name_norm": "20 set for life",
+      "merge_key": "KY:151",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "154",
+      "name": "$2 Set For Life",
+      "price": 2.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY154FOGCV_V5-PEC1.jpg",
+      "top_prize": 208000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.77,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 137000.0,
+          "prize_text": "$137,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 237
+        },
+        {
+          "prize": 75.0,
+          "prize_text": "$75",
+          "start": null,
+          "remaining": 419
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 1272
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 2553
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 10308
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 62388
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 104973
+        },
+        {
+          "prize": 2.0,
+          "prize_text": "$2",
+          "start": null,
+          "remaining": 153648
+        }
+      ],
+      "name_norm": "2 set for life",
+      "merge_key": "KY:154",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "150",
+      "name": "$30 Set For Life",
+      "price": 30.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/_KY150FOGCV_V6.jpg",
+      "top_prize": 3120000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.51,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2059000.0,
+          "prize_text": "$2,059,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 30000.0,
+          "prize_text": "$30,000",
+          "start": null,
+          "remaining": 14
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 332
+        },
+        {
+          "prize": 2000.0,
+          "prize_text": "$2,000",
+          "start": null,
+          "remaining": 654
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 2657
+        },
+        {
+          "prize": 600.0,
+          "prize_text": "$600",
+          "start": null,
+          "remaining": 3863
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 3846
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 3877
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 51570
+        },
+        {
+          "prize": 75.0,
+          "prize_text": "$75",
+          "start": null,
+          "remaining": 13207
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 206010
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 155285
+        }
+      ],
+      "name_norm": "30 set for life",
+      "merge_key": "KY:150",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "953",
+      "name": "$5,000,000 Fortune",
+      "price": 50.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY953-CV.jpg",
+      "top_prize": 5000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 2.77,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 3400000.0,
+          "prize_text": "$3,400,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 30
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 1117
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 3548
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 1782
+        },
+        {
+          "prize": 75.0,
+          "prize_text": "$75",
+          "start": null,
+          "remaining": 33983
+        }
+      ],
+      "name_norm": "5000000 fortune",
+      "merge_key": "KY:953",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "973",
+      "name": "$50, $100, & $500 Blowout",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY973CV_Pulse1.jpg",
+      "top_prize": 500.0,
+      "top_prize_remaining": null,
+      "overall_odds": 9.75,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 5315
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 33760
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 169072
+        }
+      ],
+      "name_norm": "50 100 500 blowout",
+      "merge_key": "KY:973",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "168",
+      "name": "$500,000 Snowfall",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY168_CV_V10.jpg",
+      "top_prize": 500000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.91,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500000.0,
+          "prize_text": "$500,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 83
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 4865
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 687
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 6828
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 18299
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 36616
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 74001
+        }
+      ],
+      "name_norm": "500000 snowfall",
+      "merge_key": "KY:168",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "980",
+      "name": "$500 Cash!",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/$500-Cash-gif.gif",
+      "top_prize": 500.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.98,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 1784
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 4995
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 7101
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 12400
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 12791
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 158249
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 145717
+        }
+      ],
+      "name_norm": "500 cash",
+      "merge_key": "KY:980",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "169",
+      "name": "$5 Million Money Maker",
+      "price": 50.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY169_CV_V8-1.jpg",
+      "top_prize": 5000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.47,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 3300000.0,
+          "prize_text": "$3,300,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": null,
+          "remaining": 4
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": null,
+          "remaining": 4
+        },
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": null,
+          "remaining": 12
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": null,
+          "remaining": 72
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 155
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 1406
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 16673
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 56941
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 486407
+        }
+      ],
+      "name_norm": "5 million money maker",
+      "merge_key": "KY:169",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "153",
+      "name": "$5 Set For Life",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY153CV_V4.jpg",
+      "top_prize": 520000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.14,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 343000.0,
+          "prize_text": "$343,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 96
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 365
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 1224
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 9848
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 22087
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 29637
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 118430
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 238692
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 303053
+        }
+      ],
+      "name_norm": "5 set for life",
+      "merge_key": "KY:153",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "114",
+      "name": "$600 Lion's Share",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY114-CV.jpg",
+      "top_prize": 600.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.14,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 600.0,
+          "prize_text": "$600",
+          "start": null,
+          "remaining": 964
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 1383
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 22157
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 22017
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 21993
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 44127
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 132762
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 177968
+        }
+      ],
+      "name_norm": "600 lion s share",
+      "merge_key": "KY:114",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "139",
+      "name": "$750,000 Extravaganza",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY139CV_P1_v5.jpg",
+      "top_prize": 750000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.02,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 750000.0,
+          "prize_text": "$750,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 6
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 118
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 411
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 662
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 1473
+        },
+        {
+          "prize": 60.0,
+          "prize_text": "$60",
+          "start": null,
+          "remaining": 3005
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 3135
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 35002
+        }
+      ],
+      "name_norm": "750000 extravaganza",
+      "merge_key": "KY:139",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "142",
+      "name": "24K Gold",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY142CVV6.jpg",
+      "top_prize": 500000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.95,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500000.0,
+          "prize_text": "$500,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": null,
+          "remaining": 117
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 72
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 201
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 971
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 13721
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 20767
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 27685
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 43290
+        }
+      ],
+      "name_norm": "24k gold",
+      "merge_key": "KY:142",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "132",
+      "name": "Big Bonus Blowout",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/Big-Bonus-Blowout.gif",
+      "top_prize": 550.0,
+      "top_prize_remaining": null,
+      "overall_odds": 9.76,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 550.0,
+          "prize_text": "$550",
+          "start": null,
+          "remaining": 710
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 1034
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 4404
+        },
+        {
+          "prize": 150.0,
+          "prize_text": "$150",
+          "start": null,
+          "remaining": 3761
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 136688
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 273195
+        }
+      ],
+      "name_norm": "big bonus blowout",
+      "merge_key": "KY:132",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "759",
+      "name": "Bingo",
+      "price": 3.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/yellow250.jpg",
+      "top_prize": 25000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.59,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": null,
+          "remaining": 31
+        },
+        {
+          "prize": 2000.0,
+          "prize_text": "$2,000",
+          "start": null,
+          "remaining": 202
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 477
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 1173
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 2440
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 23756
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 92840
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 141599
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 149498
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 302536
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 1243960
+        },
+        {
+          "prize": 3.0,
+          "prize_text": "$3",
+          "start": null,
+          "remaining": 2323093
+        }
+      ],
+      "name_norm": "bingo",
+      "merge_key": "KY:759",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "134",
+      "name": "Bingo Crossword",
+      "price": 3.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY-134_cv_v10pec.jpg",
+      "top_prize": 40000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.89,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 40000.0,
+          "prize_text": "$40,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 600.0,
+          "prize_text": "$600",
+          "start": null,
+          "remaining": 13
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 34
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 2451
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 4067
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 7992
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 17292
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 31245
+        },
+        {
+          "prize": 3.0,
+          "prize_text": "$3",
+          "start": null,
+          "remaining": 52510
+        }
+      ],
+      "name_norm": "bingo crossword",
+      "merge_key": "KY:134",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "122",
+      "name": "Black Diamond Dazzler",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY122-CV.jpg",
+      "top_prize": 250000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.49,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 250000.0,
+          "prize_text": "$250,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 1228
+        },
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 2387
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 4726
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 7607
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 40404
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 67456
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 110055
+        }
+      ],
+      "name_norm": "black diamond dazzler",
+      "merge_key": "KY:122",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "994",
+      "name": "Bluegrass Blowout",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY994CV_v6.jpg",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.12,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": null,
+          "remaining": 8
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 35
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 588
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 3985
+        },
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 8729
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 23408
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 35474
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 235376
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 118850
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 717660
+        }
+      ],
+      "name_norm": "bluegrass blowout",
+      "merge_key": "KY:994",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "930",
+      "name": "Bonus Blowout",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/Bonus-Blowout.gif",
+      "top_prize": 550.0,
+      "top_prize_remaining": null,
+      "overall_odds": 9.76,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 550.0,
+          "prize_text": "$550",
+          "start": null,
+          "remaining": 74
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 122
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 447
+        },
+        {
+          "prize": 150.0,
+          "prize_text": "$150",
+          "start": null,
+          "remaining": 383
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 14834
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 30496
+        }
+      ],
+      "name_norm": "bonus blowout",
+      "merge_key": "KY:930",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "987",
+      "name": "Cash Bonus",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY987CV.jpg",
+      "top_prize": 500000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 2.61,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500000.0,
+          "prize_text": "$500,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": null,
+          "remaining": 6
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 51
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 564
+        },
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 1316
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 5530
+        },
+        {
+          "prize": 75.0,
+          "prize_text": "$75",
+          "start": null,
+          "remaining": 14731
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 14939
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 74170
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 59450
+        }
+      ],
+      "name_norm": "cash bonus",
+      "merge_key": "KY:987",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "146",
+      "name": "Cash Overload",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY146CV_v6.jpg",
+      "top_prize": 50000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.11,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 5220
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 3747
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 8704
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 17527
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 26289
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 52686
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 238726
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 295568
+        }
+      ],
+      "name_norm": "cash overload",
+      "merge_key": "KY:146",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "159",
+      "name": "Chills & Bills",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY159CHILLSBILLS_CV_V7.jpg",
+      "top_prize": 50000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.71,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 124
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 325
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 1903
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 10979
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 6916
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 20920
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 64465
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 90289
+        }
+      ],
+      "name_norm": "chills bills",
+      "merge_key": "KY:159",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "758",
+      "name": "Crossword",
+      "price": 3.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/ezgif.com-gif-maker-21.gif",
+      "top_prize": 25000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.86,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": null,
+          "remaining": 13
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 904
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 4283
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 20331
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 85672
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 123077
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 128799
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 256466
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 1314974
+        },
+        {
+          "prize": 3.0,
+          "prize_text": "$3",
+          "start": null,
+          "remaining": 1671385
+        }
+      ],
+      "name_norm": "crossword",
+      "merge_key": "KY:758",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "128",
+      "name": "Deluxe Gold",
+      "price": 30.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY128CV_v7.jpg",
+      "top_prize": 1500000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.91,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 24
+        },
+        {
+          "prize": 3000.0,
+          "prize_text": "$3,000",
+          "start": null,
+          "remaining": 36
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 360
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 809
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 3507
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 14246
+        },
+        {
+          "prize": 60.0,
+          "prize_text": "$60",
+          "start": null,
+          "remaining": 66906
+        }
+      ],
+      "name_norm": "deluxe gold",
+      "merge_key": "KY:128",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "131",
+      "name": "Diamonds",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY-131CV240DPIv1.jpg",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.95,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 30
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 171
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 1754
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 2688
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 7970
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 41329
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 162811
+        }
+      ],
+      "name_norm": "diamonds",
+      "merge_key": "KY:131",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "130",
+      "name": "Did I Win?",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY130CV.jpg",
+      "top_prize": 50000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.09,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": null,
+          "remaining": 4
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 120
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 285
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 4856
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 10536
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 34994
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 280090
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 249871
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 281695
+        }
+      ],
+      "name_norm": "did i win",
+      "merge_key": "KY:130",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "103",
+      "name": "Double Up",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/Double-Up-Image.gif",
+      "top_prize": 500000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.58,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500000.0,
+          "prize_text": "$500,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 10
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 54
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 156
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 1400
+        },
+        {
+          "prize": 80.0,
+          "prize_text": "$80",
+          "start": null,
+          "remaining": 6969
+        },
+        {
+          "prize": 60.0,
+          "prize_text": "$60",
+          "start": null,
+          "remaining": 9203
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 11560
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 74280
+        }
+      ],
+      "name_norm": "double up",
+      "merge_key": "KY:103",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "120",
+      "name": "Electric Diamonds",
+      "price": 3.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY120-CVv12.jpg",
+      "top_prize": 50000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.98,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 15
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 70
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 304
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 4028
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 7537
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 3855
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 8478
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 39236
+        },
+        {
+          "prize": 3.0,
+          "prize_text": "$3",
+          "start": null,
+          "remaining": 52122
+        }
+      ],
+      "name_norm": "electric diamonds",
+      "merge_key": "KY:120",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "138",
+      "name": "Emerald 10's",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY138CV_v6.jpg",
+      "top_prize": 150000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.95,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 150000.0,
+          "prize_text": "$150,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 423
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 344
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 1961
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 4849
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 32700
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 59446
+        }
+      ],
+      "name_norm": "emerald 10 s",
+      "merge_key": "KY:138",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "757",
+      "name": "Fastest Road to $3 Million™",
+      "price": 30.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/scratchOff_757.gif",
+      "top_prize": 3000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 2.6,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2514835.0,
+          "prize_text": "$2,514,835",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": null,
+          "remaining": 31
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": null,
+          "remaining": 114
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 231
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 23279
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 40654
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 116267
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 116245
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 348010
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 697905
+        }
+      ],
+      "name_norm": "fastest road to 3 million",
+      "merge_key": "KY:757",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "157",
+      "name": "Fun 5's",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY157CVV7.jpg",
+      "top_prize": 75000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.8,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 75000.0,
+          "prize_text": "$75,000",
+          "start": null,
+          "remaining": 4
+        },
+        {
+          "prize": 2500.0,
+          "prize_text": "$2,500",
+          "start": null,
+          "remaining": 73
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 241
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 2400
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 6457
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 29436
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 29567
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 88745
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 237329
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 388087
+        }
+      ],
+      "name_norm": "fun 5 s",
+      "merge_key": "KY:157",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "126",
+      "name": "Hamilton",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY126CV_v7.jpg",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.46,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 4
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 399
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 1900
+        },
+        {
+          "prize": 150.0,
+          "prize_text": "$150",
+          "start": null,
+          "remaining": 3122
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 10483
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 47655
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 72338
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 74072
+        }
+      ],
+      "name_norm": "hamilton",
+      "merge_key": "KY:126",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "944",
+      "name": "HIT $250",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY944CV-V7.jpg",
+      "top_prize": 250.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.52,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 444
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 2941
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 8816
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 8907
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 8963
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 27051
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 91797
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 117425
+        }
+      ],
+      "name_norm": "hit 250",
+      "merge_key": "KY:944",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "165",
+      "name": "Holiday Gold - Winter Green - Festive Red",
+      "price": 2.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/Holiday-Gold-gif.gif",
+      "top_prize": 20000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.73,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 52
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 368
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 6263
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 29891
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 20091
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 81432
+        },
+        {
+          "prize": 2.0,
+          "prize_text": "$2",
+          "start": null,
+          "remaining": 188630
+        }
+      ],
+      "name_norm": "holiday gold winter green festive red",
+      "merge_key": "KY:165",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "167",
+      "name": "Holiday Riches",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY167CVv6-1.jpg",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.84,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 30
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 125
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 3837
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 7236
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 3355
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 18217
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 18290
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 46553
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 46789
+        }
+      ],
+      "name_norm": "holiday riches",
+      "merge_key": "KY:167",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "119",
+      "name": "Hot Money Multiplier",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY119CV_v5.jpg",
+      "top_prize": 500000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.59,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500000.0,
+          "prize_text": "$500,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": null,
+          "remaining": 4
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 26
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 633
+        },
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 1393
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 4560
+        },
+        {
+          "prize": 75.0,
+          "prize_text": "$75",
+          "start": null,
+          "remaining": 9135
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 9995
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 7744
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 31332
+        }
+      ],
+      "name_norm": "hot money multiplier",
+      "merge_key": "KY:119",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "171",
+      "name": "Instant Jackpot",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY171_CV_V7.jpg",
+      "top_prize": 150000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.66,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 150000.0,
+          "prize_text": "$150,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": null,
+          "remaining": 4
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 29
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 385
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 1648
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 15374
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 30550
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 6032
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 116672
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 194792
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 272615
+        }
+      ],
+      "name_norm": "instant jackpot",
+      "merge_key": "KY:171",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "110",
+      "name": "Instant Millionaire",
+      "price": 50.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY110CV_v8.jpg",
+      "top_prize": 3000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.47,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000000.0,
+          "prize_text": "$2,000,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": null,
+          "remaining": 12
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 43
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 84
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 6478
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 22418
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 190872
+        }
+      ],
+      "name_norm": "instant millionaire",
+      "merge_key": "KY:110",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "127",
+      "name": "Jackson",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY127CV_v8.jpg",
+      "top_prize": 500000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 2.68,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500000.0,
+          "prize_text": "$500,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": null,
+          "remaining": 4
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 57
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 589
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 5029
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 5606
+        },
+        {
+          "prize": 75.0,
+          "prize_text": "$75",
+          "start": null,
+          "remaining": 7971
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 16022
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 80568
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 65052
+        }
+      ],
+      "name_norm": "jackson",
+      "merge_key": "KY:127",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "135",
+      "name": "Kentucky Humane Society™",
+      "price": 2.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KHS-115.gif",
+      "top_prize": 30000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.64,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 30000.0,
+          "prize_text": "$30,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 26
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 39
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 123
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 196
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 1492
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 11086
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 22715
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 65663
+        },
+        {
+          "prize": 2.0,
+          "prize_text": "$2",
+          "start": null,
+          "remaining": 85469
+        }
+      ],
+      "name_norm": "kentucky humane society",
+      "merge_key": "KY:135",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "966",
+      "name": "Kentucky Jackpot",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY966-CV.jpg",
+      "top_prize": 125000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.52,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 125000.0,
+          "prize_text": "$125,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 12
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 41
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 4320
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 14288
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 26559
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 26626
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 159855
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 149941
+        }
+      ],
+      "name_norm": "kentucky jackpot",
+      "merge_key": "KY:966",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "136",
+      "name": "King of Spades",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY136CVV8.jpg",
+      "top_prize": 500.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.11,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 3788
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 3375
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 26055
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 50136
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 50143
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 276919
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 202816
+        }
+      ],
+      "name_norm": "king of spades",
+      "merge_key": "KY:136",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "125",
+      "name": "Lincoln",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY125-CV.jpg",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.81,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 59
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 306
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 3165
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 4779
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 14210
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 55343
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 224633
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 189365
+        }
+      ],
+      "name_norm": "lincoln",
+      "merge_key": "KY:125",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "116",
+      "name": "Lucky Streak",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY116CV.jpg",
+      "top_prize": 750000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 2.63,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 750000.0,
+          "prize_text": "$750,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": null,
+          "remaining": 6
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 54
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 471
+        },
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 1108
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 4656
+        },
+        {
+          "prize": 75.0,
+          "prize_text": "$75",
+          "start": null,
+          "remaining": 14799
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 14903
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 74603
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 59857
+        }
+      ],
+      "name_norm": "lucky streak",
+      "merge_key": "KY:116",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "747",
+      "name": "Max-A-Million",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/ezgif.com-gif-maker-6.gif",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.61,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 838278.0,
+          "prize_text": "$838,278",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": null,
+          "remaining": 9
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 49
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 1235
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 3590
+        },
+        {
+          "prize": 400.0,
+          "prize_text": "$400",
+          "start": null,
+          "remaining": 4610
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 6050
+        },
+        {
+          "prize": 150.0,
+          "prize_text": "$150",
+          "start": null,
+          "remaining": 7347
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 42322
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 48795
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 49684
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 248892
+        }
+      ],
+      "name_norm": "max a million",
+      "merge_key": "KY:747",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "160",
+      "name": "Maximum Money Blowout",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY160CV_V7.jpg",
+      "top_prize": 2000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 8.52,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000.0,
+          "prize_text": "$2,000",
+          "start": null,
+          "remaining": 1142
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 27917
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 166461
+        }
+      ],
+      "name_norm": "maximum money blowout",
+      "merge_key": "KY:160",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "123",
+      "name": "Mega Bonus Blowout",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY123CV_v5-PEC1.jpg",
+      "top_prize": 2000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 9.93,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000.0,
+          "prize_text": "$2,000",
+          "start": null,
+          "remaining": 465
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 22574
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 44875
+        }
+      ],
+      "name_norm": "mega bonus blowout",
+      "merge_key": "KY:123",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "997",
+      "name": "Mega Cash",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY997_info.png",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.14,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 670000.0,
+          "prize_text": "$670,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 13
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 79
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 530
+        },
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 1243
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 7012
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 8638
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 7535
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 39994
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 30243
+        }
+      ],
+      "name_norm": "mega cash",
+      "merge_key": "KY:997",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "975",
+      "name": "Mega Super Hot 7s",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY975CV.jpg",
+      "top_prize": 77777.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.29,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 77777.0,
+          "prize_text": "$77,777",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 7777.0,
+          "prize_text": "$7,777",
+          "start": null,
+          "remaining": 16
+        },
+        {
+          "prize": 777.0,
+          "prize_text": "$777",
+          "start": null,
+          "remaining": 146
+        },
+        {
+          "prize": 277.0,
+          "prize_text": "$277",
+          "start": null,
+          "remaining": 487
+        },
+        {
+          "prize": 77.0,
+          "prize_text": "$77",
+          "start": null,
+          "remaining": 9592
+        },
+        {
+          "prize": 27.0,
+          "prize_text": "$27",
+          "start": null,
+          "remaining": 3178
+        },
+        {
+          "prize": 17.0,
+          "prize_text": "$17",
+          "start": null,
+          "remaining": 19197
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 38528
+        },
+        {
+          "prize": 7.0,
+          "prize_text": "$7",
+          "start": null,
+          "remaining": 131328
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 99950
+        }
+      ],
+      "name_norm": "mega super hot 7s",
+      "merge_key": "KY:975",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "904",
+      "name": "Millionaire Club",
+      "price": 50.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY904CV_v8-PEC1.jpg",
+      "top_prize": 1000000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 2.98,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1000000.0,
+          "prize_text": "$1,000,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": null,
+          "remaining": 36
+        },
+        {
+          "prize": 10000.0,
+          "prize_text": "$10,000",
+          "start": null,
+          "remaining": 307
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 566
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 1166
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 5586
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 10837
+        },
+        {
+          "prize": 75.0,
+          "prize_text": "$75",
+          "start": null,
+          "remaining": 156181
+        }
+      ],
+      "name_norm": "millionaire club",
+      "merge_key": "KY:904",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "133",
+      "name": "Money Maker",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY133CV.jpg",
+      "top_prize": 500000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.73,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500000.0,
+          "prize_text": "$500,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 16
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 179
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 1460
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 9870
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 33396
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 23204
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 23218
+        }
+      ],
+      "name_norm": "money maker",
+      "merge_key": "KY:133",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "121",
+      "name": "Money Train",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY121-CVv5.jpg",
+      "top_prize": 75000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.89,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 75000.0,
+          "prize_text": "$75,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 57
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 110
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 1032
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 5927
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 20818
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 50241
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 201687
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 152719
+        }
+      ],
+      "name_norm": "money train",
+      "merge_key": "KY:121",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "111",
+      "name": "Monopoly® 20X",
+      "price": 2.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY111CV_V9.jpg",
+      "top_prize": 25000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.69,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 25000.0,
+          "prize_text": "$25,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 400.0,
+          "prize_text": "$400",
+          "start": null,
+          "remaining": 33
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 70
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 80
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 4201
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 4408
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 4225
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 8468
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 44953
+        },
+        {
+          "prize": 2.0,
+          "prize_text": "$2",
+          "start": null,
+          "remaining": 82618
+        }
+      ],
+      "name_norm": "monopoly 20x",
+      "merge_key": "KY:111",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "112",
+      "name": "Monopoly® 50X",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY112CV_V9.jpg",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.26,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 19
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 467
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 271
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 1170
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 4697
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 17786
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 29508
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 66272
+        }
+      ],
+      "name_norm": "monopoly 50x",
+      "merge_key": "KY:112",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "936",
+      "name": "Mood Money",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY936CV.jpg",
+      "top_prize": 60000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.63,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 60000.0,
+          "prize_text": "$60,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 600.0,
+          "prize_text": "$600",
+          "start": null,
+          "remaining": 21
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 497
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 3002
+        },
+        {
+          "prize": 60.0,
+          "prize_text": "$60",
+          "start": null,
+          "remaining": 4575
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 1483
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 12069
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 12483
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 31396
+        },
+        {
+          "prize": 7.0,
+          "prize_text": "$7",
+          "start": null,
+          "remaining": 27137
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 89022
+        }
+      ],
+      "name_norm": "mood money",
+      "merge_key": "KY:936",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "161",
+      "name": "National Lampoon's Christmas Vacation",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY161_CV_V9.jpg",
+      "top_prize": 100000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.57,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 100000.0,
+          "prize_text": "$100,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 23
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 21
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 237
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 2284
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 16812
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 9607
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 29082
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 78696
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 143009
+        }
+      ],
+      "name_norm": "national lampoon s christmas vacation",
+      "merge_key": "KY:161",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "845",
+      "name": "PAYDAY Multiplier",
+      "price": 2.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY845CV-V7.jpg",
+      "top_prize": 30000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.65,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 30000.0,
+          "prize_text": "$30,000",
+          "start": null,
+          "remaining": 3
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 63
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 812
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 2722
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 13607
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 13685
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 41639
+        },
+        {
+          "prize": 4.0,
+          "prize_text": "$4",
+          "start": null,
+          "remaining": 85593
+        },
+        {
+          "prize": 2.0,
+          "prize_text": "$2",
+          "start": null,
+          "remaining": 303580
+        }
+      ],
+      "name_norm": "payday multiplier",
+      "merge_key": "KY:845",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "166",
+      "name": "Peppermint Payout X3",
+      "price": 3.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY166_CV_V8.jpg",
+      "top_prize": 40000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.06,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 40000.0,
+          "prize_text": "$40,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 3000.0,
+          "prize_text": "$3,000",
+          "start": null,
+          "remaining": 10
+        },
+        {
+          "prize": 2000.0,
+          "prize_text": "$2,000",
+          "start": null,
+          "remaining": 8
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 10
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 9
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 17
+        },
+        {
+          "prize": 150.0,
+          "prize_text": "$150",
+          "start": null,
+          "remaining": 9
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 455
+        },
+        {
+          "prize": 80.0,
+          "prize_text": "$80",
+          "start": null,
+          "remaining": 431
+        },
+        {
+          "prize": 70.0,
+          "prize_text": "$70",
+          "start": null,
+          "remaining": 448
+        },
+        {
+          "prize": 60.0,
+          "prize_text": "$60",
+          "start": null,
+          "remaining": 443
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 437
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 4399
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 32149
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 10874
+        },
+        {
+          "prize": 9.0,
+          "prize_text": "$9",
+          "start": null,
+          "remaining": 21708
+        },
+        {
+          "prize": 6.0,
+          "prize_text": "$6",
+          "start": null,
+          "remaining": 54923
+        },
+        {
+          "prize": 3.0,
+          "prize_text": "$3",
+          "start": null,
+          "remaining": 144184
+        }
+      ],
+      "name_norm": "peppermint payout x3",
+      "merge_key": "KY:166",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "806",
+      "name": "Power 10's",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/Power_10s_806.gif",
+      "top_prize": 210000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.48,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 210000.0,
+          "prize_text": "$210,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 3
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 476
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 3414
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 4585
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 13640
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 36216
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 72587
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 182517
+        }
+      ],
+      "name_norm": "power 10 s",
+      "merge_key": "KY:806",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "137",
+      "name": "Queen of Hearts",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY137CVV6.jpg",
+      "top_prize": 125000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.89,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 125000.0,
+          "prize_text": "$125,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 358
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 523
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 2293
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 3807
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 26229
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 10809
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 78305
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 288222
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 264043
+        }
+      ],
+      "name_norm": "queen of hearts",
+      "merge_key": "KY:137",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "172",
+      "name": "Scarlet 7s",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY172_CV_v9.jpg",
+      "top_prize": 777000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.8,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 777000.0,
+          "prize_text": "$777,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 7000.0,
+          "prize_text": "$7,000",
+          "start": null,
+          "remaining": 88
+        },
+        {
+          "prize": 700.0,
+          "prize_text": "$700",
+          "start": null,
+          "remaining": 2884
+        },
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 10629
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 34591
+        },
+        {
+          "prize": 70.0,
+          "prize_text": "$70",
+          "start": null,
+          "remaining": 39453
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 92173
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 184927
+        }
+      ],
+      "name_norm": "scarlet 7s",
+      "merge_key": "KY:172",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "164",
+      "name": "Snow Bank",
+      "price": 1.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY164CV_P1_V7.jpg",
+      "top_prize": 2000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.81,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 2000.0,
+          "prize_text": "$2,000",
+          "start": null,
+          "remaining": 3
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 131
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 2833
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 9778
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 38763
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 87648
+        },
+        {
+          "prize": 2.0,
+          "prize_text": "$2",
+          "start": null,
+          "remaining": 190765
+        },
+        {
+          "prize": 1.0,
+          "prize_text": "$1",
+          "start": null,
+          "remaining": 295606
+        }
+      ],
+      "name_norm": "snow bank",
+      "merge_key": "KY:164",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "117",
+      "name": "Strike It Rich",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY117CV_v6.jpg",
+      "top_prize": 75000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.67,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 75000.0,
+          "prize_text": "$75,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 106
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 210
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 3517
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 5903
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 16440
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 62785
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 225201
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 248683
+        }
+      ],
+      "name_norm": "strike it rich",
+      "merge_key": "KY:117",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "140",
+      "name": "Super 7's",
+      "price": 3.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY140CVV7-1.jpg",
+      "top_prize": 50000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.05,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 50000.0,
+          "prize_text": "$50,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 7
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 63
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 192
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 973
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 5637
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 1800
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 4226
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 14594
+        },
+        {
+          "prize": 3.0,
+          "prize_text": "$3",
+          "start": null,
+          "remaining": 31351
+        }
+      ],
+      "name_norm": "super 7 s",
+      "merge_key": "KY:140",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "162",
+      "name": "Super Cash Bonus Wheel",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY162CV_v8.jpg",
+      "top_prize": 500.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.77,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 684
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 725
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 1240
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 3569
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 23928
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 35715
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 171470
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 171467
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 386042
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 343247
+        }
+      ],
+      "name_norm": "super cash bonus wheel",
+      "merge_key": "KY:162",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "746",
+      "name": "Triple Jackpot",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/TripleJackpot_746.png",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.45,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": null,
+          "remaining": 3
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 9
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 902
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 6187
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 15143
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 21988
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 32967
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 110023
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 110048
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 109952
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 553348
+        }
+      ],
+      "name_norm": "triple jackpot",
+      "merge_key": "KY:746",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "105",
+      "name": "Wild 7's",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY105CV_P1_v6.jpg",
+      "top_prize": 75000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.54,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 75000.0,
+          "prize_text": "$75,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 750.0,
+          "prize_text": "$750",
+          "start": null,
+          "remaining": 39
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 61
+        },
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 177
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 560
+        },
+        {
+          "prize": 75.0,
+          "prize_text": "$75",
+          "start": null,
+          "remaining": 2633
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 7541
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 2902
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 56923
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 138916
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 119471
+        }
+      ],
+      "name_norm": "wild 7 s",
+      "merge_key": "KY:105",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "696",
+      "name": "Wild 8's",
+      "price": 1.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY696.gif",
+      "top_prize": 8000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 4.65,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 8000.0,
+          "prize_text": "$8,000",
+          "start": null,
+          "remaining": 34
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 3697
+        },
+        {
+          "prize": 40.0,
+          "prize_text": "$40",
+          "start": null,
+          "remaining": 21711
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 56590
+        },
+        {
+          "prize": 12.0,
+          "prize_text": "$12",
+          "start": null,
+          "remaining": 57787
+        },
+        {
+          "prize": 6.0,
+          "prize_text": "$6",
+          "start": null,
+          "remaining": 296154
+        },
+        {
+          "prize": 4.0,
+          "prize_text": "$4",
+          "start": null,
+          "remaining": 362892
+        },
+        {
+          "prize": 3.0,
+          "prize_text": "$3",
+          "start": null,
+          "remaining": 245586
+        },
+        {
+          "prize": 2.0,
+          "prize_text": "$2",
+          "start": null,
+          "remaining": 1129544
+        },
+        {
+          "prize": 1.0,
+          "prize_text": "$1",
+          "start": null,
+          "remaining": 1911478
+        }
+      ],
+      "name_norm": "wild 8 s",
+      "merge_key": "KY:696",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "990",
+      "name": "Wild Cash 100X",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY990CV.jpg",
+      "top_prize": 250000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.42,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 250000.0,
+          "prize_text": "$250,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 534
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 1652
+        },
+        {
+          "prize": 150.0,
+          "prize_text": "$150",
+          "start": null,
+          "remaining": 1916
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 5619
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 6202
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 12269
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 37756
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 46037
+        }
+      ],
+      "name_norm": "wild cash 100x",
+      "merge_key": "KY:990",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "989",
+      "name": "Wild Cash 200X",
+      "price": 20.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY989CV_v6.jpg",
+      "top_prize": 1500000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.49,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 1025000.0,
+          "prize_text": "$1,025,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 20000.0,
+          "prize_text": "$20,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 5000.0,
+          "prize_text": "$5,000",
+          "start": null,
+          "remaining": 11
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 48
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 90
+        },
+        {
+          "prize": 250.0,
+          "prize_text": "$250",
+          "start": null,
+          "remaining": 2413
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 11054
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 13978
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 12773
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 56242
+        }
+      ],
+      "name_norm": "wild cash 200x",
+      "merge_key": "KY:989",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "992",
+      "name": "Wild Cash 30X",
+      "price": 3.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY992CV_v7.jpg",
+      "top_prize": 30000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.49,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 30000.0,
+          "prize_text": "$30,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 14
+        },
+        {
+          "prize": 90.0,
+          "prize_text": "$90",
+          "start": null,
+          "remaining": 863
+        },
+        {
+          "prize": 60.0,
+          "prize_text": "$60",
+          "start": null,
+          "remaining": 949
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 1653
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 5682
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 4995
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 10266
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 31024
+        },
+        {
+          "prize": 4.0,
+          "prize_text": "$4",
+          "start": null,
+          "remaining": 47050
+        },
+        {
+          "prize": 3.0,
+          "prize_text": "$3",
+          "start": null,
+          "remaining": 48681
+        }
+      ],
+      "name_norm": "wild cash 30x",
+      "merge_key": "KY:992",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "991",
+      "name": "Wild Cash 50X",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY991CV_v5.jpg",
+      "top_prize": 175000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.68,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 175000.0,
+          "prize_text": "$175,000",
+          "start": null,
+          "remaining": 0
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 22
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 44
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 1097
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 1635
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 4904
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 19369
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 74313
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 85738
+        }
+      ],
+      "name_norm": "wild cash 50x",
+      "merge_key": "KY:991",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "883",
+      "name": "Wild Cash Multiplier",
+      "price": 5.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY883CV-V5.jpg",
+      "top_prize": 90000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.65,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "wild cash multiplier",
+      "merge_key": "KY:883",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "118",
+      "name": "Win Big",
+      "price": 10.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY118-CV_v4.jpg",
+      "top_prize": 200000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.38,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 200000.0,
+          "prize_text": "$200,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 1000.0,
+          "prize_text": "$1,000",
+          "start": null,
+          "remaining": 1
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 294
+        },
+        {
+          "prize": 200.0,
+          "prize_text": "$200",
+          "start": null,
+          "remaining": 685
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 7673
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 8614
+        },
+        {
+          "prize": 25.0,
+          "prize_text": "$25",
+          "start": null,
+          "remaining": 9988
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 39569
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 80544
+        },
+        {
+          "prize": 10.0,
+          "prize_text": "$10",
+          "start": null,
+          "remaining": 30807
+        }
+      ],
+      "name_norm": "win big",
+      "merge_key": "KY:118",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    },
+    {
+      "state": "KY",
+      "game_id": "156",
+      "name": "Witches Brew Bucks",
+      "price": 3.0,
+      "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
+      "link_type": "listing",
+      "image_url": "https://www.kylottery.com/export/kylmod/galleries/images/KYLottery_ScratchOffs/KY-156_CV_v12.jpg",
+      "top_prize": 30000.0,
+      "top_prize_remaining": null,
+      "overall_odds": 3.8,
+      "launch_date": null,
+      "prizes": [
+        {
+          "prize": 30000.0,
+          "prize_text": "$30,000",
+          "start": null,
+          "remaining": 2
+        },
+        {
+          "prize": 2000.0,
+          "prize_text": "$2,000",
+          "start": null,
+          "remaining": 4
+        },
+        {
+          "prize": 500.0,
+          "prize_text": "$500",
+          "start": null,
+          "remaining": 13
+        },
+        {
+          "prize": 300.0,
+          "prize_text": "$300",
+          "start": null,
+          "remaining": 25
+        },
+        {
+          "prize": 100.0,
+          "prize_text": "$100",
+          "start": null,
+          "remaining": 198
+        },
+        {
+          "prize": 50.0,
+          "prize_text": "$50",
+          "start": null,
+          "remaining": 711
+        },
+        {
+          "prize": 30.0,
+          "prize_text": "$30",
+          "start": null,
+          "remaining": 2961
+        },
+        {
+          "prize": 20.0,
+          "prize_text": "$20",
+          "start": null,
+          "remaining": 2953
+        },
+        {
+          "prize": 15.0,
+          "prize_text": "$15",
+          "start": null,
+          "remaining": 6004
+        },
+        {
+          "prize": 5.0,
+          "prize_text": "$5",
+          "start": null,
+          "remaining": 24051
+        },
+        {
+          "prize": 3.0,
+          "prize_text": "$3",
+          "start": null,
+          "remaining": 54722
+        }
+      ],
+      "name_norm": "witches brew bucks",
+      "merge_key": "KY:156",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": null
+    }
+  ]
+}
