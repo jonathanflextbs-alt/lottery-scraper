@@ -1,7 +1,7 @@
 {
   "state": "DE",
   "tier": "B",
-  "updated_at": "2026-12-09T23:19:41+00:00",
+  "updated_at": "2026-12-11T02:49:54+00:00",
   "count": 38,
   "direct_game_links": 0,
   "games": [
@@ -183,7 +183,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_523.jpg"
     },
     {
       "state": "DE",
@@ -203,7 +203,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_507.jpg"
     },
     {
       "state": "DE",
@@ -223,7 +223,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_542.jpg"
     },
     {
       "state": "DE",
@@ -243,7 +243,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_537.jpg"
     },
     {
       "state": "DE",
@@ -263,7 +263,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_517.jpg"
     },
     {
       "state": "DE",
@@ -283,7 +283,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_499.jpg"
     },
     {
       "state": "DE",
@@ -303,7 +303,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_483.jpg"
     },
     {
       "state": "DE",
@@ -323,7 +323,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_538.jpg"
     },
     {
       "state": "DE",
@@ -343,7 +343,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_533.jpg"
     },
     {
       "state": "DE",
@@ -363,7 +363,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_531.jpg"
     },
     {
       "state": "DE",
@@ -383,7 +383,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_528.jpg"
     },
     {
       "state": "DE",
@@ -403,7 +403,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_518.jpg"
     },
     {
       "state": "DE",
@@ -423,7 +423,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_511.jpg"
     },
     {
       "state": "DE",
@@ -443,7 +443,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_539.jpg"
     },
     {
       "state": "DE",
@@ -463,7 +463,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_504.jpg"
     },
     {
       "state": "DE",
@@ -483,7 +483,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_503.jpg"
     },
     {
       "state": "DE",
@@ -503,7 +503,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_502.jpg"
     },
     {
       "state": "DE",
@@ -523,7 +523,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_467.png"
     },
     {
       "state": "DE",
@@ -543,7 +543,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_425.jpg"
     },
     {
       "state": "DE",
@@ -563,7 +563,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_540.jpg"
     },
     {
       "state": "DE",
@@ -583,7 +583,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_521.jpg"
     },
     {
       "state": "DE",
@@ -603,7 +603,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_505.jpg"
     },
     {
       "state": "DE",
@@ -623,7 +623,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_496.jpg"
     },
     {
       "state": "DE",
@@ -643,7 +643,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_476.jpg"
     },
     {
       "state": "DE",
@@ -663,7 +663,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_470.jpg"
     },
     {
       "state": "DE",
@@ -683,7 +683,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_464.jpg"
     },
     {
       "state": "DE",
@@ -703,7 +703,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_522.jpg"
     },
     {
       "state": "DE",
@@ -723,7 +723,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_478.jpg"
     },
     {
       "state": "DE",
@@ -743,7 +743,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_451.jpg"
     },
     {
       "state": "DE",
@@ -763,7 +763,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/de_443.jpg"
     }
   ]
 }

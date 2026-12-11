@@ -1,7 +1,7 @@
 {
   "state": "KS",
   "tier": "B",
-  "updated_at": "2026-12-09T23:36:35+00:00",
+  "updated_at": "2026-12-11T03:13:25+00:00",
   "count": 107,
   "direct_game_links": 107,
   "games": [
@@ -303,7 +303,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ks_401.jpg"
     },
     {
       "state": "KS",
@@ -323,7 +323,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ks_403.jpg"
     },
     {
       "state": "KS",
@@ -1103,7 +1103,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ks_433.jpg"
     },
     {
       "state": "KS",
@@ -1607,8 +1607,8 @@
     },
     {
       "state": "KS",
-      "game_id": "https-playonkansas-com-games-scratch-and-pull-tabs-2025",
-      "name": null,
+      "game_id": "441",
+      "name": "2025",
       "price": null,
       "url": "https://playonkansas.com/games/scratch-and-pull-tabs/2025",
       "link_type": "game",
@@ -1618,8 +1618,8 @@
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "",
-      "merge_key": "KS:2025",
+      "name_norm": "2025",
+      "merge_key": "KS:441",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",

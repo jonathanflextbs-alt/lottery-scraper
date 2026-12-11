@@ -1,7 +1,7 @@
 {
   "state": "KY",
   "tier": "B",
-  "updated_at": "2026-12-09T23:36:39+00:00",
+  "updated_at": "2026-12-11T03:16:27+00:00",
   "count": 87,
   "direct_game_links": 0,
   "games": [
@@ -58,31 +58,31 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 31960
+          "remaining": 31955
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 31861
+          "remaining": 31857
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 32054
+          "remaining": 32046
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 32359
+          "remaining": 32356
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 129035
+          "remaining": 129015
         }
       ],
       "name_norm": "1000000 luck",
@@ -90,7 +90,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_848.jpg"
     },
     {
       "state": "KY",
@@ -139,25 +139,25 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 14268
+          "remaining": 14267
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 55094
+          "remaining": 55086
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 203512
+          "remaining": 203484
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 225694
+          "remaining": 225669
         }
       ],
       "name_norm": "100000 jackpot",
@@ -165,7 +165,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_113.jpg"
     },
     {
       "state": "KY",
@@ -190,55 +190,55 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 147
+          "remaining": 145
         },
         {
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 286
+          "remaining": 279
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 2212
+          "remaining": 2183
         },
         {
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 4710
+          "remaining": 4646
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 33108
+          "remaining": 32611
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 18932
+          "remaining": 18658
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 56912
+          "remaining": 56078
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 151847
+          "remaining": 149657
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 228650
+          "remaining": 225518
         }
       ],
       "name_norm": "100000 winter spectacular",
@@ -246,7 +246,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_170.jpg"
     },
     {
       "state": "KY",
@@ -283,7 +283,7 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 14473
+          "remaining": 14470
         },
         {
           "prize": 30.0,
@@ -295,19 +295,19 @@
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 29224
+          "remaining": 29223
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 59210
+          "remaining": 59209
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 148895
+          "remaining": 148889
         }
       ],
       "name_norm": "1000 loaded",
@@ -315,7 +315,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_841.jpg"
     },
     {
       "state": "KY",
@@ -346,7 +346,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 225
+          "remaining": 224
         },
         {
           "prize": 500.0,
@@ -364,37 +364,37 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 675
+          "remaining": 673
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 6838
+          "remaining": 6823
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 54815
+          "remaining": 54698
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 55201
+          "remaining": 55087
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 137701
+          "remaining": 137400
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 167923
+          "remaining": 167599
         }
       ],
       "name_norm": "10 set for life",
@@ -402,7 +402,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_152.jpg"
     },
     {
       "state": "KY",
@@ -433,7 +433,7 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 4911
+          "remaining": 4910
         },
         {
           "prize": 30.0,
@@ -457,19 +457,19 @@
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 214663
+          "remaining": 214661
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 564419
+          "remaining": 564415
         },
         {
           "prize": 1.0,
           "prize_text": "$1",
           "start": null,
-          "remaining": 792611
+          "remaining": 792606
         }
       ],
       "name_norm": "1 break fort knox",
@@ -477,7 +477,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_710.jpg"
     },
     {
       "state": "KY",
@@ -514,37 +514,37 @@
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 16825
+          "remaining": 16819
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 16865
+          "remaining": 16860
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 33824
+          "remaining": 33814
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 153357
+          "remaining": 153324
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 346036
+          "remaining": 345927
         },
         {
           "prize": 1.0,
           "prize_text": "$1",
           "start": null,
-          "remaining": 508470
+          "remaining": 508321
         }
       ],
       "name_norm": "1 set for life",
@@ -552,7 +552,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_155.jpg"
     },
     {
       "state": "KY",
@@ -601,37 +601,37 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 5677
+          "remaining": 5676
         },
         {
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 9907
+          "remaining": 9904
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 11127
+          "remaining": 11120
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 43724
+          "remaining": 43702
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 43883
+          "remaining": 43868
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 306899
+          "remaining": 306779
         }
       ],
       "name_norm": "2000000 diamond dazzler",
@@ -639,7 +639,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_810.jpg"
     },
     {
       "state": "KY",
@@ -670,43 +670,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 92
+          "remaining": 91
         },
         {
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 988
+          "remaining": 981
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 25981
+          "remaining": 25825
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 7439
+          "remaining": 7408
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 19634
+          "remaining": 19507
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 117583
+          "remaining": 116911
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 176563
+          "remaining": 175607
         }
       ],
       "name_norm": "200000 crossword",
@@ -714,7 +714,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_147.jpg"
     },
     {
       "state": "KY",
@@ -757,37 +757,37 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 14766
+          "remaining": 14765
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 16572
+          "remaining": 16570
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 19047
+          "remaining": 19046
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 76063
+          "remaining": 76056
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 153096
+          "remaining": 153078
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 57836
+          "remaining": 57834
         }
       ],
       "name_norm": "200000 lion s share",
@@ -795,7 +795,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_115.jpg"
     },
     {
       "state": "KY",
@@ -820,7 +820,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 373
+          "remaining": 372
         },
         {
           "prize": 500.0,
@@ -832,37 +832,37 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 1298
+          "remaining": 1291
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4103
+          "remaining": 4096
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 23707
+          "remaining": 23640
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 11862
+          "remaining": 11835
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 72365
+          "remaining": 72181
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 73207
+          "remaining": 73025
         }
       ],
       "name_norm": "200000 max",
@@ -870,7 +870,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_141.jpg"
     },
     {
       "state": "KY",
@@ -919,31 +919,31 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 12727
+          "remaining": 12726
         },
         {
           "prize": 60.0,
           "prize_text": "$60",
           "start": null,
-          "remaining": 25490
+          "remaining": 25489
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 50684
+          "remaining": 50681
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 102622
+          "remaining": 102619
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 259317
+          "remaining": 259298
         }
       ],
       "name_norm": "200000 nest egg",
@@ -951,7 +951,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_793.jpg"
     },
     {
       "state": "KY",
@@ -982,43 +982,43 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 199
+          "remaining": 197
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1195
+          "remaining": 1192
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 6100
+          "remaining": 6079
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4471
+          "remaining": 4457
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 16213
+          "remaining": 16142
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 124908
+          "remaining": 124475
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 250621
+          "remaining": 249853
         }
       ],
       "name_norm": "200000 wild cherries",
@@ -1026,7 +1026,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_158.jpg"
     },
     {
       "state": "KY",
@@ -1057,55 +1057,55 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 403
+          "remaining": 402
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 803
+          "remaining": 802
         },
         {
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 4171
+          "remaining": 4160
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 23995
+          "remaining": 23970
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 23892
+          "remaining": 23869
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 63723
+          "remaining": 63663
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 63949
+          "remaining": 63849
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 191568
+          "remaining": 191373
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 192345
+          "remaining": 192159
         }
       ],
       "name_norm": "20 set for life",
@@ -1113,7 +1113,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_151.jpg"
     },
     {
       "state": "KY",
@@ -1138,7 +1138,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 237
+          "remaining": 236
         },
         {
           "prize": 75.0,
@@ -1150,37 +1150,37 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 1272
+          "remaining": 1267
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 2553
+          "remaining": 2547
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 10308
+          "remaining": 10288
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 62388
+          "remaining": 62271
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 104973
+          "remaining": 104729
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 153648
+          "remaining": 153355
         }
       ],
       "name_norm": "2 set for life",
@@ -1188,7 +1188,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_154.jpg"
     },
     {
       "state": "KY",
@@ -1231,49 +1231,49 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 2657
+          "remaining": 2655
         },
         {
           "prize": 600.0,
           "prize_text": "$600",
           "start": null,
-          "remaining": 3863
+          "remaining": 3857
         },
         {
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 3846
+          "remaining": 3841
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 3877
+          "remaining": 3876
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 51570
+          "remaining": 51522
         },
         {
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 13207
+          "remaining": 13194
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 206010
+          "remaining": 205799
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 155285
+          "remaining": 155140
         }
       ],
       "name_norm": "30 set for life",
@@ -1281,7 +1281,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_150.jpg"
     },
     {
       "state": "KY",
@@ -1324,13 +1324,13 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1117
+          "remaining": 1116
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 3548
+          "remaining": 3545
         },
         {
           "prize": 100.0,
@@ -1342,7 +1342,7 @@
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 33983
+          "remaining": 33947
         }
       ],
       "name_norm": "5000000 fortune",
@@ -1350,7 +1350,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_953.jpg"
     },
     {
       "state": "KY",
@@ -1369,19 +1369,19 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 5315
+          "remaining": 5304
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 33760
+          "remaining": 33664
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 169072
+          "remaining": 168607
         }
       ],
       "name_norm": "50 100 500 blowout",
@@ -1389,7 +1389,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_973.jpg"
     },
     {
       "state": "KY",
@@ -1420,37 +1420,37 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 4865
+          "remaining": 4818
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 687
+          "remaining": 680
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 6828
+          "remaining": 6763
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 18299
+          "remaining": 18134
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 36616
+          "remaining": 36272
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 74001
+          "remaining": 73298
         }
       ],
       "name_norm": "500000 snowfall",
@@ -1458,7 +1458,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_168.jpg"
     },
     {
       "state": "KY",
@@ -1477,43 +1477,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1784
+          "remaining": 1781
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4995
+          "remaining": 4988
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 7101
+          "remaining": 7081
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 12400
+          "remaining": 12373
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 12791
+          "remaining": 12763
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 158249
+          "remaining": 157930
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 145717
+          "remaining": 145443
         }
       ],
       "name_norm": "500 cash",
@@ -1521,7 +1521,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_980.gif"
     },
     {
       "state": "KY",
@@ -1564,7 +1564,7 @@
           "prize": 10000.0,
           "prize_text": "$10,000",
           "start": null,
-          "remaining": 72
+          "remaining": 71
         },
         {
           "prize": 5000.0,
@@ -1576,25 +1576,25 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 1406
+          "remaining": 1404
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 16673
+          "remaining": 16638
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 56941
+          "remaining": 56835
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 486407
+          "remaining": 485340
         }
       ],
       "name_norm": "5 million money maker",
@@ -1602,7 +1602,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_169.jpg"
     },
     {
       "state": "KY",
@@ -1633,49 +1633,49 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 365
+          "remaining": 364
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 1224
+          "remaining": 1218
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 9848
+          "remaining": 9813
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 22087
+          "remaining": 22033
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 29637
+          "remaining": 29568
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 118430
+          "remaining": 118132
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 238692
+          "remaining": 238099
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 303053
+          "remaining": 302303
         }
       ],
       "name_norm": "5 set for life",
@@ -1683,7 +1683,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_153.jpg"
     },
     {
       "state": "KY",
@@ -1714,7 +1714,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 22157
+          "remaining": 22155
         },
         {
           "prize": 50.0,
@@ -1726,25 +1726,25 @@
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 21993
+          "remaining": 21992
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 44127
+          "remaining": 44123
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 132762
+          "remaining": 132753
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 177968
+          "remaining": 177958
         }
       ],
       "name_norm": "600 lion s share",
@@ -1752,7 +1752,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_114.jpg"
     },
     {
       "state": "KY",
@@ -1789,37 +1789,37 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 411
+          "remaining": 409
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 662
+          "remaining": 659
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 1473
+          "remaining": 1468
         },
         {
           "prize": 60.0,
           "prize_text": "$60",
           "start": null,
-          "remaining": 3005
+          "remaining": 2991
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 3135
+          "remaining": 3125
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 35002
+          "remaining": 34865
         }
       ],
       "name_norm": "750000 extravaganza",
@@ -1827,7 +1827,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_139.jpg"
     },
     {
       "state": "KY",
@@ -1864,37 +1864,37 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 201
+          "remaining": 200
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 971
+          "remaining": 964
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 13721
+          "remaining": 13657
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 20767
+          "remaining": 20665
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 27685
+          "remaining": 27544
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 43290
+          "remaining": 43068
         }
       ],
       "name_norm": "24k gold",
@@ -1902,7 +1902,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_142.jpg"
     },
     {
       "state": "KY",
@@ -1927,31 +1927,31 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1034
+          "remaining": 1029
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 4404
+          "remaining": 4398
         },
         {
           "prize": 150.0,
           "prize_text": "$150",
           "start": null,
-          "remaining": 3761
+          "remaining": 3758
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 136688
+          "remaining": 136520
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 273195
+          "remaining": 272824
         }
       ],
       "name_norm": "big bonus blowout",
@@ -1959,7 +1959,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_132.gif"
     },
     {
       "state": "KY",
@@ -1990,61 +1990,61 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 477
+          "remaining": 476
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1173
+          "remaining": 1172
         },
         {
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 2440
+          "remaining": 2439
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 23756
+          "remaining": 23744
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 92840
+          "remaining": 92780
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 141599
+          "remaining": 141529
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 149498
+          "remaining": 149434
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 302536
+          "remaining": 302379
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 1243960
+          "remaining": 1243399
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 2323093
+          "remaining": 2322077
         }
       ],
       "name_norm": "bingo",
@@ -2052,7 +2052,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_759.jpg"
     },
     {
       "state": "KY",
@@ -2089,37 +2089,37 @@
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 2451
+          "remaining": 2440
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 4067
+          "remaining": 4061
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 7992
+          "remaining": 7966
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 17292
+          "remaining": 17268
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 31245
+          "remaining": 31191
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 52510
+          "remaining": 52425
         }
       ],
       "name_norm": "bingo crossword",
@@ -2127,7 +2127,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_134.jpg"
     },
     {
       "state": "KY",
@@ -2164,37 +2164,37 @@
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 2387
+          "remaining": 2386
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4726
+          "remaining": 4725
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 7607
+          "remaining": 7606
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 40404
+          "remaining": 40392
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 67456
+          "remaining": 67433
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 110055
+          "remaining": 110019
         }
       ],
       "name_norm": "black diamond dazzler",
@@ -2202,7 +2202,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_122.jpg"
     },
     {
       "state": "KY",
@@ -2245,37 +2245,37 @@
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 8729
+          "remaining": 8726
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 23408
+          "remaining": 23406
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 35474
+          "remaining": 35466
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 235376
+          "remaining": 235329
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 118850
+          "remaining": 118821
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 717660
+          "remaining": 717507
         }
       ],
       "name_norm": "bluegrass blowout",
@@ -2283,7 +2283,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_994.jpg"
     },
     {
       "state": "KY",
@@ -2320,19 +2320,19 @@
           "prize": 150.0,
           "prize_text": "$150",
           "start": null,
-          "remaining": 383
+          "remaining": 382
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 14834
+          "remaining": 14810
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 30496
+          "remaining": 30464
         }
       ],
       "name_norm": "bonus blowout",
@@ -2340,7 +2340,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_930.gif"
     },
     {
       "state": "KY",
@@ -2389,13 +2389,13 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 5530
+          "remaining": 5528
         },
         {
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 14731
+          "remaining": 14730
         },
         {
           "prize": 50.0,
@@ -2407,13 +2407,13 @@
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 74170
+          "remaining": 74167
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 59450
+          "remaining": 59448
         }
       ],
       "name_norm": "cash bonus",
@@ -2421,7 +2421,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_987.jpg"
     },
     {
       "state": "KY",
@@ -2446,49 +2446,49 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 5220
+          "remaining": 5202
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 3747
+          "remaining": 3737
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 8704
+          "remaining": 8673
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 17527
+          "remaining": 17455
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 26289
+          "remaining": 26181
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 52686
+          "remaining": 52488
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 238726
+          "remaining": 237824
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 295568
+          "remaining": 294491
         }
       ],
       "name_norm": "cash overload",
@@ -2496,7 +2496,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_146.jpg"
     },
     {
       "state": "KY",
@@ -2533,37 +2533,37 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 1903
+          "remaining": 1900
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 10979
+          "remaining": 10947
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 6916
+          "remaining": 6895
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 20920
+          "remaining": 20864
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 64465
+          "remaining": 64265
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 90289
+          "remaining": 90035
         }
       ],
       "name_norm": "chills bills",
@@ -2571,7 +2571,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_159.jpg"
     },
     {
       "state": "KY",
@@ -2596,55 +2596,55 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 904
+          "remaining": 901
         },
         {
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 4283
+          "remaining": 4282
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 20331
+          "remaining": 20310
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 85672
+          "remaining": 85591
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 123077
+          "remaining": 122961
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 128799
+          "remaining": 128713
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 256466
+          "remaining": 256248
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 1314974
+          "remaining": 1313883
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 1671385
+          "remaining": 1670230
         }
       ],
       "name_norm": "crossword",
@@ -2652,7 +2652,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_758.gif"
     },
     {
       "state": "KY",
@@ -2695,7 +2695,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 360
+          "remaining": 359
         },
         {
           "prize": 500.0,
@@ -2707,19 +2707,19 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 3507
+          "remaining": 3499
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 14246
+          "remaining": 14204
         },
         {
           "prize": 60.0,
           "prize_text": "$60",
           "start": null,
-          "remaining": 66906
+          "remaining": 66693
         }
       ],
       "name_norm": "deluxe gold",
@@ -2727,7 +2727,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_128.jpg"
     },
     {
       "state": "KY",
@@ -2764,31 +2764,31 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 1754
+          "remaining": 1748
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 2688
+          "remaining": 2684
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 7970
+          "remaining": 7950
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 41329
+          "remaining": 41192
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 162811
+          "remaining": 162324
         }
       ],
       "name_norm": "diamonds",
@@ -2796,7 +2796,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_131.jpg"
     },
     {
       "state": "KY",
@@ -2833,37 +2833,37 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 4856
+          "remaining": 4854
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 10536
+          "remaining": 10534
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 34994
+          "remaining": 34986
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 280090
+          "remaining": 279981
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 249871
+          "remaining": 249789
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 281695
+          "remaining": 281599
         }
       ],
       "name_norm": "did i win",
@@ -2871,7 +2871,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_130.jpg"
     },
     {
       "state": "KY",
@@ -2920,7 +2920,7 @@
           "prize": 80.0,
           "prize_text": "$80",
           "start": null,
-          "remaining": 6969
+          "remaining": 6967
         },
         {
           "prize": 60.0,
@@ -2932,13 +2932,13 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 11560
+          "remaining": 11555
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 74280
+          "remaining": 74269
         }
       ],
       "name_norm": "double up",
@@ -2946,7 +2946,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_103.gif"
     },
     {
       "state": "KY",
@@ -2989,37 +2989,37 @@
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 4028
+          "remaining": 4027
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 7537
+          "remaining": 7535
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 3855
+          "remaining": 3851
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 8478
+          "remaining": 8475
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 39236
+          "remaining": 39221
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 52122
+          "remaining": 52103
         }
       ],
       "name_norm": "electric diamonds",
@@ -3027,7 +3027,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_120.jpg"
     },
     {
       "state": "KY",
@@ -3064,31 +3064,31 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 344
+          "remaining": 342
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 1961
+          "remaining": 1953
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 4849
+          "remaining": 4829
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 32700
+          "remaining": 32601
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 59446
+          "remaining": 59257
         }
       ],
       "name_norm": "emerald 10 s",
@@ -3096,7 +3096,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_138.jpg"
     },
     {
       "state": "KY",
@@ -3139,37 +3139,37 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 23279
+          "remaining": 23277
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 40654
+          "remaining": 40653
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 116267
+          "remaining": 116255
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 116245
+          "remaining": 116238
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 348010
+          "remaining": 347983
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 697905
+          "remaining": 697861
         }
       ],
       "name_norm": "fastest road to 3 million",
@@ -3177,7 +3177,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_757.gif"
     },
     {
       "state": "KY",
@@ -3214,43 +3214,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 2400
+          "remaining": 2393
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 6457
+          "remaining": 6440
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 29436
+          "remaining": 29350
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 29567
+          "remaining": 29467
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 88745
+          "remaining": 88482
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 237329
+          "remaining": 236621
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 388087
+          "remaining": 386956
         }
       ],
       "name_norm": "fun 5 s",
@@ -3258,7 +3258,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_157.jpg"
     },
     {
       "state": "KY",
@@ -3295,37 +3295,37 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 1900
+          "remaining": 1899
         },
         {
           "prize": 150.0,
           "prize_text": "$150",
           "start": null,
-          "remaining": 3122
+          "remaining": 3120
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 10483
+          "remaining": 10479
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 47655
+          "remaining": 47622
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 72338
+          "remaining": 72319
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 74072
+          "remaining": 74055
         }
       ],
       "name_norm": "hamilton",
@@ -3333,7 +3333,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_126.jpg"
     },
     {
       "state": "KY",
@@ -3364,37 +3364,37 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 8816
+          "remaining": 8814
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 8907
+          "remaining": 8904
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 8963
+          "remaining": 8962
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 27051
+          "remaining": 27044
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 91797
+          "remaining": 91768
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 117425
+          "remaining": 117395
         }
       ],
       "name_norm": "hit 250",
@@ -3402,7 +3402,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_944.jpg"
     },
     {
       "state": "KY",
@@ -3433,37 +3433,37 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 368
+          "remaining": 367
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 6263
+          "remaining": 6190
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 29891
+          "remaining": 29555
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 20091
+          "remaining": 19861
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 81432
+          "remaining": 80565
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 188630
+          "remaining": 186730
         }
       ],
       "name_norm": "holiday gold winter green festive red",
@@ -3471,7 +3471,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_165.gif"
     },
     {
       "state": "KY",
@@ -3502,49 +3502,49 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 125
+          "remaining": 122
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 3837
+          "remaining": 3766
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 7236
+          "remaining": 7116
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 3355
+          "remaining": 3293
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 18217
+          "remaining": 17901
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 18290
+          "remaining": 17998
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 46553
+          "remaining": 45740
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 46789
+          "remaining": 46054
         }
       ],
       "name_norm": "holiday riches",
@@ -3552,7 +3552,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_167.jpg"
     },
     {
       "state": "KY",
@@ -3595,37 +3595,37 @@
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 1393
+          "remaining": 1392
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4560
+          "remaining": 4559
         },
         {
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 9135
+          "remaining": 9130
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 9995
+          "remaining": 9987
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 7744
+          "remaining": 7738
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 31332
+          "remaining": 31312
         }
       ],
       "name_norm": "hot money multiplier",
@@ -3633,7 +3633,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_119.jpg"
     },
     {
       "state": "KY",
@@ -3670,49 +3670,49 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 385
+          "remaining": 383
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1648
+          "remaining": 1637
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 15374
+          "remaining": 15288
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 30550
+          "remaining": 30372
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 6032
+          "remaining": 5993
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 116672
+          "remaining": 115946
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 194792
+          "remaining": 193650
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 272615
+          "remaining": 271035
         }
       ],
       "name_norm": "instant jackpot",
@@ -3720,7 +3720,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_171.jpg"
     },
     {
       "state": "KY",
@@ -3763,19 +3763,19 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 6478
+          "remaining": 6467
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 22418
+          "remaining": 22364
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 190872
+          "remaining": 190492
         }
       ],
       "name_norm": "instant millionaire",
@@ -3783,7 +3783,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_110.jpg"
     },
     {
       "state": "KY",
@@ -3808,7 +3808,7 @@
           "prize": 10000.0,
           "prize_text": "$10,000",
           "start": null,
-          "remaining": 4
+          "remaining": 3
         },
         {
           "prize": 1000.0,
@@ -3820,13 +3820,13 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 589
+          "remaining": 588
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 5029
+          "remaining": 5027
         },
         {
           "prize": 100.0,
@@ -3838,7 +3838,7 @@
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 7971
+          "remaining": 7969
         },
         {
           "prize": 50.0,
@@ -3850,13 +3850,13 @@
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 80568
+          "remaining": 80547
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 65052
+          "remaining": 65031
         }
       ],
       "name_norm": "jackson",
@@ -3864,7 +3864,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_127.jpg"
     },
     {
       "state": "KY",
@@ -3919,25 +3919,25 @@
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 11086
+          "remaining": 11083
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 22715
+          "remaining": 22711
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 65663
+          "remaining": 65652
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 85469
+          "remaining": 85452
         }
       ],
       "name_norm": "kentucky humane society",
@@ -3945,7 +3945,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_135.gif"
     },
     {
       "state": "KY",
@@ -3988,31 +3988,31 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 14288
+          "remaining": 14287
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 26559
+          "remaining": 26557
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 26626
+          "remaining": 26624
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 159855
+          "remaining": 159841
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 149941
+          "remaining": 149929
         }
       ],
       "name_norm": "kentucky jackpot",
@@ -4020,7 +4020,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_966.jpg"
     },
     {
       "state": "KY",
@@ -4039,43 +4039,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 3788
+          "remaining": 3786
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 3375
+          "remaining": 3374
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 26055
+          "remaining": 26046
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 50136
+          "remaining": 50117
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 50143
+          "remaining": 50120
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 276919
+          "remaining": 276814
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 202816
+          "remaining": 202741
         }
       ],
       "name_norm": "king of spades",
@@ -4083,7 +4083,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_136.jpg"
     },
     {
       "state": "KY",
@@ -4126,31 +4126,31 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4779
+          "remaining": 4778
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 14210
+          "remaining": 14206
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 55343
+          "remaining": 55325
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 224633
+          "remaining": 224567
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 189365
+          "remaining": 189334
         }
       ],
       "name_norm": "lincoln",
@@ -4158,7 +4158,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_125.jpg"
     },
     {
       "state": "KY",
@@ -4201,7 +4201,7 @@
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 1108
+          "remaining": 1107
         },
         {
           "prize": 100.0,
@@ -4213,25 +4213,25 @@
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 14799
+          "remaining": 14797
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 14903
+          "remaining": 14901
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 74603
+          "remaining": 74576
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 59857
+          "remaining": 59844
         }
       ],
       "name_norm": "lucky streak",
@@ -4239,7 +4239,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_116.jpg"
     },
     {
       "state": "KY",
@@ -4282,13 +4282,13 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 3590
+          "remaining": 3589
         },
         {
           "prize": 400.0,
           "prize_text": "$400",
           "start": null,
-          "remaining": 4610
+          "remaining": 4609
         },
         {
           "prize": 200.0,
@@ -4300,31 +4300,31 @@
           "prize": 150.0,
           "prize_text": "$150",
           "start": null,
-          "remaining": 7347
+          "remaining": 7345
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 42322
+          "remaining": 42317
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 48795
+          "remaining": 48788
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 49684
+          "remaining": 49682
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 248892
+          "remaining": 248859
         }
       ],
       "name_norm": "max a million",
@@ -4332,7 +4332,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_747.gif"
     },
     {
       "state": "KY",
@@ -4351,19 +4351,19 @@
           "prize": 2000.0,
           "prize_text": "$2,000",
           "start": null,
-          "remaining": 1142
+          "remaining": 1138
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 27917
+          "remaining": 27838
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 166461
+          "remaining": 165982
         }
       ],
       "name_norm": "maximum money blowout",
@@ -4371,7 +4371,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_160.jpg"
     },
     {
       "state": "KY",
@@ -4390,19 +4390,19 @@
           "prize": 2000.0,
           "prize_text": "$2,000",
           "start": null,
-          "remaining": 465
+          "remaining": 464
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 22574
+          "remaining": 22532
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 44875
+          "remaining": 44798
         }
       ],
       "name_norm": "mega bonus blowout",
@@ -4410,7 +4410,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_123.jpg"
     },
     {
       "state": "KY",
@@ -4453,37 +4453,37 @@
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 1243
+          "remaining": 1241
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 7012
+          "remaining": 7005
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 8638
+          "remaining": 8637
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 7535
+          "remaining": 7533
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 39994
+          "remaining": 39980
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 30243
+          "remaining": 30233
         }
       ],
       "name_norm": "mega cash",
@@ -4491,7 +4491,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_997.png"
     },
     {
       "state": "KY",
@@ -4534,13 +4534,13 @@
           "prize": 77.0,
           "prize_text": "$77",
           "start": null,
-          "remaining": 9592
+          "remaining": 9591
         },
         {
           "prize": 27.0,
           "prize_text": "$27",
           "start": null,
-          "remaining": 3178
+          "remaining": 3175
         },
         {
           "prize": 17.0,
@@ -4552,19 +4552,19 @@
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 38528
+          "remaining": 38514
         },
         {
           "prize": 7.0,
           "prize_text": "$7",
           "start": null,
-          "remaining": 131328
+          "remaining": 131288
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 99950
+          "remaining": 99919
         }
       ],
       "name_norm": "mega super hot 7s",
@@ -4572,7 +4572,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_975.jpg"
     },
     {
       "state": "KY",
@@ -4609,31 +4609,31 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 566
+          "remaining": 563
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1166
+          "remaining": 1163
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 5586
+          "remaining": 5580
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 10837
+          "remaining": 10821
         },
         {
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 156181
+          "remaining": 155958
         }
       ],
       "name_norm": "millionaire club",
@@ -4641,7 +4641,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_904.jpg"
     },
     {
       "state": "KY",
@@ -4672,7 +4672,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 179
+          "remaining": 178
         },
         {
           "prize": 500.0,
@@ -4684,25 +4684,25 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 9870
+          "remaining": 9864
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 33396
+          "remaining": 33366
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 23204
+          "remaining": 23183
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 23218
+          "remaining": 23204
         }
       ],
       "name_norm": "money maker",
@@ -4710,7 +4710,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_133.jpg"
     },
     {
       "state": "KY",
@@ -4747,37 +4747,37 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 1032
+          "remaining": 1031
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 5927
+          "remaining": 5924
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 20818
+          "remaining": 20815
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 50241
+          "remaining": 50231
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 201687
+          "remaining": 201647
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 152719
+          "remaining": 152679
         }
       ],
       "name_norm": "money train",
@@ -4785,7 +4785,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_121.jpg"
     },
     {
       "state": "KY",
@@ -4822,43 +4822,43 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 80
+          "remaining": 79
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 4201
+          "remaining": 4196
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 4408
+          "remaining": 4403
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 4225
+          "remaining": 4220
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 8468
+          "remaining": 8459
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 44953
+          "remaining": 44887
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 82618
+          "remaining": 82517
         }
       ],
       "name_norm": "monopoly 20x",
@@ -4866,7 +4866,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_111.jpg"
     },
     {
       "state": "KY",
@@ -4897,43 +4897,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 467
+          "remaining": 466
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 271
+          "remaining": 270
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 1170
+          "remaining": 1166
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 4697
+          "remaining": 4679
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 17786
+          "remaining": 17729
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 29508
+          "remaining": 29398
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 66272
+          "remaining": 66044
         }
       ],
       "name_norm": "monopoly 50x",
@@ -4941,7 +4941,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_112.jpg"
     },
     {
       "state": "KY",
@@ -4978,7 +4978,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 3002
+          "remaining": 3001
         },
         {
           "prize": 60.0,
@@ -5002,13 +5002,13 @@
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 12483
+          "remaining": 12482
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 31396
+          "remaining": 31395
         },
         {
           "prize": 7.0,
@@ -5020,7 +5020,7 @@
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 89022
+          "remaining": 89019
         }
       ],
       "name_norm": "mood money",
@@ -5028,7 +5028,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_936.jpg"
     },
     {
       "state": "KY",
@@ -5065,43 +5065,43 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 237
+          "remaining": 236
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 2284
+          "remaining": 2246
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 16812
+          "remaining": 16537
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 9607
+          "remaining": 9453
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 29082
+          "remaining": 28633
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 78696
+          "remaining": 77445
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 143009
+          "remaining": 140952
         }
       ],
       "name_norm": "national lampoon s christmas vacation",
@@ -5109,7 +5109,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_161.jpg"
     },
     {
       "state": "KY",
@@ -5146,7 +5146,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 2722
+          "remaining": 2721
         },
         {
           "prize": 30.0,
@@ -5164,19 +5164,19 @@
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 41639
+          "remaining": 41635
         },
         {
           "prize": 4.0,
           "prize_text": "$4",
           "start": null,
-          "remaining": 85593
+          "remaining": 85584
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 303580
+          "remaining": 303547
         }
       ],
       "name_norm": "payday multiplier",
@@ -5184,7 +5184,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_845.jpg"
     },
     {
       "state": "KY",
@@ -5215,7 +5215,7 @@
           "prize": 2000.0,
           "prize_text": "$2,000",
           "start": null,
-          "remaining": 8
+          "remaining": 7
         },
         {
           "prize": 1000.0,
@@ -5245,67 +5245,67 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 455
+          "remaining": 453
         },
         {
           "prize": 80.0,
           "prize_text": "$80",
           "start": null,
-          "remaining": 431
+          "remaining": 424
         },
         {
           "prize": 70.0,
           "prize_text": "$70",
           "start": null,
-          "remaining": 448
+          "remaining": 441
         },
         {
           "prize": 60.0,
           "prize_text": "$60",
           "start": null,
-          "remaining": 443
+          "remaining": 435
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 437
+          "remaining": 432
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 4399
+          "remaining": 4323
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 32149
+          "remaining": 31768
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 10874
+          "remaining": 10713
         },
         {
           "prize": 9.0,
           "prize_text": "$9",
           "start": null,
-          "remaining": 21708
+          "remaining": 21428
         },
         {
           "prize": 6.0,
           "prize_text": "$6",
           "start": null,
-          "remaining": 54923
+          "remaining": 54260
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 144184
+          "remaining": 142437
         }
       ],
       "name_norm": "peppermint payout x3",
@@ -5313,7 +5313,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_166.jpg"
     },
     {
       "state": "KY",
@@ -5350,7 +5350,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 3414
+          "remaining": 3413
         },
         {
           "prize": 100.0,
@@ -5368,19 +5368,19 @@
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 36216
+          "remaining": 36210
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 72587
+          "remaining": 72580
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 182517
+          "remaining": 182507
         }
       ],
       "name_norm": "power 10 s",
@@ -5388,7 +5388,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_806.gif"
     },
     {
       "state": "KY",
@@ -5437,31 +5437,31 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 26229
+          "remaining": 26225
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 10809
+          "remaining": 10807
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 78305
+          "remaining": 78295
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 288222
+          "remaining": 288169
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 264043
+          "remaining": 263994
         }
       ],
       "name_norm": "queen of hearts",
@@ -5469,7 +5469,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_137.jpg"
     },
     {
       "state": "KY",
@@ -5500,37 +5500,37 @@
           "prize": 700.0,
           "prize_text": "$700",
           "start": null,
-          "remaining": 2884
+          "remaining": 2865
         },
         {
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 10629
+          "remaining": 10537
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 34591
+          "remaining": 34338
         },
         {
           "prize": 70.0,
           "prize_text": "$70",
           "start": null,
-          "remaining": 39453
+          "remaining": 39166
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 92173
+          "remaining": 91501
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 184927
+          "remaining": 183531
         }
       ],
       "name_norm": "scarlet 7s",
@@ -5538,7 +5538,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_172.jpg"
     },
     {
       "state": "KY",
@@ -5563,43 +5563,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 131
+          "remaining": 130
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 2833
+          "remaining": 2789
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 9778
+          "remaining": 9687
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 38763
+          "remaining": 38326
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 87648
+          "remaining": 86700
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 190765
+          "remaining": 188743
         },
         {
           "prize": 1.0,
           "prize_text": "$1",
           "start": null,
-          "remaining": 295606
+          "remaining": 292693
         }
       ],
       "name_norm": "snow bank",
@@ -5607,7 +5607,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_164.jpg"
     },
     {
       "state": "KY",
@@ -5644,37 +5644,37 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 3517
+          "remaining": 3516
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 5903
+          "remaining": 5901
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 16440
+          "remaining": 16438
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 62785
+          "remaining": 62766
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 225201
+          "remaining": 225145
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 248683
+          "remaining": 248610
         }
       ],
       "name_norm": "strike it rich",
@@ -5682,7 +5682,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_117.jpg"
     },
     {
       "state": "KY",
@@ -5719,7 +5719,7 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 192
+          "remaining": 191
         },
         {
           "prize": 30.0,
@@ -5731,31 +5731,31 @@
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 5637
+          "remaining": 5636
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 1800
+          "remaining": 1799
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 4226
+          "remaining": 4225
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 14594
+          "remaining": 14587
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 31351
+          "remaining": 31331
         }
       ],
       "name_norm": "super 7 s",
@@ -5763,7 +5763,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_140.jpg"
     },
     {
       "state": "KY",
@@ -5782,7 +5782,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 684
+          "remaining": 680
         },
         {
           "prize": 300.0,
@@ -5794,49 +5794,49 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 1240
+          "remaining": 1238
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 3569
+          "remaining": 3559
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 23928
+          "remaining": 23840
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 35715
+          "remaining": 35572
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 171470
+          "remaining": 170831
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 171467
+          "remaining": 170821
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 386042
+          "remaining": 384571
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 343247
+          "remaining": 342042
         }
       ],
       "name_norm": "super cash bonus wheel",
@@ -5844,7 +5844,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_162.jpg"
     },
     {
       "state": "KY",
@@ -5887,7 +5887,7 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 15143
+          "remaining": 15142
         },
         {
           "prize": 100.0,
@@ -5899,31 +5899,31 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 32967
+          "remaining": 32966
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 110023
+          "remaining": 110021
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 110048
+          "remaining": 110045
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 109952
+          "remaining": 109948
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 553348
+          "remaining": 553333
         }
       ],
       "name_norm": "triple jackpot",
@@ -5931,7 +5931,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_746.png"
     },
     {
       "state": "KY",
@@ -5968,7 +5968,7 @@
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 177
+          "remaining": 176
         },
         {
           "prize": 100.0,
@@ -5980,37 +5980,37 @@
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 2633
+          "remaining": 2632
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 7541
+          "remaining": 7537
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 2902
+          "remaining": 2900
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 56923
+          "remaining": 56887
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 138916
+          "remaining": 138850
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 119471
+          "remaining": 119412
         }
       ],
       "name_norm": "wild 7 s",
@@ -6018,7 +6018,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_105.jpg"
     },
     {
       "state": "KY",
@@ -6043,55 +6043,55 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 3697
+          "remaining": 3696
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 21711
+          "remaining": 21707
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 56590
+          "remaining": 56585
         },
         {
           "prize": 12.0,
           "prize_text": "$12",
           "start": null,
-          "remaining": 57787
+          "remaining": 57782
         },
         {
           "prize": 6.0,
           "prize_text": "$6",
           "start": null,
-          "remaining": 296154
+          "remaining": 296120
         },
         {
           "prize": 4.0,
           "prize_text": "$4",
           "start": null,
-          "remaining": 362892
+          "remaining": 362856
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 245586
+          "remaining": 245562
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 1129544
+          "remaining": 1129421
         },
         {
           "prize": 1.0,
           "prize_text": "$1",
           "start": null,
-          "remaining": 1911478
+          "remaining": 1911294
         }
       ],
       "name_norm": "wild 8 s",
@@ -6099,7 +6099,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_696.gif"
     },
     {
       "state": "KY",
@@ -6142,7 +6142,7 @@
           "prize": 150.0,
           "prize_text": "$150",
           "start": null,
-          "remaining": 1916
+          "remaining": 1915
         },
         {
           "prize": 50.0,
@@ -6160,19 +6160,19 @@
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 12269
+          "remaining": 12267
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 37756
+          "remaining": 37752
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 46037
+          "remaining": 46024
         }
       ],
       "name_norm": "wild cash 100x",
@@ -6180,7 +6180,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_990.jpg"
     },
     {
       "state": "KY",
@@ -6241,19 +6241,19 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 13978
+          "remaining": 13977
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 12773
+          "remaining": 12772
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 56242
+          "remaining": 56241
         }
       ],
       "name_norm": "wild cash 200x",
@@ -6261,7 +6261,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_989.jpg"
     },
     {
       "state": "KY",
@@ -6322,25 +6322,25 @@
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 10266
+          "remaining": 10264
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 31024
+          "remaining": 31019
         },
         {
           "prize": 4.0,
           "prize_text": "$4",
           "start": null,
-          "remaining": 47050
+          "remaining": 47041
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 48681
+          "remaining": 48677
         }
       ],
       "name_norm": "wild cash 30x",
@@ -6348,7 +6348,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_992.jpg"
     },
     {
       "state": "KY",
@@ -6403,19 +6403,19 @@
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 19369
+          "remaining": 19366
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 74313
+          "remaining": 74305
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 85738
+          "remaining": 85729
         }
       ],
       "name_norm": "wild cash 50x",
@@ -6423,7 +6423,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_991.jpg"
     },
     {
       "state": "KY",
@@ -6443,7 +6443,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_883.jpg"
     },
     {
       "state": "KY",
@@ -6474,7 +6474,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 294
+          "remaining": 293
         },
         {
           "prize": 200.0,
@@ -6486,37 +6486,37 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 7673
+          "remaining": 7664
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 8614
+          "remaining": 8598
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 9988
+          "remaining": 9974
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 39569
+          "remaining": 39523
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 80544
+          "remaining": 80435
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 30807
+          "remaining": 30770
         }
       ],
       "name_norm": "win big",
@@ -6524,7 +6524,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_118.jpg"
     },
     {
       "state": "KY",
@@ -6567,43 +6567,43 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 198
+          "remaining": 197
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 711
+          "remaining": 706
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 2961
+          "remaining": 2944
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 2953
+          "remaining": 2935
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 6004
+          "remaining": 5959
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 24051
+          "remaining": 23909
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 54722
+          "remaining": 54410
         }
       ],
       "name_norm": "witches brew bucks",
@@ -6611,7 +6611,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ky_156.jpg"
     }
   ]
 }
