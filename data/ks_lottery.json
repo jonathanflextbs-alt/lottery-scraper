@@ -1,7 +1,7 @@
 {
   "state": "KS",
   "tier": "B",
-  "updated_at": "2026-12-11T03:13:25+00:00",
+  "updated_at": "2026-12-12T02:56:59+00:00",
   "count": 107,
   "direct_game_links": 107,
   "games": [
@@ -1467,8 +1467,8 @@
     },
     {
       "state": "KS",
-      "game_id": "437",
-      "name": "Blazing Hot 7s",
+      "game_id": "https-playonkansas-com-games-scratch-and-pull-tabs-blazing-h",
+      "name": null,
       "price": null,
       "url": "https://playonkansas.com/games/scratch-and-pull-tabs/blazing-hot-7s",
       "link_type": "game",
@@ -1478,8 +1478,8 @@
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "blazing hot 7s",
-      "merge_key": "KS:437",
+      "name_norm": "",
+      "merge_key": "KS:",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",

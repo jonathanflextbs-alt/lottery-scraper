@@ -1,7 +1,7 @@
 {
   "state": "MO",
   "tier": "B",
-  "updated_at": "2026-12-11T03:23:29+00:00",
+  "updated_at": "2026-12-12T03:04:06+00:00",
   "count": 73,
   "direct_game_links": 73,
   "games": [
@@ -40,7 +40,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 720,
-          "remaining": 684
+          "remaining": 680
         }
       ],
       "name_norm": "100000 bonus payout",
@@ -48,7 +48,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_574.png"
     },
     {
       "state": "MO",
@@ -93,7 +93,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_570.png"
     },
     {
       "state": "MO",
@@ -138,7 +138,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_571.png"
     },
     {
       "state": "MO",
@@ -175,7 +175,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 248,
-          "remaining": 166
+          "remaining": 165
         }
       ],
       "name_norm": "gnome for the holidays",
@@ -183,7 +183,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_572.png"
     },
     {
       "state": "MO",
@@ -214,13 +214,13 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": 138,
-          "remaining": 89
+          "remaining": 87
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": 1717,
-          "remaining": 1143
+          "remaining": 1132
         }
       ],
       "name_norm": "happy holidays",
@@ -228,7 +228,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_573.png"
     },
     {
       "state": "MO",
@@ -273,7 +273,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_568.png"
     },
     {
       "state": "MO",
@@ -304,7 +304,7 @@
           "prize": 5000.0,
           "prize_text": "$5,000",
           "start": 13,
-          "remaining": 8
+          "remaining": 7
         },
         {
           "prize": 1000.0,
@@ -318,7 +318,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_569.png"
     },
     {
       "state": "MO",
@@ -355,7 +355,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 65,
-          "remaining": 38
+          "remaining": 37
         }
       ],
       "name_norm": "space invaders",
@@ -363,7 +363,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_567.png"
     },
     {
       "state": "MO",
@@ -400,7 +400,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 1923,
-          "remaining": 754
+          "remaining": 743
         }
       ],
       "name_norm": "hit 50",
@@ -408,7 +408,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_561.png"
     },
     {
       "state": "MO",
@@ -453,7 +453,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_563.png"
     },
     {
       "state": "MO",
@@ -498,7 +498,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_586.png"
     },
     {
       "state": "MO",
@@ -535,7 +535,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 891,
-          "remaining": 333
+          "remaining": 331
         }
       ],
       "name_norm": "win it all",
@@ -543,7 +543,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_564.png"
     },
     {
       "state": "MO",
@@ -580,7 +580,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 3384,
-          "remaining": 1091
+          "remaining": 1086
         }
       ],
       "name_norm": "full of 500s",
@@ -588,7 +588,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_562.png"
     },
     {
       "state": "MO",
@@ -625,7 +625,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 740,
-          "remaining": 378
+          "remaining": 377
         }
       ],
       "name_norm": "black diamond",
@@ -633,7 +633,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_548.png"
     },
     {
       "state": "MO",
@@ -678,7 +678,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_557.png"
     },
     {
       "state": "MO",
@@ -703,7 +703,7 @@
           "prize": 20000.0,
           "prize_text": "$20,000",
           "start": 9,
-          "remaining": 4
+          "remaining": 3
         },
         {
           "prize": 5000.0,
@@ -723,7 +723,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_559.png"
     },
     {
       "state": "MO",
@@ -760,7 +760,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 908,
-          "remaining": 290
+          "remaining": 288
         }
       ],
       "name_norm": "money bags multiplier",
@@ -768,7 +768,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_558.png"
     },
     {
       "state": "MO",
@@ -793,7 +793,7 @@
           "prize": 25000.0,
           "prize_text": "$25,000",
           "start": 16,
-          "remaining": 7
+          "remaining": 6
         },
         {
           "prize": 2026.0,
@@ -813,7 +813,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_555.png"
     },
     {
       "state": "MO",
@@ -858,7 +858,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_556.png"
     },
     {
       "state": "MO",
@@ -903,7 +903,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_566.png"
     },
     {
       "state": "MO",
@@ -948,7 +948,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_560.png"
     },
     {
       "state": "MO",
@@ -973,7 +973,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 2987,
-          "remaining": 394
+          "remaining": 392
         },
         {
           "prize": 75.0,
@@ -985,7 +985,7 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": 18894,
-          "remaining": 2273
+          "remaining": 2271
         }
       ],
       "name_norm": "u s soccer",
@@ -993,7 +993,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_552.png"
     },
     {
       "state": "MO",
@@ -1030,7 +1030,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 650,
-          "remaining": 384
+          "remaining": 382
         }
       ],
       "name_norm": "250000 crossword",
@@ -1038,7 +1038,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_550.png"
     },
     {
       "state": "MO",
@@ -1075,7 +1075,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 2116,
-          "remaining": 844
+          "remaining": 842
         }
       ],
       "name_norm": "loose change",
@@ -1083,7 +1083,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_553.png"
     },
     {
       "state": "MO",
@@ -1128,7 +1128,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_549.png"
     },
     {
       "state": "MO",
@@ -1173,7 +1173,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_538.png"
     },
     {
       "state": "MO",
@@ -1218,7 +1218,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_546.png"
     },
     {
       "state": "MO",
@@ -1263,7 +1263,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_554.png"
     },
     {
       "state": "MO",
@@ -1294,7 +1294,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 524,
-          "remaining": 185
+          "remaining": 184
         },
         {
           "prize": 500.0,
@@ -1308,7 +1308,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_544.png"
     },
     {
       "state": "MO",
@@ -1353,7 +1353,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_526.png"
     },
     {
       "state": "MO",
@@ -1398,7 +1398,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_576.png"
     },
     {
       "state": "MO",
@@ -1417,13 +1417,13 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 83991,
-          "remaining": 43825
+          "remaining": 43693
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": 372009,
-          "remaining": 195096
+          "remaining": 194591
         }
       ],
       "name_norm": "50 100 blowout",
@@ -1431,7 +1431,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_524.png"
     },
     {
       "state": "MO",
@@ -1476,7 +1476,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_545.png"
     },
     {
       "state": "MO",
@@ -1521,7 +1521,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_536.png"
     },
     {
       "state": "MO",
@@ -1566,7 +1566,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_537.png"
     },
     {
       "state": "MO",
@@ -1611,7 +1611,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_539.png"
     },
     {
       "state": "MO",
@@ -1630,7 +1630,7 @@
           "prize": 1000000.0,
           "prize_text": "$1,000,000",
           "start": 2,
-          "remaining": 1
+          "remaining": 0
         },
         {
           "prize": 50000.0,
@@ -1648,7 +1648,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 1595,
-          "remaining": 706
+          "remaining": 705
         }
       ],
       "name_norm": "1000 frenzy",
@@ -1656,7 +1656,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_540.png"
     },
     {
       "state": "MO",
@@ -1701,7 +1701,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_541.png"
     },
     {
       "state": "MO",
@@ -1746,7 +1746,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_542.png"
     },
     {
       "state": "MO",
@@ -1791,7 +1791,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_543.png"
     },
     {
       "state": "MO",
@@ -1828,7 +1828,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 568,
-          "remaining": 104
+          "remaining": 103
         }
       ],
       "name_norm": "cosmic crossword",
@@ -1836,7 +1836,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_528.png"
     },
     {
       "state": "MO",
@@ -1881,7 +1881,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_533.png"
     },
     {
       "state": "MO",
@@ -1918,7 +1918,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 720,
-          "remaining": 73
+          "remaining": 72
         }
       ],
       "name_norm": "money money money",
@@ -1926,7 +1926,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_527.png"
     },
     {
       "state": "MO",
@@ -1971,7 +1971,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_551.png"
     },
     {
       "state": "MO",
@@ -2016,7 +2016,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_523.png"
     },
     {
       "state": "MO",
@@ -2061,7 +2061,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_520.png"
     },
     {
       "state": "MO",
@@ -2106,7 +2106,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_521.png"
     },
     {
       "state": "MO",
@@ -2151,7 +2151,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_517.png"
     },
     {
       "state": "MO",
@@ -2196,7 +2196,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_511.png"
     },
     {
       "state": "MO",
@@ -2241,7 +2241,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_518.png"
     },
     {
       "state": "MO",
@@ -2286,7 +2286,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_509.png"
     },
     {
       "state": "MO",
@@ -2331,7 +2331,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_532.png"
     },
     {
       "state": "MO",
@@ -2350,13 +2350,13 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": 52343,
-          "remaining": 6838
+          "remaining": 6807
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": 231869,
-          "remaining": 31048
+          "remaining": 30842
         }
       ],
       "name_norm": "100 200 blowout",
@@ -2364,7 +2364,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_519.png"
     },
     {
       "state": "MO",
@@ -2409,7 +2409,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_515.png"
     },
     {
       "state": "MO",
@@ -2454,7 +2454,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_508.png"
     },
     {
       "state": "MO",
@@ -2499,7 +2499,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_516.png"
     },
     {
       "state": "MO",
@@ -2544,7 +2544,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_512.png"
     },
     {
       "state": "MO",
@@ -2589,7 +2589,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_506.png"
     },
     {
       "state": "MO",
@@ -2634,7 +2634,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_488.png"
     },
     {
       "state": "MO",
@@ -2679,7 +2679,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_497.png"
     },
     {
       "state": "MO",
@@ -2724,7 +2724,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_492.png"
     },
     {
       "state": "MO",
@@ -2769,7 +2769,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_493.png"
     },
     {
       "state": "MO",
@@ -2814,7 +2814,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_495.png"
     },
     {
       "state": "MO",
@@ -2859,7 +2859,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_502.png"
     },
     {
       "state": "MO",
@@ -2904,7 +2904,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_490.png"
     },
     {
       "state": "MO",
@@ -2949,7 +2949,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_494.png"
     },
     {
       "state": "MO",
@@ -2994,7 +2994,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_486.png"
     },
     {
       "state": "MO",
@@ -3039,7 +3039,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_471.png"
     },
     {
       "state": "MO",
@@ -3084,7 +3084,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_453.png"
     },
     {
       "state": "MO",
@@ -3129,7 +3129,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_448.png"
     },
     {
       "state": "MO",
@@ -3174,7 +3174,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_421.gif"
     },
     {
       "state": "MO",
@@ -3219,7 +3219,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_405.png"
     },
     {
       "state": "MO",
@@ -3264,7 +3264,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/mo_359.gif"
     }
   ]
 }

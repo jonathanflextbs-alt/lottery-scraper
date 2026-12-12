@@ -1,7 +1,7 @@
 {
   "state": "NC",
   "tier": "B",
-  "updated_at": "2026-12-11T03:23:31+00:00",
+  "updated_at": "2026-12-12T03:06:32+00:00",
   "count": 71,
   "direct_game_links": 71,
   "games": [
@@ -23,7 +23,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_71.png"
     },
     {
       "state": "NC",
@@ -43,7 +43,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_70.gif"
     },
     {
       "state": "NC",
@@ -63,7 +63,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_69.png"
     },
     {
       "state": "NC",
@@ -83,7 +83,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_68.png"
     },
     {
       "state": "NC",
@@ -103,7 +103,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_67.png"
     },
     {
       "state": "NC",
@@ -123,7 +123,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_66.png"
     },
     {
       "state": "NC",
@@ -143,7 +143,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_65.png"
     },
     {
       "state": "NC",
@@ -163,7 +163,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_64.gif"
     },
     {
       "state": "NC",
@@ -183,7 +183,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_63.gif"
     },
     {
       "state": "NC",
@@ -203,7 +203,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_62.png"
     },
     {
       "state": "NC",
@@ -223,7 +223,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_61.png"
     },
     {
       "state": "NC",
@@ -243,7 +243,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_59.gif"
     },
     {
       "state": "NC",
@@ -263,7 +263,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_60.gif"
     },
     {
       "state": "NC",
@@ -283,7 +283,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_58.png"
     },
     {
       "state": "NC",
@@ -303,7 +303,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_57.png"
     },
     {
       "state": "NC",
@@ -323,7 +323,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_56.png"
     },
     {
       "state": "NC",
@@ -343,7 +343,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_55.png"
     },
     {
       "state": "NC",
@@ -363,7 +363,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_54.png"
     },
     {
       "state": "NC",
@@ -383,7 +383,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_52.png"
     },
     {
       "state": "NC",
@@ -403,7 +403,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_53.png"
     },
     {
       "state": "NC",
@@ -423,7 +423,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_51.png"
     },
     {
       "state": "NC",
@@ -443,7 +443,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_50.png"
     },
     {
       "state": "NC",
@@ -463,7 +463,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_49.png"
     },
     {
       "state": "NC",
@@ -483,7 +483,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_48.png"
     },
     {
       "state": "NC",
@@ -503,7 +503,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_47.png"
     },
     {
       "state": "NC",
@@ -523,7 +523,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_46.png"
     },
     {
       "state": "NC",
@@ -543,7 +543,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_45.png"
     },
     {
       "state": "NC",
@@ -563,7 +563,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_44.png"
     },
     {
       "state": "NC",
@@ -583,7 +583,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_43.png"
     },
     {
       "state": "NC",
@@ -603,7 +603,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_41.png"
     },
     {
       "state": "NC",
@@ -623,7 +623,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_42.png"
     },
     {
       "state": "NC",
@@ -643,7 +643,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_40.png"
     },
     {
       "state": "NC",
@@ -663,7 +663,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_39.png"
     },
     {
       "state": "NC",
@@ -683,7 +683,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_38.png"
     },
     {
       "state": "NC",
@@ -703,7 +703,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_37.png"
     },
     {
       "state": "NC",
@@ -723,7 +723,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_36.png"
     },
     {
       "state": "NC",
@@ -743,7 +743,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_35.png"
     },
     {
       "state": "NC",
@@ -763,7 +763,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_34.png"
     },
     {
       "state": "NC",
@@ -783,7 +783,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_33.png"
     },
     {
       "state": "NC",
@@ -803,7 +803,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_32.png"
     },
     {
       "state": "NC",
@@ -823,7 +823,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_31.png"
     },
     {
       "state": "NC",
@@ -843,7 +843,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_30.png"
     },
     {
       "state": "NC",
@@ -863,7 +863,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_29.png"
     },
     {
       "state": "NC",
@@ -883,7 +883,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_28.png"
     },
     {
       "state": "NC",
@@ -903,7 +903,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_27.png"
     },
     {
       "state": "NC",
@@ -923,7 +923,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_24.png"
     },
     {
       "state": "NC",
@@ -943,7 +943,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_23.png"
     },
     {
       "state": "NC",
@@ -963,7 +963,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_14.png"
     },
     {
       "state": "NC",
@@ -983,7 +983,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_8.png"
     },
     {
       "state": "NC",
@@ -1003,7 +1003,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_4.jpg"
     },
     {
       "state": "NC",
@@ -1023,7 +1023,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_3.png"
     },
     {
       "state": "NC",
@@ -1043,7 +1043,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_996.png"
     },
     {
       "state": "NC",
@@ -1063,7 +1063,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_992.png"
     },
     {
       "state": "NC",
@@ -1083,7 +1083,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_988.png"
     },
     {
       "state": "NC",
@@ -1103,7 +1103,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_985.png"
     },
     {
       "state": "NC",
@@ -1123,7 +1123,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_972.png"
     },
     {
       "state": "NC",
@@ -1143,7 +1143,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_952.png"
     },
     {
       "state": "NC",
@@ -1163,7 +1163,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_951.png"
     },
     {
       "state": "NC",
@@ -1183,7 +1183,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_925.png"
     },
     {
       "state": "NC",
@@ -1203,7 +1203,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_876.png"
     },
     {
       "state": "NC",
@@ -1223,7 +1223,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_26.png"
     },
     {
       "state": "NC",
@@ -1243,7 +1243,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_25.png"
     },
     {
       "state": "NC",
@@ -1263,7 +1263,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_22.png"
     },
     {
       "state": "NC",
@@ -1283,7 +1283,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_12.png"
     },
     {
       "state": "NC",
@@ -1303,7 +1303,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_11.png"
     },
     {
       "state": "NC",
@@ -1323,7 +1323,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_10.png"
     },
     {
       "state": "NC",
@@ -1343,7 +1343,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_7.png"
     },
     {
       "state": "NC",
@@ -1363,7 +1363,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_2.png"
     },
     {
       "state": "NC",
@@ -1383,7 +1383,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_976.png"
     },
     {
       "state": "NC",
@@ -1403,7 +1403,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_940.png"
     },
     {
       "state": "NC",
@@ -1423,7 +1423,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/nc_932.png"
     }
   ]
 }

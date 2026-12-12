@@ -1,9 +1,9 @@
 {
   "state": "NE",
   "tier": "B",
-  "updated_at": "2026-12-11T03:23:35+00:00",
-  "count": 26,
-  "direct_game_links": 26,
+  "updated_at": "2026-12-12T03:06:35+00:00",
+  "count": 25,
+  "direct_game_links": 25,
   "games": [
     {
       "state": "NE",
@@ -44,26 +44,6 @@
       "roi_original": null,
       "roi_method": "insufficient data",
       "image_path": "images/ne_1102.jpg"
-    },
-    {
-      "state": "NE",
-      "game_id": "1037",
-      "name": "10X Bingo Multiplier",
-      "price": 3.0,
-      "url": "https://nelottery.com/scratch-detail?gameid=1037",
-      "link_type": "game",
-      "image_url": "https://nelottery.com/images/scratch/tiles/1311_tile.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "10x bingo multiplier",
-      "merge_key": "NE:1037",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": "images/ne_1037.jpg"
     },
     {
       "state": "NE",

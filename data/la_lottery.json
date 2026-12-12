@@ -1,9 +1,9 @@
 {
   "state": "LA",
   "tier": "B",
-  "updated_at": "2026-12-11T03:20:45+00:00",
-  "count": 32,
-  "direct_game_links": 32,
+  "updated_at": "2026-12-12T02:59:54+00:00",
+  "count": 31,
+  "direct_game_links": 31,
   "games": [
     {
       "state": "LA",
@@ -264,26 +264,6 @@
       "roi_original": null,
       "roi_method": "insufficient data",
       "image_path": "images/la_1687.jpg"
-    },
-    {
-      "state": "LA",
-      "game_id": "1675",
-      "name": "Wild Win Doubler!",
-      "price": null,
-      "url": "https://louisianalottery.com/game/1675-wild-win-doubler/",
-      "link_type": "game",
-      "image_url": "https://louisianalottery.com/wp-content/uploads/2025/01/iStock-489696477.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "wild win doubler",
-      "merge_key": "LA:1675",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": "images/la_1675.jpg"
     },
     {
       "state": "LA",
