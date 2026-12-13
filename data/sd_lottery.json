@@ -1,7 +1,7 @@
 {
   "state": "SD",
   "tier": "B",
-  "updated_at": "2026-12-12T03:38:13+00:00",
+  "updated_at": "2026-12-13T02:09:51+00:00",
   "count": 6,
   "direct_game_links": 6,
   "games": [
@@ -23,7 +23,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/sd_40-000-bonus-play.png"
     },
     {
       "state": "SD",
@@ -43,7 +43,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/sd_1202.jpg"
     },
     {
       "state": "SD",
@@ -63,7 +63,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/sd_1201.jpg"
     },
     {
       "state": "SD",
@@ -83,7 +83,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/sd_1200.jpg"
     },
     {
       "state": "SD",
@@ -103,7 +103,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/sd_plinko.png"
     },
     {
       "state": "SD",
@@ -123,7 +123,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/sd_1153.png"
     }
   ]
 }

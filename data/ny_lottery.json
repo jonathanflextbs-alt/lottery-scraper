@@ -1,7 +1,7 @@
 {
   "state": "NY",
   "tier": "B",
-  "updated_at": "2026-12-12T03:16:26+00:00",
+  "updated_at": "2026-12-13T01:44:12+00:00",
   "count": 46,
   "direct_game_links": 46,
   "games": [
@@ -803,7 +803,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ny_1716.webp"
     },
     {
       "state": "NY",
@@ -823,7 +823,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ny_1712.webp"
     },
     {
       "state": "NY",
@@ -843,7 +843,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ny_1704.webp"
     },
     {
       "state": "NY",
@@ -863,7 +863,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ny_1703.webp"
     },
     {
       "state": "NY",
@@ -883,7 +883,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ny_1719.webp"
     },
     {
       "state": "NY",
@@ -903,7 +903,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ny_1709.webp"
     },
     {
       "state": "NY",
@@ -923,7 +923,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ny_1713.webp"
     }
   ]
 }

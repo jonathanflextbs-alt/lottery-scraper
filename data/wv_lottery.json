@@ -1,29 +1,29 @@
 {
   "state": "WV",
   "tier": "B",
-  "updated_at": "2026-12-12T03:59:25+00:00",
+  "updated_at": "2026-12-13T02:29:16+00:00",
   "count": 135,
   "direct_game_links": 0,
   "games": [
     {
       "state": "WV",
-      "game_id": "1275",
-      "name": "CARD CLASSIC-ON A ROLL",
+      "game_id": "1281",
+      "name": "WHEEL OF FORTUNE",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/WG77S5na6RgXc2HcE2YXn/b582e30c4b5a6a1c94f25ddaa2e559ae/1275_P1_4x4.jpg",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1u06QAzAxCCvt5KMWaPxZQ/6fe51442063e011a4e477ad41e9acece/1281_4x4.jpg",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "card classic on a roll",
-      "merge_key": "WV:1275",
+      "name_norm": "wheel of fortune",
+      "merge_key": "WV:1281",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1281.jpg"
     },
     {
       "state": "WV",
@@ -43,27 +43,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1294.jpg"
     },
     {
       "state": "WV",
-      "game_id": "1281",
-      "name": "WHEEL OF FORTUNE",
+      "game_id": "1275",
+      "name": "CARD CLASSIC-ON A ROLL",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1u06QAzAxCCvt5KMWaPxZQ/6fe51442063e011a4e477ad41e9acece/1281_4x4.jpg",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/WG77S5na6RgXc2HcE2YXn/b582e30c4b5a6a1c94f25ddaa2e559ae/1275_P1_4x4.jpg",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "wheel of fortune",
-      "merge_key": "WV:1281",
+      "name_norm": "card classic on a roll",
+      "merge_key": "WV:1275",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1275.jpg"
     },
     {
       "state": "WV",
@@ -83,7 +83,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1278.jpg"
     },
     {
       "state": "WV",
@@ -103,27 +103,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1268",
-      "name": "LUCKY ELF",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6juXXz0Havnlp2qugCl6BH/926be082bfdcf3d791bda76588e1bf6b/1268_P2_4x4.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "lucky elf",
-      "merge_key": "WV:1268",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1280.jpg"
     },
     {
       "state": "WV",
@@ -143,27 +123,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1271",
-      "name": "7 Elves",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1IpSI4jMK2SfOaKZ3Lx2ul/3865bc8c3ec4a9fcc1bf1713727f4734/1271_P2_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "7 elves",
-      "merge_key": "WV:1271",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1270.png"
     },
     {
       "state": "WV",
@@ -183,7 +143,47 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1269.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1268",
+      "name": "LUCKY ELF",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6juXXz0Havnlp2qugCl6BH/926be082bfdcf3d791bda76588e1bf6b/1268_P2_4x4.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "lucky elf",
+      "merge_key": "WV:1268",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1268.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1271",
+      "name": "7 Elves",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1IpSI4jMK2SfOaKZ3Lx2ul/3865bc8c3ec4a9fcc1bf1713727f4734/1271_P2_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "7 elves",
+      "merge_key": "WV:1271",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1271.png"
     },
     {
       "state": "WV",
@@ -203,27 +203,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1263",
-      "name": "I CAN'T EVEN 5",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/5nWyWnogwD2jjPoI7fNyuo/d56361736e15bad11ce08afe4208b398/1263_4x4.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "i can t even 5",
-      "merge_key": "WV:1263",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1261.jpg"
     },
     {
       "state": "WV",
@@ -243,47 +223,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1262.png"
     },
     {
       "state": "WV",
-      "game_id": "1274",
-      "name": "THE CASH GAME - GO BIG MONEY",
+      "game_id": "1263",
+      "name": "I CAN'T EVEN 5",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2cfcMQSgk9W6q06ASjtfzg/87f70fc638f9c4d1eadecb1b1e8cdcd5/1274_P2_4x4.jpg",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/5nWyWnogwD2jjPoI7fNyuo/d56361736e15bad11ce08afe4208b398/1263_4x4.jpg",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "the cash game go big money",
-      "merge_key": "WV:1274",
+      "name_norm": "i can t even 5",
+      "merge_key": "WV:1263",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1267",
-      "name": "PICKLE-GRAFFITI-BOW WOW-JALAPENO KENO",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1T6M2rMlnbd27UNYflpypr/c76bdf7fae9e7f2f47d3318d1c0f5f90/1267_P2_4x4.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "pickle graffiti bow wow jalapeno keno",
-      "merge_key": "WV:1267",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1263.jpg"
     },
     {
       "state": "WV",
@@ -303,7 +263,47 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1259.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1267",
+      "name": "PICKLE-GRAFFITI-BOW WOW-JALAPENO KENO",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1T6M2rMlnbd27UNYflpypr/c76bdf7fae9e7f2f47d3318d1c0f5f90/1267_P2_4x4.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "pickle graffiti bow wow jalapeno keno",
+      "merge_key": "WV:1267",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1267.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1274",
+      "name": "THE CASH GAME - GO BIG MONEY",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2cfcMQSgk9W6q06ASjtfzg/87f70fc638f9c4d1eadecb1b1e8cdcd5/1274_P2_4x4.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "the cash game go big money",
+      "merge_key": "WV:1274",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1274.jpg"
     },
     {
       "state": "WV",
@@ -323,7 +323,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1257.jpg"
     },
     {
       "state": "WV",
@@ -343,7 +343,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1277.jpg"
     },
     {
       "state": "WV",
@@ -363,67 +363,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1256",
-      "name": "BUG - WAVE - ORANGE - HONEY 7s",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2CvP9SxV2N8WUimaWL4IOW/818cf409b11ec0e6f448375f2cef28a8/1256_P2_4x4.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "bug wave orange honey 7s",
-      "merge_key": "WV:1256",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1264",
-      "name": "SHARK-CLUCK-WILD-HOPPY",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/57HHSfbT841pFOwGUkRNSV/27bcfb6804fccc891c2a8ae93be6b86e/1264_P2_4x4.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "shark cluck wild hoppy",
-      "merge_key": "WV:1264",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1260",
-      "name": "TACO - BREW MATCH",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/5uNuV0SjIMbyAFJTvQI3aU/be49b85036e8865b215cfe4b079e6137/1260_P2_4x4.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "taco brew match",
-      "merge_key": "WV:1260",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1258.jpg"
     },
     {
       "state": "WV",
@@ -443,27 +383,67 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1255.png"
     },
     {
       "state": "WV",
-      "game_id": "1244",
-      "name": "BIG 7s - JUNGLE-LEGENDARY-RUST-INFINITE",
+      "game_id": "1264",
+      "name": "SHARK-CLUCK-WILD-HOPPY",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3fVM0MZCKi7YgK2erjBYX5/ce5e0df563becaaa5dc3586b6e61f70b/1244_P2_4x4.jpg",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/57HHSfbT841pFOwGUkRNSV/27bcfb6804fccc891c2a8ae93be6b86e/1264_P2_4x4.jpg",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "big 7s jungle legendary rust infinite",
-      "merge_key": "WV:1244",
+      "name_norm": "shark cluck wild hoppy",
+      "merge_key": "WV:1264",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1264.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1260",
+      "name": "TACO - BREW MATCH",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/5uNuV0SjIMbyAFJTvQI3aU/be49b85036e8865b215cfe4b079e6137/1260_P2_4x4.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "taco brew match",
+      "merge_key": "WV:1260",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1260.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1256",
+      "name": "BUG - WAVE - ORANGE - HONEY 7s",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2CvP9SxV2N8WUimaWL4IOW/818cf409b11ec0e6f448375f2cef28a8/1256_P2_4x4.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "bug wave orange honey 7s",
+      "merge_key": "WV:1256",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1256.jpg"
     },
     {
       "state": "WV",
@@ -483,7 +463,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1266.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1244",
+      "name": "BIG 7s - JUNGLE-LEGENDARY-RUST-INFINITE",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3fVM0MZCKi7YgK2erjBYX5/ce5e0df563becaaa5dc3586b6e61f70b/1244_P2_4x4.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "big 7s jungle legendary rust infinite",
+      "merge_key": "WV:1244",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1244.jpg"
     },
     {
       "state": "WV",
@@ -503,47 +503,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1252",
-      "name": "KICKIN AX - BIG TRUCKIN CW",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/HYb8gOJduR7YXhiD0OPFp/eae3afe4c416f1487c118d011442c2a0/1252_P2_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "kickin ax big truckin cw",
-      "merge_key": "WV:1252",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1272",
-      "name": "BLACKJACK - WILD CARD",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3BnnCzN7wIBnTW3t6K3voG/e526e2ad9dd1c13dd643a33ea12c5768/WV_WildCard_2XBubble__2_.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "blackjack wild card",
-      "merge_key": "WV:1272",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1276.png"
     },
     {
       "state": "WV",
@@ -563,7 +523,47 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1273.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1272",
+      "name": "BLACKJACK - WILD CARD",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3BnnCzN7wIBnTW3t6K3voG/e526e2ad9dd1c13dd643a33ea12c5768/WV_WildCard_2XBubble__2_.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "blackjack wild card",
+      "merge_key": "WV:1272",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1272.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1252",
+      "name": "KICKIN AX - BIG TRUCKIN CW",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/HYb8gOJduR7YXhiD0OPFp/eae3afe4c416f1487c118d011442c2a0/1252_P2_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "kickin ax big truckin cw",
+      "merge_key": "WV:1252",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1252.png"
     },
     {
       "state": "WV",
@@ -583,7 +583,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1253.jpg"
     },
     {
       "state": "WV",
@@ -603,7 +603,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1254.webp"
     },
     {
       "state": "WV",
@@ -623,67 +623,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1245",
-      "name": "CELEBRATE 40 20X",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/5I3zJV8j7L1c4f3Fry2QIs/905c3699b07bf0184eb90b4d7a49f81c/1245_4x4.jpeg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "celebrate 40 20x",
-      "merge_key": "WV:1245",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1249",
-      "name": "CELEBRATE 40 2X",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1EI1jdv2Tdl4gsGL6rL8u2/8c603aba1ee2f670aee0390f412ae431/1249_4x4.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "celebrate 40 2x",
-      "merge_key": "WV:1249",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1248",
-      "name": "CELEBRATE 40 3X",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/48W4ajoxY7hdgLzT29hyIC/0e67cf69b84c3b926a9f6a05b397917f/1248_4x4_2.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "celebrate 40 3x",
-      "merge_key": "WV:1248",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1265.png"
     },
     {
       "state": "WV",
@@ -703,7 +643,67 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1246.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1245",
+      "name": "CELEBRATE 40 20X",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/5I3zJV8j7L1c4f3Fry2QIs/905c3699b07bf0184eb90b4d7a49f81c/1245_4x4.jpeg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "celebrate 40 20x",
+      "merge_key": "WV:1245",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1245.jpeg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1248",
+      "name": "CELEBRATE 40 3X",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/48W4ajoxY7hdgLzT29hyIC/0e67cf69b84c3b926a9f6a05b397917f/1248_4x4_2.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "celebrate 40 3x",
+      "merge_key": "WV:1248",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1248.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1249",
+      "name": "CELEBRATE 40 2X",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1EI1jdv2Tdl4gsGL6rL8u2/8c603aba1ee2f670aee0390f412ae431/1249_4x4.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "celebrate 40 2x",
+      "merge_key": "WV:1249",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1249.jpg"
     },
     {
       "state": "WV",
@@ -723,7 +723,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1247.jpg"
     },
     {
       "state": "WV",
@@ -743,7 +743,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1240.jpg"
     },
     {
       "state": "WV",
@@ -763,7 +763,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1243.jpg"
     },
     {
       "state": "WV",
@@ -783,7 +783,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1250.jpg"
     },
     {
       "state": "WV",
@@ -803,7 +803,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1233.jpg"
     },
     {
       "state": "WV",
@@ -823,7 +823,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1251.jpg"
     },
     {
       "state": "WV",
@@ -843,7 +843,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1230.png"
     },
     {
       "state": "WV",
@@ -863,47 +863,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1239",
-      "name": "BONES Game Image",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2SmxkzmptBvetDWcfHd5gB/e729beac78d89d1c2aeea70175937966/1239_P2_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "bones game image",
-      "merge_key": "WV:1239",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1242",
-      "name": "BOO Games Image",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/62CYCfVT84HH0qyD2VZF6w/f095b0200a2d8253a5966c51833fc266/1242_P2_4x4.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "boo games image",
-      "merge_key": "WV:1242",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1241.jpg"
     },
     {
       "state": "WV",
@@ -923,7 +883,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1238.png"
     },
     {
       "state": "WV",
@@ -943,7 +903,47 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1237.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1239",
+      "name": "BONES Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2SmxkzmptBvetDWcfHd5gB/e729beac78d89d1c2aeea70175937966/1239_P2_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "bones game image",
+      "merge_key": "WV:1239",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1239.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1242",
+      "name": "BOO Games Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/62CYCfVT84HH0qyD2VZF6w/f095b0200a2d8253a5966c51833fc266/1242_P2_4x4.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "boo games image",
+      "merge_key": "WV:1242",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1242.jpg"
     },
     {
       "state": "WV",
@@ -963,27 +963,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1236",
-      "name": "Gimme $5K Game Image",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2EXpAbDVXpxp4BYwVCKmL8/20e65e026014459fb6c3baea7fc0f8a7/1236_4x4.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "gimme 5k game image",
-      "merge_key": "WV:1236",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1235.jpg"
     },
     {
       "state": "WV",
@@ -1003,7 +983,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1234.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1236",
+      "name": "Gimme $5K Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2EXpAbDVXpxp4BYwVCKmL8/20e65e026014459fb6c3baea7fc0f8a7/1236_4x4.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "gimme 5k game image",
+      "merge_key": "WV:1236",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1236.jpg"
     },
     {
       "state": "WV",
@@ -1023,7 +1023,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1229.png"
     },
     {
       "state": "WV",
@@ -1043,27 +1043,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1224",
-      "name": "WIN 5X",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2QDKOISJoQAiNGGelbWUk5/a289f60057d2e24138556e7ee098c587/1224_P2_4x4.jpg",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "win 5x",
-      "merge_key": "WV:1224",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1228.jpg"
     },
     {
       "state": "WV",
@@ -1083,27 +1063,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1215.jpg"
     },
     {
       "state": "WV",
-      "game_id": "1227",
-      "name": "Bigfoot in thw Wild",
+      "game_id": "1224",
+      "name": "WIN 5X",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/WanMU3qcrSoY5EjYyJiPb/a81743f1a84c64b2f22ccab4de5e8e4e/1227_4x4.png",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2QDKOISJoQAiNGGelbWUk5/a289f60057d2e24138556e7ee098c587/1224_P2_4x4.jpg",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "bigfoot in thw wild",
-      "merge_key": "WV:1227",
+      "name_norm": "win 5x",
+      "merge_key": "WV:1224",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1224.jpg"
     },
     {
       "state": "WV",
@@ -1123,7 +1103,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1232.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1227",
+      "name": "Bigfoot in thw Wild",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/WanMU3qcrSoY5EjYyJiPb/a81743f1a84c64b2f22ccab4de5e8e4e/1227_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "bigfoot in thw wild",
+      "merge_key": "WV:1227",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1227.png"
     },
     {
       "state": "WV",
@@ -1143,47 +1143,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1231",
-      "name": "Lady Luck Game Image",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3t7dfkVp4TtpIZdjgNuOwu/87bb4d83ee7c84f6a5b092d1d6e27280/1231_P3_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "lady luck game image",
-      "merge_key": "WV:1231",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1217",
-      "name": "QUEEN-SUITS-KING-CHERRY Game Image",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2fj30SbXvLVzgPmNnX3Oh8/83dce86ca0803c5ae966219fe6e68818/1217_P3_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "queen suits king cherry game image",
-      "merge_key": "WV:1217",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1226.png"
     },
     {
       "state": "WV",
@@ -1203,7 +1163,47 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1225.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1231",
+      "name": "Lady Luck Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3t7dfkVp4TtpIZdjgNuOwu/87bb4d83ee7c84f6a5b092d1d6e27280/1231_P3_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "lady luck game image",
+      "merge_key": "WV:1231",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1231.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1217",
+      "name": "QUEEN-SUITS-KING-CHERRY Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2fj30SbXvLVzgPmNnX3Oh8/83dce86ca0803c5ae966219fe6e68818/1217_P3_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "queen suits king cherry game image",
+      "merge_key": "WV:1217",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1217.png"
     },
     {
       "state": "WV",
@@ -1223,47 +1223,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1218",
-      "name": "$100,000 JUMBO CASH Game Image",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/4BXc4Sh9re7maTcDbN17ze/d2470b09c63dac72a5222749f1bfc2d8/1218_P1_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "100000 jumbo cash game image",
-      "merge_key": "WV:1218",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1220",
-      "name": "$50,000 JUMBO CASH Game Image",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6P6y1nooCKpnAMABqCs6M2/68f5226b98a2fd91f9515f12daa7cf8f/1220_P1_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "50000 jumbo cash game image",
-      "merge_key": "WV:1220",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1223.png"
     },
     {
       "state": "WV",
@@ -1283,7 +1243,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1221.png"
     },
     {
       "state": "WV",
@@ -1303,47 +1263,47 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1219.png"
     },
     {
       "state": "WV",
-      "game_id": "1209",
-      "name": "Power Lines",
+      "game_id": "1218",
+      "name": "$100,000 JUMBO CASH Game Image",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/4N7lsqxk6c5GruhzSjL3pe/acaaf9980018a21b85acf87fd51f47e6/1209_4x4.png",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/4BXc4Sh9re7maTcDbN17ze/d2470b09c63dac72a5222749f1bfc2d8/1218_P1_4x4.png",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "power lines",
-      "merge_key": "WV:1209",
+      "name_norm": "100000 jumbo cash game image",
+      "merge_key": "WV:1218",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1218.png"
     },
     {
       "state": "WV",
-      "game_id": "1222",
-      "name": "$5,000 JUMBO CASH Game Image",
+      "game_id": "1220",
+      "name": "$50,000 JUMBO CASH Game Image",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6C7DZemSUeSItxSd23F8qD/7167143b03abb91a801ea09ecf6c294d/1222_P1_4x4.png",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6P6y1nooCKpnAMABqCs6M2/68f5226b98a2fd91f9515f12daa7cf8f/1220_P1_4x4.png",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "5000 jumbo cash game image",
-      "merge_key": "WV:1222",
+      "name_norm": "50000 jumbo cash game image",
+      "merge_key": "WV:1220",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1220.png"
     },
     {
       "state": "WV",
@@ -1363,7 +1323,47 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1211.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1222",
+      "name": "$5,000 JUMBO CASH Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6C7DZemSUeSItxSd23F8qD/7167143b03abb91a801ea09ecf6c294d/1222_P1_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "5000 jumbo cash game image",
+      "merge_key": "WV:1222",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1222.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1209",
+      "name": "Power Lines",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/4N7lsqxk6c5GruhzSjL3pe/acaaf9980018a21b85acf87fd51f47e6/1209_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "power lines",
+      "merge_key": "WV:1209",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1209.png"
     },
     {
       "state": "WV",
@@ -1383,7 +1383,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1216.png"
     },
     {
       "state": "WV",
@@ -1403,7 +1403,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1213.png"
     },
     {
       "state": "WV",
@@ -1423,7 +1423,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1212.png"
     },
     {
       "state": "WV",
@@ -1443,27 +1443,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1214",
-      "name": "GREEN SEEING DOG MOUNTAIN Game Image Pulse 2",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2dHF4pETAz152BU8h11ir/e16212ae80a90039f1297668b902750c/1214_P4_4x4_1_.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "green seeing dog mountain game image pulse 2",
-      "merge_key": "WV:1214",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1204.png"
     },
     {
       "state": "WV",
@@ -1483,47 +1463,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1206.png"
     },
     {
       "state": "WV",
-      "game_id": "1205",
-      "name": "CASHFERATU-HOLIDAY WISHES",
+      "game_id": "1214",
+      "name": "GREEN SEEING DOG MOUNTAIN Game Image Pulse 2",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3jECDkwjcxHX1BNjIcPBVl/46e386ce2f6a086fd0581e3e1c94d637/1205_P2_4x4__1_.jpg",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2dHF4pETAz152BU8h11ir/e16212ae80a90039f1297668b902750c/1214_P4_4x4_1_.png",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "cashferatu holiday wishes",
-      "merge_key": "WV:1205",
+      "name_norm": "green seeing dog mountain game image pulse 2",
+      "merge_key": "WV:1214",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1194",
-      "name": "HIT THE JACKPOT",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/4lDZtv6qV7mC4J9ggTpvEr/28127df966944ba237a5b563e1c021c1/1194_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "hit the jackpot",
-      "merge_key": "WV:1194",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1214.png"
     },
     {
       "state": "WV",
@@ -1543,7 +1503,47 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1208.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1205",
+      "name": "CASHFERATU-HOLIDAY WISHES",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3jECDkwjcxHX1BNjIcPBVl/46e386ce2f6a086fd0581e3e1c94d637/1205_P2_4x4__1_.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "cashferatu holiday wishes",
+      "merge_key": "WV:1205",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1205.jpg"
+    },
+    {
+      "state": "WV",
+      "game_id": "1194",
+      "name": "HIT THE JACKPOT",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/4lDZtv6qV7mC4J9ggTpvEr/28127df966944ba237a5b563e1c021c1/1194_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "hit the jackpot",
+      "merge_key": "WV:1194",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1194.png"
     },
     {
       "state": "WV",
@@ -1563,7 +1563,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1207.jpg"
     },
     {
       "state": "WV",
@@ -1583,7 +1583,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1193.png"
     },
     {
       "state": "WV",
@@ -1603,7 +1603,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1210.png"
     },
     {
       "state": "WV",
@@ -1623,7 +1623,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1203.jpg"
     },
     {
       "state": "WV",
@@ -1643,7 +1643,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1202.png"
     },
     {
       "state": "WV",
@@ -1663,7 +1663,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1201.jpg"
     },
     {
       "state": "WV",
@@ -1683,7 +1683,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1199.png"
     },
     {
       "state": "WV",
@@ -1703,7 +1703,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1200.png"
     },
     {
       "state": "WV",
@@ -1723,7 +1723,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1191.png"
     },
     {
       "state": "WV",
@@ -1743,47 +1743,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1192",
-      "name": "CA$H POP",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3HKkTlmR04XHQYuidaRB5R/54f503c73c279d0d3cb1b32aeadd6bae/1192_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "cah pop",
-      "merge_key": "WV:1192",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1197",
-      "name": "UNTAPPED FORTUNE – ROLL FOR RICHES",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3JGY1CMByhs2GzFswKMaxH/4b7f6f51ebaec0194e7bb824b4295356/1197_P2_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "untapped fortune roll for riches",
-      "merge_key": "WV:1197",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1195.png"
     },
     {
       "state": "WV",
@@ -1803,7 +1763,47 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1198.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1197",
+      "name": "UNTAPPED FORTUNE – ROLL FOR RICHES",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3JGY1CMByhs2GzFswKMaxH/4b7f6f51ebaec0194e7bb824b4295356/1197_P2_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "untapped fortune roll for riches",
+      "merge_key": "WV:1197",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1197.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1192",
+      "name": "CA$H POP",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3HKkTlmR04XHQYuidaRB5R/54f503c73c279d0d3cb1b32aeadd6bae/1192_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "cah pop",
+      "merge_key": "WV:1192",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1192.png"
     },
     {
       "state": "WV",
@@ -1823,27 +1823,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1196",
-      "name": "SPEEDRUN",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6Y95BBGq15CXcV10mLWdQd/9c4acdc5d381858081748949c04cfe62/1196_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "speedrun",
-      "merge_key": "WV:1196",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1181.png"
     },
     {
       "state": "WV",
@@ -1863,7 +1843,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1182.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1196",
+      "name": "SPEEDRUN",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6Y95BBGq15CXcV10mLWdQd/9c4acdc5d381858081748949c04cfe62/1196_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "speedrun",
+      "merge_key": "WV:1196",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1196.png"
     },
     {
       "state": "WV",
@@ -1883,7 +1883,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1190.png"
     },
     {
       "state": "WV",
@@ -1903,27 +1903,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1187",
-      "name": "XX",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1xktBygNECEeMYosWNqMij/f35cd5bc70a7d265268cc0ac7dc754bd/1187_P2_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "xx",
-      "merge_key": "WV:1187",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1188.png"
     },
     {
       "state": "WV",
@@ -1943,7 +1923,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1186.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1187",
+      "name": "XX",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1xktBygNECEeMYosWNqMij/f35cd5bc70a7d265268cc0ac7dc754bd/1187_P2_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "xx",
+      "merge_key": "WV:1187",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1187.png"
     },
     {
       "state": "WV",
@@ -1963,7 +1963,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1184.png"
     },
     {
       "state": "WV",
@@ -1983,47 +1983,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1179",
-      "name": "ROYAL-DEUCES-ROLLIN-BLACKJACK Game Image Pulse 4",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3vA4awggtyz4Lf3AopehKS/8ba31c10f2ec89b1b34fb474b0c752fc/1179_P4_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "royal deuces rollin blackjack game image pulse 4",
-      "merge_key": "WV:1179",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1185",
-      "name": "XXXX",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6Ahpm4opZv9w770yk4FleU/dcda09e648cf27a033809caffafc4352/1185_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "xxxx",
-      "merge_key": "WV:1185",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1189.png"
     },
     {
       "state": "WV",
@@ -2043,47 +2003,47 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1180.png"
     },
     {
       "state": "WV",
-      "game_id": "1176",
-      "name": "COLOSSAL CASH Game Image",
+      "game_id": "1185",
+      "name": "XXXX",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3ygvriwpv7jHZRj4YoEn49/04ca0c71e2208358cb08d049facf499e/1176_4x4.png",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6Ahpm4opZv9w770yk4FleU/dcda09e648cf27a033809caffafc4352/1185_4x4.png",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "colossal cash game image",
-      "merge_key": "WV:1176",
+      "name_norm": "xxxx",
+      "merge_key": "WV:1185",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1185.png"
     },
     {
       "state": "WV",
-      "game_id": "1175",
-      "name": "JUMBO-STACKS-BONUS-DASH Game Image",
+      "game_id": "1179",
+      "name": "ROYAL-DEUCES-ROLLIN-BLACKJACK Game Image Pulse 4",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1O1BUo2rJFKAweaOKf61iQ/44e7efb131345df2c47f3e010dbe32c7/1175_P4_4x4.png",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3vA4awggtyz4Lf3AopehKS/8ba31c10f2ec89b1b34fb474b0c752fc/1179_P4_4x4.png",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "jumbo stacks bonus dash game image",
-      "merge_key": "WV:1175",
+      "name_norm": "royal deuces rollin blackjack game image pulse 4",
+      "merge_key": "WV:1179",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1179.png"
     },
     {
       "state": "WV",
@@ -2103,7 +2063,47 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1183.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1176",
+      "name": "COLOSSAL CASH Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3ygvriwpv7jHZRj4YoEn49/04ca0c71e2208358cb08d049facf499e/1176_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "colossal cash game image",
+      "merge_key": "WV:1176",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1176.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1175",
+      "name": "JUMBO-STACKS-BONUS-DASH Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/1O1BUo2rJFKAweaOKf61iQ/44e7efb131345df2c47f3e010dbe32c7/1175_P4_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "jumbo stacks bonus dash game image",
+      "merge_key": "WV:1175",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1175.png"
     },
     {
       "state": "WV",
@@ -2123,7 +2123,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1178.png"
     },
     {
       "state": "WV",
@@ -2143,27 +2143,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1131",
-      "name": "MEGA HOT Game Image",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/61lrMPxX20VouKgo4arjlK/9e0cea5e559e50b5895c4f488121f95f/1131_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "mega hot game image",
-      "merge_key": "WV:1131",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1177.png"
     },
     {
       "state": "WV",
@@ -2183,7 +2163,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1132.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1131",
+      "name": "MEGA HOT Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/61lrMPxX20VouKgo4arjlK/9e0cea5e559e50b5895c4f488121f95f/1131_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "mega hot game image",
+      "merge_key": "WV:1131",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1131.png"
     },
     {
       "state": "WV",
@@ -2203,7 +2203,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1167.png"
     },
     {
       "state": "WV",
@@ -2223,7 +2223,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1168.png"
     },
     {
       "state": "WV",
@@ -2243,27 +2243,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1164",
-      "name": "FRUIT EXPLOSION - LUCKY LINES",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3oGWqkvId1Ap8Sf4DJiztZ/1f74fa68e34b45a6b953b96b73c87fe7/1164_P2_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "fruit explosion lucky lines",
-      "merge_key": "WV:1164",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1169.png"
     },
     {
       "state": "WV",
@@ -2283,27 +2263,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1172.png"
     },
     {
       "state": "WV",
-      "game_id": "1173",
-      "name": "LADY LUCK",
+      "game_id": "1164",
+      "name": "FRUIT EXPLOSION - LUCKY LINES",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/4yxa5k06iCB0vCPiwhrUl0/489a942baab6fd53fb797cfbef9e1081/1173_P4_4x4.png",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3oGWqkvId1Ap8Sf4DJiztZ/1f74fa68e34b45a6b953b96b73c87fe7/1164_P2_4x4.png",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "lady luck",
-      "merge_key": "WV:1173",
+      "name_norm": "fruit explosion lucky lines",
+      "merge_key": "WV:1164",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1164.png"
     },
     {
       "state": "WV",
@@ -2323,67 +2303,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1166.png"
     },
     {
       "state": "WV",
-      "game_id": "1161",
-      "name": "JUNGLE-NIGHT-POPCORN-SPOT BINGO Game Image",
+      "game_id": "1173",
+      "name": "LADY LUCK",
       "price": null,
       "url": "https://wvlottery.com/games/scratch-offs",
       "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3bGXllg54v2g1rYKCd2Yvy/7b26f57dc015c6037e3f5d923e33f05e/1161_P4_4x4.png",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/4yxa5k06iCB0vCPiwhrUl0/489a942baab6fd53fb797cfbef9e1081/1173_P4_4x4.png",
       "top_prize": null,
       "top_prize_remaining": null,
       "overall_odds": null,
       "launch_date": null,
       "prizes": [],
-      "name_norm": "jungle night popcorn spot bingo game image",
-      "merge_key": "WV:1161",
+      "name_norm": "lady luck",
+      "merge_key": "WV:1173",
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1158",
-      "name": "CENTIPEDE-FROGGER-GALAGA Game Image",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2yca3X8c2w9PGk1B9lGku4/b2a0b53d5e159ef9185aaa20c8a61e8c/1158_P4_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "centipede frogger galaga game image",
-      "merge_key": "WV:1158",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1136",
-      "name": "High Hand Game Image",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2FpcjUGkqLxgvm2QGQSiac/1ed7f7fa60fe711aafb75bd5cf394d62/1136_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "high hand game image",
-      "merge_key": "WV:1136",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1173.png"
     },
     {
       "state": "WV",
@@ -2403,7 +2343,67 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1144.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1161",
+      "name": "JUNGLE-NIGHT-POPCORN-SPOT BINGO Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/3bGXllg54v2g1rYKCd2Yvy/7b26f57dc015c6037e3f5d923e33f05e/1161_P4_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "jungle night popcorn spot bingo game image",
+      "merge_key": "WV:1161",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1161.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1158",
+      "name": "CENTIPEDE-FROGGER-GALAGA Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2yca3X8c2w9PGk1B9lGku4/b2a0b53d5e159ef9185aaa20c8a61e8c/1158_P4_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "centipede frogger galaga game image",
+      "merge_key": "WV:1158",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1158.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1136",
+      "name": "High Hand Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/2FpcjUGkqLxgvm2QGQSiac/1ed7f7fa60fe711aafb75bd5cf394d62/1136_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "high hand game image",
+      "merge_key": "WV:1136",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1136.png"
     },
     {
       "state": "WV",
@@ -2423,7 +2423,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1146.png"
     },
     {
       "state": "WV",
@@ -2443,7 +2443,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1162.png"
     },
     {
       "state": "WV",
@@ -2463,7 +2463,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1145.png"
     },
     {
       "state": "WV",
@@ -2483,7 +2483,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1157.png"
     },
     {
       "state": "WV",
@@ -2503,7 +2503,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1165.png"
     },
     {
       "state": "WV",
@@ -2523,7 +2523,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1156.png"
     },
     {
       "state": "WV",
@@ -2543,7 +2543,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1153.png"
     },
     {
       "state": "WV",
@@ -2563,7 +2563,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1150.png"
     },
     {
       "state": "WV",
@@ -2583,7 +2583,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1154.png"
     },
     {
       "state": "WV",
@@ -2603,7 +2603,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1135.png"
     },
     {
       "state": "WV",
@@ -2623,7 +2623,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1133.png"
     },
     {
       "state": "WV",
@@ -2643,7 +2643,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1130.png"
     },
     {
       "state": "WV",
@@ -2663,27 +2663,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
-    },
-    {
-      "state": "WV",
-      "game_id": "1115",
-      "name": "$150,000 CASH Game Image",
-      "price": null,
-      "url": "https://wvlottery.com/games/scratch-offs",
-      "link_type": "listing",
-      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6lqAa3TneT7EP3NRTHutHP/67bee08c32020cb95211fd736aaca887/1115_4x4.png",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "150000 cash game image",
-      "merge_key": "WV:1115",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1124.png"
     },
     {
       "state": "WV",
@@ -2703,7 +2683,27 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/wv_1118.png"
+    },
+    {
+      "state": "WV",
+      "game_id": "1115",
+      "name": "$150,000 CASH Game Image",
+      "price": null,
+      "url": "https://wvlottery.com/games/scratch-offs",
+      "link_type": "listing",
+      "image_url": "https://images.ctfassets.net/nm98451qj5dg/6lqAa3TneT7EP3NRTHutHP/67bee08c32020cb95211fd736aaca887/1115_4x4.png",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "150000 cash game image",
+      "merge_key": "WV:1115",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/wv_1115.png"
     }
   ]
 }

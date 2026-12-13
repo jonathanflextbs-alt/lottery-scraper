@@ -1,7 +1,7 @@
 {
   "state": "OK",
   "tier": "B",
-  "updated_at": "2026-12-12T03:37:48+00:00",
+  "updated_at": "2026-12-13T02:05:29+00:00",
   "count": 4,
   "direct_game_links": 4,
   "games": [
@@ -23,7 +23,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ok_870.jpg"
     },
     {
       "state": "OK",
@@ -43,7 +43,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ok_869.jpg"
     },
     {
       "state": "OK",
@@ -63,7 +63,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ok_868.jpg"
     },
     {
       "state": "OK",
@@ -83,7 +83,7 @@
       "roi_remaining": null,
       "roi_original": null,
       "roi_method": "insufficient data",
-      "image_path": null
+      "image_path": "images/ok_867.jpg"
     }
   ]
 }
