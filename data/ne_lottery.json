@@ -1,9 +1,9 @@
 {
   "state": "NE",
   "tier": "B",
-  "updated_at": "2026-12-14T01:29:06+00:00",
-  "count": 25,
-  "direct_game_links": 25,
+  "updated_at": "2026-12-14T17:16:34+00:00",
+  "count": 27,
+  "direct_game_links": 27,
   "games": [
     {
       "state": "NE",
@@ -84,6 +84,26 @@
       "roi_original": null,
       "roi_method": "insufficient data",
       "image_path": "images/ne_1089.jpg"
+    },
+    {
+      "state": "NE",
+      "game_id": "1110",
+      "name": "10X Bingo Multiplier",
+      "price": 3.0,
+      "url": "https://nelottery.com/scratch-detail?gameid=1110",
+      "link_type": "game",
+      "image_url": "https://nelottery.com/images/scratch/tiles/1397_tile.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "10x bingo multiplier",
+      "merge_key": "NE:1110",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/ne_1110.jpg"
     },
     {
       "state": "NE",
@@ -264,6 +284,26 @@
       "roi_original": null,
       "roi_method": "insufficient data",
       "image_path": "images/ne_1105.jpg"
+    },
+    {
+      "state": "NE",
+      "game_id": "1109",
+      "name": "Spinning Sevens",
+      "price": 5.0,
+      "url": "https://nelottery.com/scratch-detail?gameid=1109",
+      "link_type": "game",
+      "image_url": "https://nelottery.com/images/scratch/tiles/1417_tile.jpg",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "spinning sevens",
+      "merge_key": "NE:1109",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/ne_1109.jpg"
     },
     {
       "state": "NE",

@@ -1,8 +1,8 @@
 {
   "state": "DE",
   "tier": "B",
-  "updated_at": "2026-12-14T01:07:58+00:00",
-  "count": 38,
+  "updated_at": "2026-12-14T16:55:14+00:00",
+  "count": 37,
   "direct_game_links": 0,
   "games": [
     {
@@ -104,26 +104,6 @@
       "roi_original": null,
       "roi_method": "insufficient data",
       "image_path": "images/de_513.jpg"
-    },
-    {
-      "state": "DE",
-      "game_id": "514",
-      "name": "MONOPOLY 20X",
-      "price": null,
-      "url": "https://www.delottery.com/Instant-Games",
-      "link_type": "listing",
-      "image_url": "https://www.delottery.com/Content/images/instant-lottery/DE514CVv5.jpg?width=350&height=218&mode=crop&scale=both&anchor=topcenter",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "monopoly 20x",
-      "merge_key": "DE:514",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": "images/de_514.jpg"
     },
     {
       "state": "DE",
@@ -387,26 +367,6 @@
     },
     {
       "state": "DE",
-      "game_id": "518",
-      "name": "CROSSWORD X-TRA 7S",
-      "price": null,
-      "url": "https://www.delottery.com/Instant-Games",
-      "link_type": "listing",
-      "image_url": "https://www.delottery.com/Content/images/instant-lottery/DE518CVV9.jpg?width=350&height=218&mode=crop&scale=both&anchor=topcenter",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "crossword x tra 7s",
-      "merge_key": "DE:518",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": "images/de_518.jpg"
-    },
-    {
-      "state": "DE",
       "game_id": "511",
       "name": "CASINO Nights",
       "price": null,
@@ -444,6 +404,26 @@
       "roi_original": null,
       "roi_method": "insufficient data",
       "image_path": "images/de_539.jpg"
+    },
+    {
+      "state": "DE",
+      "game_id": "520",
+      "name": "$50,000 Bonus Stars",
+      "price": null,
+      "url": "https://www.delottery.com/Instant-Games",
+      "link_type": "listing",
+      "image_url": "https://www.delottery.com/Content/images/instant-lottery/DE520CV1v7.jpg?width=350&height=218&mode=crop&scale=both&anchor=topcenter",
+      "top_prize": null,
+      "top_prize_remaining": null,
+      "overall_odds": null,
+      "launch_date": null,
+      "prizes": [],
+      "name_norm": "50000 bonus stars",
+      "merge_key": "DE:520",
+      "roi_remaining": null,
+      "roi_original": null,
+      "roi_method": "insufficient data",
+      "image_path": "images/de_520.jpg"
     },
     {
       "state": "DE",

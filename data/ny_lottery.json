@@ -1,9 +1,9 @@
 {
   "state": "NY",
   "tier": "B",
-  "updated_at": "2026-12-14T01:30:43+00:00",
-  "count": 46,
-  "direct_game_links": 46,
+  "updated_at": "2026-12-14T17:17:51+00:00",
+  "count": 45,
+  "direct_game_links": 45,
   "games": [
     {
       "state": "NY",
@@ -464,26 +464,6 @@
       "roi_original": null,
       "roi_method": "insufficient data",
       "image_path": "images/ny_1669.webp"
-    },
-    {
-      "state": "NY",
-      "game_id": "1652",
-      "name": "BLACKJACK DOUBLER",
-      "price": null,
-      "url": "https://nylottery.ny.gov/scratch-off-game?game=1652",
-      "link_type": "game",
-      "image_url": "https://edit.nylottery.ny.gov/sites/default/files/styles/scratch_games_logo_380px/public/2025-02/blackjackDoubler_1652_cropped.jpg.webp?itok=q5xnkqkU",
-      "top_prize": null,
-      "top_prize_remaining": null,
-      "overall_odds": null,
-      "launch_date": null,
-      "prizes": [],
-      "name_norm": "blackjack doubler",
-      "merge_key": "NY:1652",
-      "roi_remaining": null,
-      "roi_original": null,
-      "roi_method": "insufficient data",
-      "image_path": "images/ny_1652.webp"
     },
     {
       "state": "NY",
