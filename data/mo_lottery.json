@@ -1,7 +1,7 @@
 {
   "state": "MO",
   "tier": "B",
-  "updated_at": "2026-12-13T01:41:44+00:00",
+  "updated_at": "2026-12-14T01:29:00+00:00",
   "count": 73,
   "direct_game_links": 73,
   "games": [
@@ -175,7 +175,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 248,
-          "remaining": 163
+          "remaining": 162
         }
       ],
       "name_norm": "gnome for the holidays",
@@ -214,13 +214,13 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": 138,
-          "remaining": 86
+          "remaining": 85
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": 1717,
-          "remaining": 1115
+          "remaining": 1108
         }
       ],
       "name_norm": "happy holidays",
@@ -400,7 +400,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 1923,
-          "remaining": 732
+          "remaining": 723
         }
       ],
       "name_norm": "hit 50",
@@ -535,7 +535,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 891,
-          "remaining": 331
+          "remaining": 326
         }
       ],
       "name_norm": "win it all",
@@ -580,7 +580,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 3384,
-          "remaining": 1067
+          "remaining": 1062
         }
       ],
       "name_norm": "full of 500s",
@@ -967,25 +967,25 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 2275,
-          "remaining": 287
+          "remaining": 286
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": 2987,
-          "remaining": 391
+          "remaining": 389
         },
         {
           "prize": 75.0,
           "prize_text": "$75",
           "start": 5686,
-          "remaining": 706
+          "remaining": 704
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": 18894,
-          "remaining": 2267
+          "remaining": 2266
         }
       ],
       "name_norm": "u s soccer",
@@ -1075,7 +1075,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 2116,
-          "remaining": 842
+          "remaining": 838
         }
       ],
       "name_norm": "loose change",
@@ -1417,13 +1417,13 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 83991,
-          "remaining": 43552
+          "remaining": 43444
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": 372009,
-          "remaining": 194041
+          "remaining": 193550
         }
       ],
       "name_norm": "50 100 blowout",
@@ -1558,7 +1558,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 891,
-          "remaining": 211
+          "remaining": 210
         }
       ],
       "name_norm": "20x the money",
@@ -2350,13 +2350,13 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": 52343,
-          "remaining": 6743
+          "remaining": 6697
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": 231869,
-          "remaining": 30647
+          "remaining": 30433
         }
       ],
       "name_norm": "100 200 blowout",
