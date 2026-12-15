@@ -1,7 +1,7 @@
 {
   "state": "KY",
   "tier": "B",
-  "updated_at": "2026-12-15T07:08:54+00:00",
+  "updated_at": "2026-12-15T18:22:57+00:00",
   "count": 87,
   "direct_game_links": 0,
   "games": [
@@ -46,43 +46,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 3552
+          "remaining": 3551
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 9074
+          "remaining": 9072
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 31943
+          "remaining": 31940
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 31833
+          "remaining": 31830
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 32029
+          "remaining": 32023
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 32338
+          "remaining": 32330
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 128931
+          "remaining": 128917
         }
       ],
       "name_norm": "1000000 luck",
@@ -139,25 +139,25 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 14259
+          "remaining": 14258
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 55050
+          "remaining": 55043
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 203374
+          "remaining": 203346
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 225538
+          "remaining": 225513
         }
       ],
       "name_norm": "100000 jackpot",
@@ -196,49 +196,49 @@
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 262
+          "remaining": 257
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 2046
+          "remaining": 2016
         },
         {
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 4405
+          "remaining": 4331
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 30580
+          "remaining": 30105
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 17567
+          "remaining": 17335
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 52732
+          "remaining": 51909
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 140916
+          "remaining": 138868
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 212782
+          "remaining": 209800
         }
       ],
       "name_norm": "100000 winter spectacular",
@@ -295,19 +295,19 @@
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 29220
+          "remaining": 29219
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 59195
+          "remaining": 59191
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 148855
+          "remaining": 148850
         }
       ],
       "name_norm": "1000 loaded",
@@ -352,49 +352,49 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 404
+          "remaining": 403
         },
         {
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 535
+          "remaining": 532
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 666
+          "remaining": 662
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 6766
+          "remaining": 6753
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 54190
+          "remaining": 54063
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 54581
+          "remaining": 54440
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 136103
+          "remaining": 135798
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 166073
+          "remaining": 165719
         }
       ],
       "name_norm": "10 set for life",
@@ -439,7 +439,7 @@
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 16313
+          "remaining": 16312
         },
         {
           "prize": 20.0,
@@ -457,19 +457,19 @@
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 214653
+          "remaining": 214650
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 564391
+          "remaining": 564381
         },
         {
           "prize": 1.0,
           "prize_text": "$1",
           "start": null,
-          "remaining": 792566
+          "remaining": 792553
         }
       ],
       "name_norm": "1 break fort knox",
@@ -514,37 +514,37 @@
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 16803
+          "remaining": 16795
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 16852
+          "remaining": 16846
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 33784
+          "remaining": 33770
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 153138
+          "remaining": 153090
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 345449
+          "remaining": 345327
         },
         {
           "prize": 1.0,
           "prize_text": "$1",
           "start": null,
-          "remaining": 507667
+          "remaining": 507527
         }
       ],
       "name_norm": "1 set for life",
@@ -601,37 +601,37 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 5666
+          "remaining": 5665
         },
         {
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 9894
+          "remaining": 9892
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 11108
+          "remaining": 11104
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 43640
+          "remaining": 43628
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 43802
+          "remaining": 43789
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 306363
+          "remaining": 306260
         }
       ],
       "name_norm": "2000000 diamond dazzler",
@@ -664,7 +664,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 49
+          "remaining": 48
         },
         {
           "prize": 500.0,
@@ -676,37 +676,37 @@
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 961
+          "remaining": 956
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 25211
+          "remaining": 25083
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 7218
+          "remaining": 7172
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 19082
+          "remaining": 18979
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 114214
+          "remaining": 113595
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 171759
+          "remaining": 170856
         }
       ],
       "name_norm": "200000 crossword",
@@ -769,25 +769,25 @@
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 19028
+          "remaining": 19027
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 76020
+          "remaining": 76015
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 153013
+          "remaining": 152993
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 57798
+          "remaining": 57791
         }
       ],
       "name_norm": "200000 lion s share",
@@ -826,43 +826,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 342
+          "remaining": 340
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 1280
+          "remaining": 1276
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4055
+          "remaining": 4038
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 23412
+          "remaining": 23359
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 11703
+          "remaining": 11670
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 71415
+          "remaining": 71215
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 72286
+          "remaining": 72101
         }
       ],
       "name_norm": "200000 max",
@@ -925,25 +925,25 @@
           "prize": 60.0,
           "prize_text": "$60",
           "start": null,
-          "remaining": 25482
+          "remaining": 25479
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 50669
+          "remaining": 50664
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 102593
+          "remaining": 102591
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 259227
+          "remaining": 259217
         }
       ],
       "name_norm": "200000 nest egg",
@@ -976,7 +976,7 @@
           "prize": 5000.0,
           "prize_text": "$5,000",
           "start": null,
-          "remaining": 38
+          "remaining": 37
         },
         {
           "prize": 1000.0,
@@ -988,37 +988,37 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1177
+          "remaining": 1172
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 5984
+          "remaining": 5968
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4409
+          "remaining": 4395
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 15915
+          "remaining": 15866
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 122817
+          "remaining": 122366
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 246606
+          "remaining": 245764
         }
       ],
       "name_norm": "200000 wild cherries",
@@ -1057,55 +1057,55 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 398
+          "remaining": 397
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 799
+          "remaining": 798
         },
         {
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 4136
+          "remaining": 4135
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 23866
+          "remaining": 23835
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 23772
+          "remaining": 23747
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 63401
+          "remaining": 63331
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 63569
+          "remaining": 63497
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 190583
+          "remaining": 190396
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 191347
+          "remaining": 191172
         }
       ],
       "name_norm": "20 set for life",
@@ -1144,43 +1144,43 @@
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 415
+          "remaining": 414
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 1255
+          "remaining": 1250
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 2516
+          "remaining": 2511
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 10195
+          "remaining": 10165
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 61711
+          "remaining": 61582
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 103800
+          "remaining": 103549
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 152055
+          "remaining": 151731
         }
       ],
       "name_norm": "2 set for life",
@@ -1219,7 +1219,7 @@
           "prize": 5000.0,
           "prize_text": "$5,000",
           "start": null,
-          "remaining": 331
+          "remaining": 330
         },
         {
           "prize": 2000.0,
@@ -1231,49 +1231,49 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 2644
+          "remaining": 2643
         },
         {
           "prize": 600.0,
           "prize_text": "$600",
           "start": null,
-          "remaining": 3839
+          "remaining": 3837
         },
         {
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 3831
+          "remaining": 3826
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 3855
+          "remaining": 3849
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 51303
+          "remaining": 51248
         },
         {
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 13135
+          "remaining": 13124
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 204981
+          "remaining": 204796
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 154498
+          "remaining": 154352
         }
       ],
       "name_norm": "30 set for life",
@@ -1330,7 +1330,7 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 3534
+          "remaining": 3529
         },
         {
           "prize": 100.0,
@@ -1342,7 +1342,7 @@
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 33784
+          "remaining": 33752
         }
       ],
       "name_norm": "5000000 fortune",
@@ -1369,19 +1369,19 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 5223
+          "remaining": 5203
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 33287
+          "remaining": 33189
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 166690
+          "remaining": 166207
         }
       ],
       "name_norm": "50 100 500 blowout",
@@ -1414,43 +1414,43 @@
           "prize": 5000.0,
           "prize_text": "$5,000",
           "start": null,
-          "remaining": 80
+          "remaining": 79
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 4617
+          "remaining": 4581
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 657
+          "remaining": 651
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 6503
+          "remaining": 6445
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 17472
+          "remaining": 17313
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 34911
+          "remaining": 34589
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 70525
+          "remaining": 69865
         }
       ],
       "name_norm": "500000 snowfall",
@@ -1477,43 +1477,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1760
+          "remaining": 1757
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4940
+          "remaining": 4930
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 7004
+          "remaining": 6988
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 12244
+          "remaining": 12224
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 12650
+          "remaining": 12613
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 156503
+          "remaining": 156151
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 144318
+          "remaining": 144051
         }
       ],
       "name_norm": "500 cash",
@@ -1576,25 +1576,25 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 1397
+          "remaining": 1393
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 16482
+          "remaining": 16446
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 56348
+          "remaining": 56258
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 481288
+          "remaining": 480293
         }
       ],
       "name_norm": "5 million money maker",
@@ -1633,49 +1633,49 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 363
+          "remaining": 362
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 1206
+          "remaining": 1201
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 9706
+          "remaining": 9678
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 21799
+          "remaining": 21741
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 29255
+          "remaining": 29177
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 116922
+          "remaining": 116617
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 235635
+          "remaining": 235050
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 299278
+          "remaining": 298527
         }
       ],
       "name_norm": "5 set for life",
@@ -1714,37 +1714,37 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 22152
+          "remaining": 22150
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 22013
+          "remaining": 22011
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 21984
+          "remaining": 21982
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 44113
+          "remaining": 44108
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 132709
+          "remaining": 132697
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 177915
+          "remaining": 177899
         }
       ],
       "name_norm": "600 lion s share",
@@ -1789,37 +1789,37 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 404
+          "remaining": 402
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 650
+          "remaining": 646
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 1444
+          "remaining": 1441
         },
         {
           "prize": 60.0,
           "prize_text": "$60",
           "start": null,
-          "remaining": 2942
+          "remaining": 2931
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 3089
+          "remaining": 3078
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 34370
+          "remaining": 34254
         }
       ],
       "name_norm": "750000 extravaganza",
@@ -1852,7 +1852,7 @@
           "prize": 10000.0,
           "prize_text": "$10,000",
           "start": null,
-          "remaining": 115
+          "remaining": 114
         },
         {
           "prize": 1000.0,
@@ -1864,37 +1864,37 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 196
+          "remaining": 195
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 942
+          "remaining": 936
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 13380
+          "remaining": 13309
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 20238
+          "remaining": 20139
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 26950
+          "remaining": 26800
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 42173
+          "remaining": 41953
         }
       ],
       "name_norm": "24k gold",
@@ -1927,31 +1927,31 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1023
+          "remaining": 1022
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 4367
+          "remaining": 4365
         },
         {
           "prize": 150.0,
           "prize_text": "$150",
           "start": null,
-          "remaining": 3736
+          "remaining": 3725
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 135738
+          "remaining": 135530
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 271253
+          "remaining": 270924
         }
       ],
       "name_norm": "big bonus blowout",
@@ -2002,49 +2002,49 @@
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 2433
+          "remaining": 2432
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 23684
+          "remaining": 23673
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 92566
+          "remaining": 92524
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 141220
+          "remaining": 141143
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 149100
+          "remaining": 149021
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 301780
+          "remaining": 301642
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 1241038
+          "remaining": 1240481
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 2317685
+          "remaining": 2316641
         }
       ],
       "name_norm": "bingo",
@@ -2089,37 +2089,37 @@
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 2417
+          "remaining": 2414
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 4039
+          "remaining": 4034
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 7900
+          "remaining": 7880
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 17154
+          "remaining": 17128
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 30990
+          "remaining": 30935
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 52075
+          "remaining": 51993
         }
       ],
       "name_norm": "bingo crossword",
@@ -2164,7 +2164,7 @@
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 2384
+          "remaining": 2383
         },
         {
           "prize": 100.0,
@@ -2176,25 +2176,25 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 7597
+          "remaining": 7593
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 40336
+          "remaining": 40319
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 67344
+          "remaining": 67323
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 109866
+          "remaining": 109824
         }
       ],
       "name_norm": "black diamond dazzler",
@@ -2233,7 +2233,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 586
+          "remaining": 585
         },
         {
           "prize": 500.0,
@@ -2245,37 +2245,37 @@
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 8718
+          "remaining": 8717
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 23395
+          "remaining": 23388
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 35433
+          "remaining": 35428
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 235099
+          "remaining": 235044
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 118726
+          "remaining": 118699
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 716921
+          "remaining": 716787
         }
       ],
       "name_norm": "bluegrass blowout",
@@ -2308,7 +2308,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 121
+          "remaining": 120
         },
         {
           "prize": 200.0,
@@ -2326,13 +2326,13 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 14722
+          "remaining": 14708
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 30321
+          "remaining": 30292
         }
       ],
       "name_norm": "bonus blowout",
@@ -2407,13 +2407,13 @@
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 74152
+          "remaining": 74151
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 59437
+          "remaining": 59436
         }
       ],
       "name_norm": "cash bonus",
@@ -2446,49 +2446,49 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 5095
+          "remaining": 5078
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 3670
+          "remaining": 3660
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 8536
+          "remaining": 8502
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 17137
+          "remaining": 17076
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 25791
+          "remaining": 25678
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 51651
+          "remaining": 51441
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 234007
+          "remaining": 233088
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 289912
+          "remaining": 288758
         }
       ],
       "name_norm": "cash overload",
@@ -2527,43 +2527,43 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 324
+          "remaining": 322
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 1872
+          "remaining": 1866
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 10826
+          "remaining": 10803
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 6807
+          "remaining": 6786
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 20632
+          "remaining": 20584
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 63602
+          "remaining": 63457
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 89019
+          "remaining": 88816
         }
       ],
       "name_norm": "chills bills",
@@ -2596,55 +2596,55 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 899
+          "remaining": 897
         },
         {
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 4263
+          "remaining": 4257
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 20232
+          "remaining": 20217
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 85264
+          "remaining": 85194
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 122520
+          "remaining": 122406
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 128232
+          "remaining": 128125
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 255377
+          "remaining": 255151
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 1309445
+          "remaining": 1308384
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 1665518
+          "remaining": 1664428
         }
       ],
       "name_norm": "crossword",
@@ -2695,31 +2695,31 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 356
+          "remaining": 355
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 803
+          "remaining": 800
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 3457
+          "remaining": 3441
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 14037
+          "remaining": 13990
         },
         {
           "prize": 60.0,
           "prize_text": "$60",
           "start": null,
-          "remaining": 65758
+          "remaining": 65553
         }
       ],
       "name_norm": "deluxe gold",
@@ -2752,43 +2752,43 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 30
+          "remaining": 29
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 171
+          "remaining": 168
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 1727
+          "remaining": 1723
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 2660
+          "remaining": 2654
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 7852
+          "remaining": 7825
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 40708
+          "remaining": 40593
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 160497
+          "remaining": 160063
         }
       ],
       "name_norm": "diamonds",
@@ -2833,37 +2833,37 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 4844
+          "remaining": 4843
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 10521
+          "remaining": 10515
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 34939
+          "remaining": 34929
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 279597
+          "remaining": 279495
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 249468
+          "remaining": 249377
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 281227
+          "remaining": 281125
         }
       ],
       "name_norm": "did i win",
@@ -2914,31 +2914,31 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 1400
+          "remaining": 1399
         },
         {
           "prize": 80.0,
           "prize_text": "$80",
           "start": null,
-          "remaining": 6964
+          "remaining": 6963
         },
         {
           "prize": 60.0,
           "prize_text": "$60",
           "start": null,
-          "remaining": 9201
+          "remaining": 9200
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 11548
+          "remaining": 11546
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 74220
+          "remaining": 74215
         }
       ],
       "name_norm": "double up",
@@ -2989,37 +2989,37 @@
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 4022
+          "remaining": 4019
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 7526
+          "remaining": 7520
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 3841
+          "remaining": 3836
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 8459
+          "remaining": 8453
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 39156
+          "remaining": 39145
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 51998
+          "remaining": 51969
         }
       ],
       "name_norm": "electric diamonds",
@@ -3058,37 +3058,37 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 421
+          "remaining": 420
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 335
+          "remaining": 334
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 1921
+          "remaining": 1916
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 4761
+          "remaining": 4744
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 32165
+          "remaining": 32079
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 58492
+          "remaining": 58317
         }
       ],
       "name_norm": "emerald 10 s",
@@ -3151,25 +3151,25 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 116224
+          "remaining": 116216
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 116216
+          "remaining": 116209
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 347885
+          "remaining": 347857
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 697679
+          "remaining": 697630
         }
       ],
       "name_norm": "fastest road to 3 million",
@@ -3214,43 +3214,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 2371
+          "remaining": 2364
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 6345
+          "remaining": 6331
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 28998
+          "remaining": 28922
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 29116
+          "remaining": 29028
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 87397
+          "remaining": 87104
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 233818
+          "remaining": 233160
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 382364
+          "remaining": 381245
         }
       ],
       "name_norm": "fun 5 s",
@@ -3295,7 +3295,7 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 1898
+          "remaining": 1896
         },
         {
           "prize": 150.0,
@@ -3307,25 +3307,25 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 10462
+          "remaining": 10456
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 47534
+          "remaining": 47509
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 72200
+          "remaining": 72172
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 73932
+          "remaining": 73898
         }
       ],
       "name_norm": "hamilton",
@@ -3358,43 +3358,43 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 2939
+          "remaining": 2938
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 8805
+          "remaining": 8804
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 8892
+          "remaining": 8890
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 8952
+          "remaining": 8950
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 27011
+          "remaining": 27004
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 91678
+          "remaining": 91653
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 117285
+          "remaining": 117259
         }
       ],
       "name_norm": "hit 250",
@@ -3433,37 +3433,37 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 356
+          "remaining": 352
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 5886
+          "remaining": 5807
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 28216
+          "remaining": 27885
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 18959
+          "remaining": 18738
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 76928
+          "remaining": 76061
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 179302
+          "remaining": 177496
         }
       ],
       "name_norm": "holiday gold winter green festive red",
@@ -3496,55 +3496,55 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 28
+          "remaining": 27
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 117
+          "remaining": 114
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 3488
+          "remaining": 3425
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 6603
+          "remaining": 6482
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 3060
+          "remaining": 3005
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 16748
+          "remaining": 16463
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 16747
+          "remaining": 16456
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 42784
+          "remaining": 42089
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 43027
+          "remaining": 42302
         }
       ],
       "name_norm": "holiday riches",
@@ -3595,37 +3595,37 @@
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 1388
+          "remaining": 1387
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4545
+          "remaining": 4544
         },
         {
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 9102
+          "remaining": 9095
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 9959
+          "remaining": 9957
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 7718
+          "remaining": 7711
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 31218
+          "remaining": 31201
         }
       ],
       "name_norm": "hot money multiplier",
@@ -3664,55 +3664,55 @@
           "prize": 5000.0,
           "prize_text": "$5,000",
           "start": null,
-          "remaining": 27
+          "remaining": 26
         },
         {
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 378
+          "remaining": 377
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1601
+          "remaining": 1588
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 14938
+          "remaining": 14854
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 29649
+          "remaining": 29474
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 5847
+          "remaining": 5813
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 113190
+          "remaining": 112529
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 189126
+          "remaining": 188112
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 264825
+          "remaining": 263395
         }
       ],
       "name_norm": "instant jackpot",
@@ -3763,19 +3763,19 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 6414
+          "remaining": 6401
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 22166
+          "remaining": 22109
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 188782
+          "remaining": 188379
         }
       ],
       "name_norm": "instant millionaire",
@@ -3820,13 +3820,13 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 587
+          "remaining": 586
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 5022
+          "remaining": 5020
         },
         {
           "prize": 100.0,
@@ -3844,19 +3844,19 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 16002
+          "remaining": 15998
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 80470
+          "remaining": 80440
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 64966
+          "remaining": 64949
         }
       ],
       "name_norm": "jackson",
@@ -3919,25 +3919,25 @@
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 11076
+          "remaining": 11075
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 22689
+          "remaining": 22680
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 65591
+          "remaining": 65575
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 85363
+          "remaining": 85338
         }
       ],
       "name_norm": "kentucky humane society",
@@ -4006,13 +4006,13 @@
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 159785
+          "remaining": 159774
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 149871
+          "remaining": 149860
         }
       ],
       "name_norm": "kentucky jackpot",
@@ -4039,43 +4039,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 3781
+          "remaining": 3780
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 3370
+          "remaining": 3368
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 26003
+          "remaining": 25997
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 50054
+          "remaining": 50029
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 50059
+          "remaining": 50046
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 276478
+          "remaining": 276384
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 202462
+          "remaining": 202399
         }
       ],
       "name_norm": "king of spades",
@@ -4114,43 +4114,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 306
+          "remaining": 305
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 3165
+          "remaining": 3163
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4772
+          "remaining": 4770
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 14194
+          "remaining": 14193
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 55275
+          "remaining": 55262
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 224372
+          "remaining": 224333
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 189187
+          "remaining": 189140
         }
       ],
       "name_norm": "lincoln",
@@ -4207,31 +4207,31 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4656
+          "remaining": 4654
         },
         {
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 14787
+          "remaining": 14784
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 14886
+          "remaining": 14882
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 74511
+          "remaining": 74491
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 59786
+          "remaining": 59771
         }
       ],
       "name_norm": "lucky streak",
@@ -4282,7 +4282,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 3588
+          "remaining": 3587
         },
         {
           "prize": 400.0,
@@ -4306,25 +4306,25 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 42296
+          "remaining": 42291
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 48770
+          "remaining": 48765
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 49656
+          "remaining": 49652
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 248731
+          "remaining": 248703
         }
       ],
       "name_norm": "max a million",
@@ -4351,19 +4351,19 @@
           "prize": 2000.0,
           "prize_text": "$2,000",
           "start": null,
-          "remaining": 1129
+          "remaining": 1124
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 27488
+          "remaining": 27422
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 164037
+          "remaining": 163550
         }
       ],
       "name_norm": "maximum money blowout",
@@ -4390,19 +4390,19 @@
           "prize": 2000.0,
           "prize_text": "$2,000",
           "start": null,
-          "remaining": 462
+          "remaining": 461
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 22397
+          "remaining": 22364
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 44518
+          "remaining": 44444
         }
       ],
       "name_norm": "mega bonus blowout",
@@ -4459,31 +4459,31 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 6996
+          "remaining": 6995
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 8629
+          "remaining": 8626
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 7523
+          "remaining": 7520
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 39934
+          "remaining": 39924
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 30191
+          "remaining": 30183
         }
       ],
       "name_norm": "mega cash",
@@ -4534,7 +4534,7 @@
           "prize": 77.0,
           "prize_text": "$77",
           "start": null,
-          "remaining": 9584
+          "remaining": 9581
         },
         {
           "prize": 27.0,
@@ -4546,25 +4546,25 @@
           "prize": 17.0,
           "prize_text": "$17",
           "start": null,
-          "remaining": 19184
+          "remaining": 19182
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 38458
+          "remaining": 38450
         },
         {
           "prize": 7.0,
           "prize_text": "$7",
           "start": null,
-          "remaining": 131140
+          "remaining": 131094
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 99811
+          "remaining": 99780
         }
       ],
       "name_norm": "mega super hot 7s",
@@ -4609,7 +4609,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": null,
-          "remaining": 558
+          "remaining": 556
         },
         {
           "prize": 500.0,
@@ -4621,19 +4621,19 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 5554
+          "remaining": 5547
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 10756
+          "remaining": 10741
         },
         {
           "prize": 75.0,
           "prize_text": "$75",
           "start": null,
-          "remaining": 155084
+          "remaining": 154881
         }
       ],
       "name_norm": "millionaire club",
@@ -4678,31 +4678,31 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 1451
+          "remaining": 1450
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 9820
+          "remaining": 9807
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 33190
+          "remaining": 33151
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 23070
+          "remaining": 23038
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 23096
+          "remaining": 23074
         }
       ],
       "name_norm": "money maker",
@@ -4759,25 +4759,25 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 20793
+          "remaining": 20784
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 50188
+          "remaining": 50174
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 201484
+          "remaining": 201444
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 152557
+          "remaining": 152528
         }
       ],
       "name_norm": "money train",
@@ -4828,37 +4828,37 @@
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 4174
+          "remaining": 4167
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 4390
+          "remaining": 4387
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 4205
+          "remaining": 4200
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 8426
+          "remaining": 8416
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 44670
+          "remaining": 44620
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 82126
+          "remaining": 82049
         }
       ],
       "name_norm": "monopoly 20x",
@@ -4897,43 +4897,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 461
+          "remaining": 459
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 266
+          "remaining": 264
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 1146
+          "remaining": 1143
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 4597
+          "remaining": 4583
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 17454
+          "remaining": 17387
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 28949
+          "remaining": 28847
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 65138
+          "remaining": 64957
         }
       ],
       "name_norm": "monopoly 50x",
@@ -4978,7 +4978,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 2999
+          "remaining": 2998
         },
         {
           "prize": 60.0,
@@ -5002,25 +5002,25 @@
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 12481
+          "remaining": 12479
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 31393
+          "remaining": 31391
         },
         {
           "prize": 7.0,
           "prize_text": "$7",
           "start": null,
-          "remaining": 27134
+          "remaining": 27131
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 89011
+          "remaining": 89008
         }
       ],
       "name_norm": "mood money",
@@ -5047,7 +5047,7 @@
           "prize": 100000.0,
           "prize_text": "$100,000",
           "start": null,
-          "remaining": 1
+          "remaining": 0
         },
         {
           "prize": 1000.0,
@@ -5065,43 +5065,43 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 214
+          "remaining": 209
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 2094
+          "remaining": 2059
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 15456
+          "remaining": 15206
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 8850
+          "remaining": 8722
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 26800
+          "remaining": 26358
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 72644
+          "remaining": 71503
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 132838
+          "remaining": 130888
         }
       ],
       "name_norm": "national lampoon s christmas vacation",
@@ -5164,19 +5164,19 @@
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 41621
+          "remaining": 41615
         },
         {
           "prize": 4.0,
           "prize_text": "$4",
           "start": null,
-          "remaining": 85541
+          "remaining": 85531
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 303424
+          "remaining": 303378
         }
       ],
       "name_norm": "payday multiplier",
@@ -5233,79 +5233,79 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 17
+          "remaining": 16
         },
         {
           "prize": 150.0,
           "prize_text": "$150",
           "start": null,
-          "remaining": 8
+          "remaining": 7
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 424
+          "remaining": 417
         },
         {
           "prize": 80.0,
           "prize_text": "$80",
           "start": null,
-          "remaining": 401
+          "remaining": 396
         },
         {
           "prize": 70.0,
           "prize_text": "$70",
           "start": null,
-          "remaining": 416
+          "remaining": 406
         },
         {
           "prize": 60.0,
           "prize_text": "$60",
           "start": null,
-          "remaining": 401
+          "remaining": 396
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 411
+          "remaining": 404
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 4084
+          "remaining": 4030
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 30116
+          "remaining": 29734
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 10180
+          "remaining": 10038
         },
         {
           "prize": 9.0,
           "prize_text": "$9",
           "start": null,
-          "remaining": 20330
+          "remaining": 20092
         },
         {
           "prize": 6.0,
           "prize_text": "$6",
           "start": null,
-          "remaining": 51508
+          "remaining": 50802
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 135408
+          "remaining": 133650
         }
       ],
       "name_norm": "peppermint payout x3",
@@ -5356,31 +5356,31 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 4580
+          "remaining": 4579
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 13639
+          "remaining": 13638
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 36197
+          "remaining": 36196
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 72558
+          "remaining": 72552
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 182459
+          "remaining": 182447
         }
       ],
       "name_norm": "power 10 s",
@@ -5437,31 +5437,31 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 26198
+          "remaining": 26189
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 10799
+          "remaining": 10797
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 78228
+          "remaining": 78214
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 287955
+          "remaining": 287902
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 263790
+          "remaining": 263740
         }
       ],
       "name_norm": "queen of hearts",
@@ -5494,43 +5494,43 @@
           "prize": 7000.0,
           "prize_text": "$7,000",
           "start": null,
-          "remaining": 87
+          "remaining": 84
         },
         {
           "prize": 700.0,
           "prize_text": "$700",
           "start": null,
-          "remaining": 2787
+          "remaining": 2769
         },
         {
           "prize": 250.0,
           "prize_text": "$250",
           "start": null,
-          "remaining": 10237
+          "remaining": 10164
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 33332
+          "remaining": 33095
         },
         {
           "prize": 70.0,
           "prize_text": "$70",
           "start": null,
-          "remaining": 37982
+          "remaining": 37713
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 88853
+          "remaining": 88234
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 177968
+          "remaining": 176719
         }
       ],
       "name_norm": "scarlet 7s",
@@ -5563,43 +5563,43 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 123
+          "remaining": 122
         },
         {
           "prize": 40.0,
           "prize_text": "$40",
           "start": null,
-          "remaining": 2663
+          "remaining": 2635
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 9229
+          "remaining": 9127
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 36523
+          "remaining": 36091
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 82769
+          "remaining": 81780
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 180742
+          "remaining": 178793
         },
         {
           "prize": 1.0,
           "prize_text": "$1",
           "start": null,
-          "remaining": 281101
+          "remaining": 278307
         }
       ],
       "name_norm": "snow bank",
@@ -5644,7 +5644,7 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 3513
+          "remaining": 3512
         },
         {
           "prize": 100.0,
@@ -5656,25 +5656,25 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 16421
+          "remaining": 16417
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 62713
+          "remaining": 62705
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 224904
+          "remaining": 224845
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 248332
+          "remaining": 248273
         }
       ],
       "name_norm": "strike it rich",
@@ -5719,43 +5719,43 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 191
+          "remaining": 190
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 969
+          "remaining": 967
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 5618
+          "remaining": 5610
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 1791
+          "remaining": 1789
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 4210
+          "remaining": 4207
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 14544
+          "remaining": 14528
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 31241
+          "remaining": 31213
         }
       ],
       "name_norm": "super 7 s",
@@ -5782,61 +5782,61 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 670
+          "remaining": 665
         },
         {
           "prize": 300.0,
           "prize_text": "$300",
           "start": null,
-          "remaining": 718
+          "remaining": 716
         },
         {
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 1218
+          "remaining": 1213
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 3507
+          "remaining": 3488
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 23447
+          "remaining": 23369
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 35044
+          "remaining": 34918
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 168267
+          "remaining": 167685
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 168208
+          "remaining": 167613
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 378788
+          "remaining": 377442
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 336923
+          "remaining": 335692
         }
       ],
       "name_norm": "super cash bonus wheel",
@@ -5887,7 +5887,7 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 15138
+          "remaining": 15137
         },
         {
           "prize": 100.0,
@@ -5905,25 +5905,25 @@
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 110008
+          "remaining": 110006
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 110033
+          "remaining": 110030
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 109940
+          "remaining": 109939
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 553260
+          "remaining": 553247
         }
       ],
       "name_norm": "triple jackpot",
@@ -5986,31 +5986,31 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 7523
+          "remaining": 7521
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 2890
+          "remaining": 2888
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 56784
+          "remaining": 56755
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 138545
+          "remaining": 138472
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 119180
+          "remaining": 119137
         }
       ],
       "name_norm": "wild 7 s",
@@ -6043,7 +6043,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 3694
+          "remaining": 3693
         },
         {
           "prize": 40.0,
@@ -6055,43 +6055,43 @@
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 56553
+          "remaining": 56549
         },
         {
           "prize": 12.0,
           "prize_text": "$12",
           "start": null,
-          "remaining": 57755
+          "remaining": 57753
         },
         {
           "prize": 6.0,
           "prize_text": "$6",
           "start": null,
-          "remaining": 295993
+          "remaining": 295960
         },
         {
           "prize": 4.0,
           "prize_text": "$4",
           "start": null,
-          "remaining": 362688
+          "remaining": 362651
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 245462
+          "remaining": 245439
         },
         {
           "prize": 2.0,
           "prize_text": "$2",
           "start": null,
-          "remaining": 1128893
+          "remaining": 1128778
         },
         {
           "prize": 1.0,
           "prize_text": "$1",
           "start": null,
-          "remaining": 1910447
+          "remaining": 1910250
         }
       ],
       "name_norm": "wild 8 s",
@@ -6148,7 +6148,7 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 5617
+          "remaining": 5616
         },
         {
           "prize": 25.0,
@@ -6166,13 +6166,13 @@
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 37730
+          "remaining": 37724
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 45997
+          "remaining": 45993
         }
       ],
       "name_norm": "wild cash 100x",
@@ -6235,7 +6235,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 11053
+          "remaining": 11051
         },
         {
           "prize": 50.0,
@@ -6253,7 +6253,7 @@
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 56234
+          "remaining": 56231
         }
       ],
       "name_norm": "wild cash 200x",
@@ -6292,13 +6292,13 @@
           "prize": 90.0,
           "prize_text": "$90",
           "start": null,
-          "remaining": 862
+          "remaining": 861
         },
         {
           "prize": 60.0,
           "prize_text": "$60",
           "start": null,
-          "remaining": 949
+          "remaining": 948
         },
         {
           "prize": 30.0,
@@ -6310,7 +6310,7 @@
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 5678
+          "remaining": 5677
         },
         {
           "prize": 15.0,
@@ -6328,19 +6328,19 @@
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 30985
+          "remaining": 30980
         },
         {
           "prize": 4.0,
           "prize_text": "$4",
           "start": null,
-          "remaining": 47002
+          "remaining": 46989
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 48633
+          "remaining": 48625
         }
       ],
       "name_norm": "wild cash 30x",
@@ -6397,25 +6397,25 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 4902
+          "remaining": 4900
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 19360
+          "remaining": 19358
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 74276
+          "remaining": 74269
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 85682
+          "remaining": 85673
         }
       ],
       "name_norm": "wild cash 50x",
@@ -6480,43 +6480,43 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": null,
-          "remaining": 681
+          "remaining": 679
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 7638
+          "remaining": 7625
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 8559
+          "remaining": 8549
         },
         {
           "prize": 25.0,
           "prize_text": "$25",
           "start": null,
-          "remaining": 9919
+          "remaining": 9906
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 39297
+          "remaining": 39230
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 79986
+          "remaining": 79883
         },
         {
           "prize": 10.0,
           "prize_text": "$10",
           "start": null,
-          "remaining": 30583
+          "remaining": 30543
         }
       ],
       "name_norm": "win big",
@@ -6555,7 +6555,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": null,
-          "remaining": 12
+          "remaining": 11
         },
         {
           "prize": 300.0,
@@ -6567,43 +6567,43 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": null,
-          "remaining": 188
+          "remaining": 186
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": null,
-          "remaining": 687
+          "remaining": 680
         },
         {
           "prize": 30.0,
           "prize_text": "$30",
           "start": null,
-          "remaining": 2873
+          "remaining": 2858
         },
         {
           "prize": 20.0,
           "prize_text": "$20",
           "start": null,
-          "remaining": 2859
+          "remaining": 2845
         },
         {
           "prize": 15.0,
           "prize_text": "$15",
           "start": null,
-          "remaining": 5802
+          "remaining": 5771
         },
         {
           "prize": 5.0,
           "prize_text": "$5",
           "start": null,
-          "remaining": 23368
+          "remaining": 23242
         },
         {
           "prize": 3.0,
           "prize_text": "$3",
           "start": null,
-          "remaining": 53193
+          "remaining": 52966
         }
       ],
       "name_norm": "witches brew bucks",
