@@ -138,9 +138,19 @@ def cache_image(session, state, game_id, image_url, gap=None):
     dest = IMAGES_DIR / f"{stem}{ext}"
     try:
         r = polite_get(session, image_url, gap=gap)
-        if "image" not in r.headers.get("content-type", "image"):
-            log.warning("not an image: %s", image_url)
+        head = r.content[:12]
+        magic = (head[:3] == b"\xff\xd8\xff" or head[:8] == b"\x89PNG\r\n\x1a\n" or head[:4] == b"GIF8"
+                 or (head[:4] == b"RIFF" and head[8:12] == b"WEBP"))
+        ctype = r.headers.get("content-type", "").lower()
+        # accept by content-type OR by the file's own magic bytes (e.g. NJ serves .gif as octet-stream);
+        # reject HTML error pages / bot-check bodies
+        if not (magic or ctype.startswith("image/")) or head[:1] == b"<":
+            log.warning("not an image: %s (content-type %s)", image_url, ctype or "?")
             return None
+        if head[:4] == b"GIF8" and ext not in (".gif",):
+            dest = IMAGES_DIR / f"{stem}.gif"
+        elif head[:8] == b"\x89PNG\r\n\x1a\n" and ext != ".png":
+            dest = IMAGES_DIR / f"{stem}.png"
         dest.write_bytes(r.content)
         return dest.as_posix()
     except Exception as e:
