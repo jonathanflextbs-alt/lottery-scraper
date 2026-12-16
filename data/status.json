@@ -1,290 +1,291 @@
 {
   "MI": {
-    "checked_at": "2026-12-16T17:48:46+00:00",
+    "checked_at": "2026-12-16T19:56:44+00:00",
     "status": "ok",
     "tier": "B",
     "count": 103,
-    "last_success": "2026-12-16T17:48:59+00:00",
+    "last_success": "2026-12-16T19:56:57+00:00",
     "direct_links": 103
   },
   "NE": {
-    "checked_at": "2026-12-16T17:49:08+00:00",
+    "checked_at": "2026-12-16T19:57:05+00:00",
     "status": "ok",
     "tier": "B",
     "count": 27,
-    "last_success": "2026-12-16T17:49:11+00:00",
+    "last_success": "2026-12-16T19:57:08+00:00",
     "direct_links": 27
   },
   "AR": {
-    "checked_at": "2026-12-16T17:20:44+00:00",
+    "checked_at": "2026-12-16T19:29:30+00:00",
     "status": "skipped",
     "tier": "C",
     "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
   },
   "AZ": {
-    "checked_at": "2026-12-16T17:20:44+00:00",
+    "checked_at": "2026-12-16T19:29:30+00:00",
     "status": "skipped",
     "tier": "C",
     "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
   },
   "CA": {
-    "checked_at": "2026-12-16T17:20:44+00:00",
+    "checked_at": "2026-12-16T19:29:30+00:00",
     "status": "ok",
     "tier": "B",
     "count": 54,
-    "last_success": "2026-12-16T17:26:19+00:00",
+    "last_success": "2026-12-16T19:35:11+00:00",
     "direct_links": 54
   },
   "CO": {
-    "checked_at": "2026-12-16T17:26:19+00:00",
+    "checked_at": "2026-12-16T19:35:11+00:00",
     "status": "ok",
     "tier": "B",
     "count": 85,
-    "last_success": "2026-12-16T17:26:22+00:00",
+    "last_success": "2026-12-16T19:35:14+00:00",
     "direct_links": 85
   },
   "CT": {
-    "checked_at": "2026-12-16T17:26:22+00:00",
+    "checked_at": "2026-12-16T19:35:14+00:00",
     "status": "ok",
     "tier": "B",
     "count": 84,
-    "last_success": "2026-12-16T17:26:50+00:00",
+    "last_success": "2026-12-16T19:35:42+00:00",
     "direct_links": 84
   },
   "DC": {
-    "checked_at": "2026-12-16T17:26:50+00:00",
+    "checked_at": "2026-12-16T19:35:42+00:00",
     "status": "ok",
     "tier": "B",
     "count": 257,
-    "last_success": "2026-12-16T17:27:30+00:00",
+    "last_success": "2026-12-16T19:36:22+00:00",
     "direct_links": 257
   },
   "DE": {
-    "checked_at": "2026-12-16T17:27:30+00:00",
+    "checked_at": "2026-12-16T19:36:22+00:00",
     "status": "ok",
     "tier": "B",
     "count": 37,
-    "last_success": "2026-12-16T17:27:40+00:00",
+    "last_success": "2026-12-16T19:36:31+00:00",
     "direct_links": 0
   },
   "FL": {
-    "checked_at": "2026-12-16T17:27:40+00:00",
+    "checked_at": "2026-12-16T19:36:31+00:00",
     "status": "ok",
     "tier": "B",
     "count": 78,
-    "last_success": "2026-12-16T17:28:06+00:00",
+    "last_success": "2026-12-16T19:36:57+00:00",
     "direct_links": 78
   },
   "GA": {
-    "checked_at": "2026-12-16T17:28:06+00:00",
+    "checked_at": "2026-12-16T19:36:57+00:00",
     "status": "ok",
     "tier": "B",
     "count": 140,
-    "last_success": "2026-12-16T17:30:16+00:00",
+    "last_success": "2026-12-16T19:39:06+00:00",
     "direct_links": 0
   },
   "IA": {
-    "checked_at": "2026-12-16T17:30:16+00:00",
+    "checked_at": "2026-12-16T19:39:06+00:00",
     "status": "ok",
     "tier": "B",
     "count": 53,
-    "last_success": "2026-12-16T17:30:20+00:00",
+    "last_success": "2026-12-16T19:39:09+00:00",
     "direct_links": 53
   },
   "ID": {
-    "checked_at": "2026-12-16T17:30:20+00:00",
+    "checked_at": "2026-12-16T19:39:09+00:00",
     "status": "ok",
     "tier": "B",
     "count": 36,
-    "last_success": "2026-12-16T17:30:23+00:00",
+    "last_success": "2026-12-16T19:39:11+00:00",
     "direct_links": 36
   },
   "IL": {
-    "checked_at": "2026-12-16T17:30:23+00:00",
+    "checked_at": "2026-12-16T19:39:11+00:00",
     "status": "skipped",
     "tier": "C",
     "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
   },
   "IN": {
-    "checked_at": "2026-12-16T17:30:23+00:00",
+    "checked_at": "2026-12-16T19:39:11+00:00",
     "status": "ok",
     "tier": "B",
     "count": 82,
-    "last_success": "2026-12-16T17:30:28+00:00",
+    "last_success": "2026-12-16T19:39:18+00:00",
     "direct_links": 82
   },
   "KS": {
-    "checked_at": "2026-12-16T17:30:28+00:00",
+    "checked_at": "2026-12-16T19:39:18+00:00",
     "status": "ok",
     "tier": "B",
     "count": 109,
-    "last_success": "2026-12-16T17:44:55+00:00",
+    "last_success": "2026-12-16T19:53:31+00:00",
     "direct_links": 109
   },
   "KY": {
-    "checked_at": "2026-12-16T17:44:55+00:00",
+    "checked_at": "2026-12-16T19:53:31+00:00",
     "status": "ok",
     "tier": "B",
     "count": 87,
-    "last_success": "2026-12-16T17:45:00+00:00",
+    "last_success": "2026-12-16T19:53:35+00:00",
     "direct_links": 0
   },
   "LA": {
-    "checked_at": "2026-12-16T17:45:00+00:00",
+    "checked_at": "2026-12-16T19:53:35+00:00",
     "status": "ok",
     "tier": "B",
     "count": 31,
-    "last_success": "2026-12-16T17:48:29+00:00",
+    "last_success": "2026-12-16T19:56:29+00:00",
     "direct_links": 31
   },
   "MA": {
-    "checked_at": "2026-12-16T17:48:29+00:00",
+    "checked_at": "2026-12-16T19:56:29+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)"
   },
   "MD": {
-    "checked_at": "2026-12-16T17:48:39+00:00",
+    "checked_at": "2026-12-16T19:56:38+00:00",
     "status": "ok",
     "tier": "A",
     "count": 93,
-    "last_success": "2026-12-16T17:48:46+00:00",
+    "last_success": "2026-12-16T19:56:44+00:00",
     "direct_links": 0
   },
   "MN": {
-    "checked_at": "2026-12-16T17:48:59+00:00",
+    "checked_at": "2026-12-16T19:56:57+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no 'Learn More' links found \u2014 site structure may have changed)"
   },
   "MO": {
-    "checked_at": "2026-12-16T17:49:02+00:00",
+    "checked_at": "2026-12-16T19:56:59+00:00",
     "status": "ok",
     "tier": "B",
     "count": 73,
-    "last_success": "2026-12-16T17:49:05+00:00",
+    "last_success": "2026-12-16T19:57:03+00:00",
     "direct_links": 73
   },
   "MS": {
-    "checked_at": "2026-12-16T17:49:05+00:00",
+    "checked_at": "2026-12-16T19:57:03+00:00",
     "status": "skipped",
     "tier": "C",
     "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
   },
   "NC": {
-    "checked_at": "2026-12-16T17:49:05+00:00",
+    "checked_at": "2026-12-16T19:57:03+00:00",
     "status": "ok",
     "tier": "B",
     "count": 71,
-    "last_success": "2026-12-16T17:49:08+00:00",
+    "last_success": "2026-12-16T19:57:05+00:00",
     "direct_links": 71
   },
   "NH": {
-    "checked_at": "2026-12-16T17:49:11+00:00",
+    "checked_at": "2026-12-16T19:57:08+00:00",
     "status": "ok",
     "tier": "B",
     "count": 88,
-    "last_success": "2026-12-16T17:49:20+00:00",
+    "last_success": "2026-12-16T19:57:17+00:00",
     "direct_links": 88
   },
   "NJ": {
-    "checked_at": "2026-12-16T17:49:20+00:00",
+    "checked_at": "2026-12-16T19:57:17+00:00",
     "status": "ok",
     "tier": "B",
     "count": 71,
-    "last_success": "2026-12-16T17:49:30+00:00",
+    "last_success": "2026-12-16T19:57:26+00:00",
     "direct_links": 71
   },
   "NM": {
-    "checked_at": "2026-12-16T17:49:30+00:00",
+    "checked_at": "2026-12-16T19:57:26+00:00",
     "status": "ok",
     "tier": "B",
     "count": 60,
-    "last_success": "2026-12-16T17:49:32+00:00",
+    "last_success": "2026-12-16T19:57:29+00:00",
     "direct_links": 0
   },
   "NY": {
-    "checked_at": "2026-12-16T17:49:32+00:00",
+    "checked_at": "2026-12-16T19:57:29+00:00",
     "status": "ok",
     "tier": "B",
     "count": 45,
-    "last_success": "2026-12-16T17:49:59+00:00",
+    "last_success": "2026-12-16T19:57:55+00:00",
     "direct_links": 45
   },
   "OH": {
-    "checked_at": "2026-12-16T17:49:59+00:00",
+    "checked_at": "2026-12-16T19:57:55+00:00",
     "status": "ok",
     "tier": "B",
     "count": 159,
-    "last_success": "2026-12-16T18:11:13+00:00",
+    "last_success": "2026-12-16T20:19:05+00:00",
     "direct_links": 159
   },
   "OK": {
-    "checked_at": "2026-12-16T18:11:13+00:00",
+    "checked_at": "2026-12-16T20:19:05+00:00",
     "status": "ok",
     "tier": "B",
     "count": 4,
-    "last_success": "2026-12-16T18:11:25+00:00",
+    "last_success": "2026-12-16T20:19:16+00:00",
     "direct_links": 4
   },
   "PA": {
-    "checked_at": "2026-12-16T18:11:25+00:00",
+    "checked_at": "2026-12-16T20:19:16+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (selector 'a[href*='View-Scratch-Off.aspx?id=']' matched 0 elements \u2014 site structure may ha)",
     "last_success": "2026-12-14T01:52:21+00:00",
     "count": 68
   },
   "RI": {
-    "checked_at": "2026-12-16T18:11:28+00:00",
+    "checked_at": "2026-12-16T20:19:22+00:00",
     "status": "ok",
     "tier": "B",
     "count": 48,
-    "last_success": "2026-12-16T18:11:38+00:00",
+    "last_success": "2026-12-16T20:19:30+00:00",
     "direct_links": 0
   },
   "SC": {
-    "checked_at": "2026-12-16T18:11:38+00:00",
+    "checked_at": "2026-12-16T20:19:30+00:00",
     "status": "ok",
     "tier": "B",
     "count": 39,
-    "last_success": "2026-12-16T18:11:41+00:00",
+    "last_success": "2026-12-16T20:19:33+00:00",
     "direct_links": 39
   },
   "SD": {
-    "checked_at": "2026-12-16T18:11:41+00:00",
+    "checked_at": "2026-12-16T20:19:33+00:00",
     "status": "ok",
     "tier": "B",
     "count": 6,
-    "last_success": "2026-12-16T18:11:51+00:00",
+    "last_success": "2026-12-16T20:19:42+00:00",
     "direct_links": 6
   },
   "TX": {
-    "checked_at": "2026-12-16T18:11:51+00:00",
+    "checked_at": "2026-12-16T20:19:42+00:00",
     "status": "ok",
     "tier": "B",
     "count": 79,
-    "last_success": "2026-12-16T18:18:46+00:00",
+    "last_success": "2026-12-16T20:26:27+00:00",
     "direct_links": 79
   },
   "VA": {
-    "checked_at": "2026-12-16T18:18:46+00:00",
-    "status": "error",
-    "note": "RuntimeError: new result has 18 games vs 92 before \u2014 rejected, kept old",
-    "last_success": "2026-12-16T05:33:13+00:00",
-    "count": 92
+    "checked_at": "2026-12-16T20:26:27+00:00",
+    "status": "ok",
+    "tier": "B",
+    "count": 92,
+    "last_success": "2026-12-16T20:38:50+00:00",
+    "direct_links": 92
   },
   "WA": {
-    "checked_at": "2026-12-16T18:22:04+00:00",
+    "checked_at": "2026-12-16T20:38:50+00:00",
     "status": "ok",
     "tier": "B",
     "count": 61,
-    "last_success": "2026-12-16T18:23:08+00:00",
+    "last_success": "2026-12-16T20:40:08+00:00",
     "direct_links": 61
   },
   "WV": {
-    "checked_at": "2026-12-16T18:23:08+00:00",
+    "checked_at": "2026-12-16T20:40:08+00:00",
     "status": "ok",
     "tier": "B",
     "count": 135,
-    "last_success": "2026-12-16T18:24:05+00:00",
+    "last_success": "2026-12-16T20:41:04+00:00",
     "direct_links": 0
   }
 }
