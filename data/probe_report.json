@@ -2,7 +2,7 @@
   {
     "state": "AR",
     "url": "https://www.myarkansaslottery.com/games/instant?amount=All",
-    "checked_at": "2026-12-14T16:38:30+00:00",
+    "checked_at": "2026-12-16T21:04:10+00:00",
     "result": "BLOCKED",
     "http": 403,
     "browser": "BLOCKED 403"
@@ -10,7 +10,7 @@
   {
     "state": "AZ",
     "url": "https://www.arizonalottery.com/scratchers/",
-    "checked_at": "2026-12-14T16:38:35+00:00",
+    "checked_at": "2026-12-16T21:04:15+00:00",
     "result": "BLOCKED",
     "http": 403,
     "browser": "BLOCKED 403"
@@ -18,7 +18,7 @@
   {
     "state": "CA",
     "url": "https://www.calottery.com/en/scratchers",
-    "checked_at": "2026-12-14T16:38:41+00:00",
+    "checked_at": "2026-12-16T21:04:20+00:00",
     "result": "PASS",
     "http": 200,
     "bytes": 105296
@@ -26,39 +26,39 @@
   {
     "state": "CO",
     "url": "https://www.coloradolottery.com/en/games/scratch/",
-    "checked_at": "2026-12-14T16:38:46+00:00",
+    "checked_at": "2026-12-16T21:04:26+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 118599
+    "bytes": 118329
   },
   {
     "state": "CT",
     "url": "https://ctlottery.com/games/scratch-games",
-    "checked_at": "2026-12-14T16:38:52+00:00",
+    "checked_at": "2026-12-16T21:04:31+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 479554
+    "bytes": 479480
   },
   {
     "state": "DC",
-    "url": "https://dclottery.com/dc-scratchers",
-    "checked_at": "2026-12-14T16:38:57+00:00",
+    "url": "https://dclottery.com/dc-scratchers?field_last_date_to_claim_value=1",
+    "checked_at": "2026-12-16T21:04:37+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 93318
+    "bytes": 93548
   },
   {
     "state": "DE",
     "url": "https://www.delottery.com/Instant-Games",
-    "checked_at": "2026-12-14T16:39:03+00:00",
+    "checked_at": "2026-12-16T21:04:42+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 163335
+    "bytes": 165691
   },
   {
     "state": "FL",
     "url": "https://floridalottery.com/games/scratch-offs",
-    "checked_at": "2026-12-14T16:39:09+00:00",
+    "checked_at": "2026-12-16T21:04:47+00:00",
     "result": "PASS",
     "http": 200,
     "bytes": 62058
@@ -66,7 +66,7 @@
   {
     "state": "GA",
     "url": "https://www.galottery.com/en-us/games/scratchers/active-games.html",
-    "checked_at": "2026-12-14T16:39:14+00:00",
+    "checked_at": "2026-12-16T21:04:53+00:00",
     "result": "PASS",
     "http": 200,
     "bytes": 294796
@@ -74,23 +74,23 @@
   {
     "state": "IA",
     "url": "https://ialottery.com/Pages/Games-Scratch/ScratchGamesListing.aspx",
-    "checked_at": "2026-12-14T16:39:20+00:00",
-    "result": "PASS",
-    "http": 200,
-    "bytes": 101422
+    "checked_at": "2026-12-16T21:04:58+00:00",
+    "result": "ERROR",
+    "http": 522,
+    "browser": "ERROR 522"
   },
   {
     "state": "ID",
     "url": "https://www.idaholottery.com/games/Scratch",
-    "checked_at": "2026-12-14T16:39:26+00:00",
+    "checked_at": "2026-12-16T21:05:22+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 445258
+    "bytes": 445304
   },
   {
     "state": "IL",
     "url": "https://www.illinoislottery.com/games-hub/instant-tickets",
-    "checked_at": "2026-12-14T16:39:31+00:00",
+    "checked_at": "2026-12-16T21:05:29+00:00",
     "result": "BLOCKED",
     "http": 403,
     "browser": "BLOCKED 403"
@@ -98,39 +98,39 @@
   {
     "state": "IN",
     "url": "https://hoosierlottery.com/games/scratch-off/",
-    "checked_at": "2026-12-14T16:39:37+00:00",
+    "checked_at": "2026-12-16T21:05:34+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 519620
+    "bytes": 519621
   },
   {
     "state": "KS",
     "url": "https://playonkansas.com/games/scratch-and-pull-tabs",
-    "checked_at": "2026-12-14T16:39:42+00:00",
+    "checked_at": "2026-12-16T21:05:39+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 260074
+    "bytes": 266661
   },
   {
     "state": "KY",
     "url": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
-    "checked_at": "2026-12-14T16:39:48+00:00",
+    "checked_at": "2026-12-16T21:05:45+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 845931
+    "bytes": 845930
   },
   {
     "state": "LA",
     "url": "https://louisianalottery.com/scratch-offs/",
-    "checked_at": "2026-12-14T16:39:54+00:00",
+    "checked_at": "2026-12-16T21:05:51+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 214732
+    "bytes": 214734
   },
   {
     "state": "MA",
     "url": "https://www.masslottery.com/games?lobby=scratch",
-    "checked_at": "2026-12-14T16:40:07+00:00",
+    "checked_at": "2026-12-16T21:05:56+00:00",
     "result": "PASS",
     "http": 200,
     "bytes": 7540
@@ -138,31 +138,31 @@
   {
     "state": "MD",
     "url": "https://www.mdlottery.com/games/scratch-offs/",
-    "checked_at": "2026-12-14T16:40:13+00:00",
+    "checked_at": "2026-12-16T21:06:01+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 161724
+    "bytes": 161490
   },
   {
     "state": "MI",
     "url": "https://michiganlottery.com/instant-games",
-    "checked_at": "2026-12-14T16:40:18+00:00",
+    "checked_at": "2026-12-16T21:06:06+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 844430
+    "bytes": 844038
   },
   {
     "state": "MN",
-    "url": "https://www.mnlottery.com/games/scratch",
-    "checked_at": "2026-12-14T16:40:23+00:00",
+    "url": "https://www.mnlottery.com/games/scratch/",
+    "checked_at": "2026-12-16T21:06:11+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 282641
+    "bytes": 282642
   },
   {
     "state": "MO",
     "url": "https://www.molottery.com/scratchers-list.do",
-    "checked_at": "2026-12-14T16:40:29+00:00",
+    "checked_at": "2026-12-16T21:06:16+00:00",
     "result": "PASS",
     "http": 200,
     "bytes": 33792
@@ -170,7 +170,7 @@
   {
     "state": "MS",
     "url": "https://www.mslottery.com/gamestatus/active/",
-    "checked_at": "2026-12-14T16:40:34+00:00",
+    "checked_at": "2026-12-16T21:06:22+00:00",
     "result": "BLOCKED",
     "http": 403,
     "browser": "BLOCKED 403"
@@ -178,31 +178,31 @@
   {
     "state": "NC",
     "url": "https://nclottery.com/scratch-off",
-    "checked_at": "2026-12-14T16:40:39+00:00",
+    "checked_at": "2026-12-16T21:06:27+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 86297
+    "bytes": 86298
   },
   {
     "state": "NE",
     "url": "https://nelottery.com/scratch",
-    "checked_at": "2026-12-14T16:40:45+00:00",
-    "result": "ERROR",
-    "note": "ConnectTimeout: HTTPSConnectionPool(host='nelottery.com', port=443): Max retries exceeded with url: /scratch (Caused by ConnectTimeoutEr",
-    "browser": "ERROR TimeoutError"
+    "checked_at": "2026-12-16T21:06:32+00:00",
+    "result": "PASS",
+    "http": 200,
+    "bytes": 59350
   },
   {
     "state": "NH",
     "url": "https://www.nhlottery.com/game-collection/in-store",
-    "checked_at": "2026-12-14T16:41:20+00:00",
+    "checked_at": "2026-12-16T21:06:37+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 539245
+    "bytes": 539704
   },
   {
     "state": "NJ",
     "url": "https://www.njlottery.com/en-us/scratch-offs.html",
-    "checked_at": "2026-12-14T16:41:26+00:00",
+    "checked_at": "2026-12-16T21:06:43+00:00",
     "result": "PASS",
     "http": 200,
     "bytes": 131729
@@ -210,7 +210,7 @@
   {
     "state": "NM",
     "url": "https://www.nmlottery.com/games/scratchers/",
-    "checked_at": "2026-12-14T16:41:31+00:00",
+    "checked_at": "2026-12-16T21:06:48+00:00",
     "result": "PASS",
     "http": 200,
     "bytes": 449765
@@ -218,7 +218,7 @@
   {
     "state": "NY",
     "url": "https://nylottery.ny.gov/scratch-off-games",
-    "checked_at": "2026-12-14T16:41:37+00:00",
+    "checked_at": "2026-12-16T21:06:53+00:00",
     "result": "PASS",
     "http": 200,
     "bytes": 1539730
@@ -226,31 +226,31 @@
   {
     "state": "OH",
     "url": "https://www.ohiolottery.com/games/scratch-offs",
-    "checked_at": "2026-12-14T16:41:42+00:00",
+    "checked_at": "2026-12-16T21:06:58+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 111929
+    "bytes": 111944
   },
   {
     "state": "OK",
     "url": "https://www.lottery.ok.gov/scratchers",
-    "checked_at": "2026-12-14T16:41:47+00:00",
+    "checked_at": "2026-12-16T21:07:04+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 342600
+    "bytes": 342584
   },
   {
     "state": "PA",
-    "url": "https://www.palottery.pa.gov/Scratch-Offs/Active-Games.aspx",
-    "checked_at": "2026-12-14T16:41:53+00:00",
+    "url": "https://www.palottery.pa.gov/scratch-offs",
+    "checked_at": "2026-12-16T21:07:09+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 176946
+    "bytes": 176941
   },
   {
     "state": "RI",
     "url": "https://www.rilot.com/en-us/instantgames.html",
-    "checked_at": "2026-12-14T16:41:59+00:00",
+    "checked_at": "2026-12-16T21:07:14+00:00",
     "result": "PASS",
     "http": 200,
     "bytes": 644504
@@ -258,49 +258,49 @@
   {
     "state": "SC",
     "url": "https://www.sceducationlottery.com/Games/InstantGames",
-    "checked_at": "2026-12-14T16:42:05+00:00",
+    "checked_at": "2026-12-16T21:07:19+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 117679
+    "bytes": 116809
   },
   {
     "state": "SD",
     "url": "https://lottery.sd.gov/scratch-games/",
-    "checked_at": "2026-12-14T16:42:10+00:00",
+    "checked_at": "2026-12-16T21:07:25+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 342290
+    "bytes": 342562
   },
   {
     "state": "TX",
     "url": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/index.html",
-    "checked_at": "2026-12-14T16:42:16+00:00",
+    "checked_at": "2026-12-16T21:07:30+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 86135
+    "bytes": 83495
   },
   {
     "state": "VA",
     "url": "https://www.valottery.com/scratcher-search",
-    "checked_at": "2026-12-14T16:42:21+00:00",
+    "checked_at": "2026-12-16T21:07:35+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 172625
+    "bytes": 173141
   },
   {
     "state": "WA",
-    "url": "https://walottery.com/Scratch/TopPrizesRemaining.aspx",
-    "checked_at": "2026-12-14T16:42:27+00:00",
+    "url": "https://walottery.com/Scratch/Explorer.aspx",
+    "checked_at": "2026-12-16T21:07:40+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 59167
+    "bytes": 364617
   },
   {
     "state": "WV",
     "url": "https://wvlottery.com/games/scratch-offs",
-    "checked_at": "2026-12-14T16:42:32+00:00",
+    "checked_at": "2026-12-16T21:07:46+00:00",
     "result": "PASS",
     "http": 200,
-    "bytes": 227359
+    "bytes": 227325
   }
 ]
