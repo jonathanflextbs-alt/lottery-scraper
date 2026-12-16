@@ -1,7 +1,7 @@
 {
   "state": "MO",
   "tier": "B",
-  "updated_at": "2026-12-16T04:51:13+00:00",
+  "updated_at": "2026-12-16T17:49:05+00:00",
   "count": 73,
   "direct_game_links": 73,
   "games": [
@@ -34,13 +34,13 @@
           "prize": 5000.0,
           "prize_text": "$5,000",
           "start": 29,
-          "remaining": 25
+          "remaining": 24
         },
         {
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 720,
-          "remaining": 662
+          "remaining": 656
         }
       ],
       "name_norm": "100000 bonus payout",
@@ -130,7 +130,7 @@
           "prize": 1010.0,
           "prize_text": "$1,010",
           "start": 50,
-          "remaining": 33
+          "remaining": 32
         }
       ],
       "name_norm": "peppermint payout",
@@ -220,7 +220,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 1717,
-          "remaining": 1091
+          "remaining": 1076
         }
       ],
       "name_norm": "happy holidays",
@@ -400,7 +400,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 1923,
-          "remaining": 712
+          "remaining": 700
         }
       ],
       "name_norm": "hit 50",
@@ -535,7 +535,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 891,
-          "remaining": 319
+          "remaining": 311
         }
       ],
       "name_norm": "win it all",
@@ -580,7 +580,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 3384,
-          "remaining": 1048
+          "remaining": 1041
         }
       ],
       "name_norm": "full of 500s",
@@ -619,13 +619,13 @@
           "prize": 5000.0,
           "prize_text": "$5,000",
           "start": 50,
-          "remaining": 23
+          "remaining": 22
         },
         {
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 740,
-          "remaining": 374
+          "remaining": 370
         }
       ],
       "name_norm": "black diamond",
@@ -709,7 +709,7 @@
           "prize": 5000.0,
           "prize_text": "$5,000",
           "start": 26,
-          "remaining": 12
+          "remaining": 11
         },
         {
           "prize": 1000.0,
@@ -754,13 +754,13 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 88,
-          "remaining": 26
+          "remaining": 25
         },
         {
           "prize": 500.0,
           "prize_text": "$500",
           "start": 908,
-          "remaining": 283
+          "remaining": 281
         }
       ],
       "name_norm": "money bags multiplier",
@@ -805,7 +805,7 @@
           "prize": 1776.0,
           "prize_text": "$1,776",
           "start": 507,
-          "remaining": 235
+          "remaining": 234
         }
       ],
       "name_norm": "america 250",
@@ -850,7 +850,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 720,
-          "remaining": 281
+          "remaining": 277
         }
       ],
       "name_norm": "jokers wild",
@@ -973,7 +973,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 2987,
-          "remaining": 389
+          "remaining": 388
         },
         {
           "prize": 75.0,
@@ -985,7 +985,7 @@
           "prize": 50.0,
           "prize_text": "$50",
           "start": 18894,
-          "remaining": 2259
+          "remaining": 2258
         }
       ],
       "name_norm": "u s soccer",
@@ -1024,7 +1024,7 @@
           "prize": 5000.0,
           "prize_text": "$5,000",
           "start": 46,
-          "remaining": 28
+          "remaining": 27
         },
         {
           "prize": 1000.0,
@@ -1075,7 +1075,7 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 2116,
-          "remaining": 836
+          "remaining": 834
         }
       ],
       "name_norm": "loose change",
@@ -1114,7 +1114,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 72,
-          "remaining": 27
+          "remaining": 26
         },
         {
           "prize": 500.0,
@@ -1255,7 +1255,7 @@
           "prize": 10000.0,
           "prize_text": "$10,000",
           "start": 260,
-          "remaining": 192
+          "remaining": 191
         }
       ],
       "name_norm": "500x payout",
@@ -1390,7 +1390,7 @@
           "prize": 5000.0,
           "prize_text": "$5,000",
           "start": 734,
-          "remaining": 548
+          "remaining": 546
         }
       ],
       "name_norm": "millionaire riches",
@@ -1417,13 +1417,13 @@
           "prize": 100.0,
           "prize_text": "$100",
           "start": 83991,
-          "remaining": 43264
+          "remaining": 43177
         },
         {
           "prize": 50.0,
           "prize_text": "$50",
           "start": 372009,
-          "remaining": 192753
+          "remaining": 192274
         }
       ],
       "name_norm": "50 100 blowout",
@@ -1828,7 +1828,7 @@
           "prize": 500.0,
           "prize_text": "$500",
           "start": 568,
-          "remaining": 103
+          "remaining": 100
         }
       ],
       "name_norm": "cosmic crossword",
@@ -1873,7 +1873,7 @@
           "prize": 1000.0,
           "prize_text": "$1,000",
           "start": 40,
-          "remaining": 6
+          "remaining": 5
         }
       ],
       "name_norm": "mystery prize crossword",
@@ -2350,13 +2350,13 @@
           "prize": 200.0,
           "prize_text": "$200",
           "start": 52343,
-          "remaining": 6615
+          "remaining": 6582
         },
         {
           "prize": 100.0,
           "prize_text": "$100",
           "start": 231869,
-          "remaining": 30141
+          "remaining": 29937
         }
       ],
       "name_norm": "100 200 blowout",
