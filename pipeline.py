@@ -38,6 +38,8 @@ STATUS_FILE = DATA_DIR / "status.json"
 PROBE_FILE = DATA_DIR / "probe_report.json"
 
 MAX_NEW_IMAGES = int(os.environ.get("MAX_NEW_IMAGES", "400"))   # per run; backlog fills over days
+DUAL_IMAGE_STATES = set(os.environ.get("DUAL_IMAGE_STATES", "CA").upper().split())   # states whose LISTING image is cached too
+MIN_KEEP_RATIO = float(os.environ.get("MIN_KEEP_RATIO", "0.5"))   # a new result below this share of the old count is rejected (old data kept)
 IMAGE_GAP_S = float(os.environ.get("IMAGE_GAP_S", "2"))         # static CDN images; pages stay at 5 s
 STATE_TIMEOUT_S = int(os.environ.get("STATE_TIMEOUT_S", str(25 * 60)))
 
@@ -48,7 +50,7 @@ WAF_STATES = set(os.environ.get("WAF_STATES", "AR AZ IL MS").upper().split())
 
 # Listing page per state (used by `probe`, and to tell "direct game link" from "listing link").
 STATE_URLS = {
-    "PA": "https://www.palottery.pa.gov/Scratch-Offs/Active-Games.aspx",
+    "PA": "https://www.palottery.pa.gov/scratch-offs",   # landing page not yet confirmed — override with PA_URL
     "AZ": "https://www.arizonalottery.com/scratchers/",
     "IA": "https://ialottery.com/Pages/Games-Scratch/ScratchGamesListing.aspx",
     "NE": "https://nelottery.com/scratch",
@@ -58,7 +60,7 @@ STATE_URLS = {
     "TX": "https://www.texaslottery.com/export/sites/lottery/Games/Scratch_Offs/index.html",
     "IL": "https://www.illinoislottery.com/games-hub/instant-tickets",
     "LA": "https://louisianalottery.com/scratch-offs/",
-    "MN": "https://www.mnlottery.com/games/scratch",
+    "MN": "https://www.mnlottery.com/games/scratch/",
     "IN": "https://hoosierlottery.com/games/scratch-off/",
     "CO": "https://www.coloradolottery.com/en/games/scratch/",
     "NM": "https://www.nmlottery.com/games/scratchers/",
@@ -67,7 +69,7 @@ STATE_URLS = {
     "CA": "https://www.calottery.com/en/scratchers",
     "VA": "https://www.valottery.com/scratcher-search",
     "OH": "https://www.ohiolottery.com/games/scratch-offs",
-    "WA": "https://walottery.com/Scratch/TopPrizesRemaining.aspx",
+    "WA": "https://walottery.com/Scratch/Explorer.aspx",
     "GA": "https://www.galottery.com/en-us/games/scratchers/active-games.html",
     "NJ": "https://www.njlottery.com/en-us/scratch-offs.html",
     "NH": "https://www.nhlottery.com/game-collection/in-store",
@@ -81,7 +83,7 @@ STATE_URLS = {
     "NY": "https://nylottery.ny.gov/scratch-off-games",
     "MS": "https://www.mslottery.com/gamestatus/active/",
     "OK": "https://www.lottery.ok.gov/scratchers",
-    "DC": "https://dclottery.com/dc-scratchers",
+    "DC": "https://dclottery.com/dc-scratchers?field_last_date_to_claim_value=1",   # 1 = Active only
     "MO": "https://www.molottery.com/scratchers-list.do",
     "MD": "https://www.mdlottery.com/games/scratch-offs/",
     "KY": "https://www.kylottery.com/apps/scratch_offs/available_games.html",
@@ -204,6 +206,10 @@ def normalise(state, e, listing_url):
         g["note"] = e["note"]
     if e.get("listing_image_url"):
         g["listing_image_url"] = e["listing_image_url"]      # image_url came from the detail page
+    for k in ("instructions", "status", "prizes_updated", "heading_number", "tickets_printed", "upc",
+              "last_day_to_redeem", "rules_url", "top_prize_odds", "tags"):
+        if e.get(k):
+            g[k] = e[k]
     # keys that make joining with LottoEdge data trivial (same rules as merge_state_urls.py)
     digits = re.sub(r"\D", "", gid).lstrip("0")
     g["name_norm"] = re.sub(r"\s+", " ", re.sub(r"[^a-z0-9\s]", " ", re.sub(r"[$,]", "", str(g["name"] or "").lower()))).strip()
@@ -259,7 +265,7 @@ def save_state(st, games, tier, session, image_budget):
     out = DATA_DIR / f"{st.lower()}_lottery.json"
     old = load_json(out, {})
     old_n = old.get("count", 0)
-    if old_n and len(games) < 0.5 * old_n:
+    if old_n and len(games) < MIN_KEEP_RATIO * old_n:
         raise RuntimeError(f"new result has {len(games)} games vs {old_n} before — rejected, kept old")
     for g in games:
         stem = f"{st.lower()}_{re.sub(r'[^A-Za-z0-9_-]', '', g['game_id'])}"
@@ -270,6 +276,14 @@ def save_state(st, games, tier, session, image_budget):
                 image_budget[0] -= 1
         else:
             g["image_path"] = None      # cap reached — picked up on a later run
+        lst = g.get("listing_image_url")
+        if st in DUAL_IMAGE_STATES and lst and lst != g.get("image_url"):      # BOTH images: listing + detail
+            lstem = f"{stem}_listing"
+            lex = next(lf.IMAGES_DIR.glob(f"{lstem}.*"), None) if lf.IMAGES_DIR.exists() else None
+            if lex or image_budget[0] > 0:
+                g["listing_image_path"] = lf.cache_image(session, st, f"{g['game_id']}_listing", lst, gap=IMAGE_GAP_S)
+                if g["listing_image_path"] and not lex:
+                    image_budget[0] -= 1
     DATA_DIR.mkdir(exist_ok=True)
     out.write_text(json.dumps({
         "state": st, "tier": tier, "updated_at": now(), "count": len(games),
