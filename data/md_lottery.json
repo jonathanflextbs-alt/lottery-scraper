@@ -1,7 +1,7 @@
 {
   "state": "MD",
   "tier": "A",
-  "updated_at": "2026-12-20T15:17:25+00:00",
+  "updated_at": "2026-12-21T19:04:16+00:00",
   "count": 93,
   "direct_game_links": 0,
   "games": [
@@ -38,40 +38,40 @@
         {
           "prize": 1000.0,
           "start": 533,
-          "remaining": 507
+          "remaining": 505
         },
         {
           "prize": 500.0,
           "start": 5524,
-          "remaining": 5214
+          "remaining": 5195
         },
         {
           "prize": 200.0,
           "start": 25693,
-          "remaining": 24314
+          "remaining": 24257
         },
         {
           "prize": 100.0,
           "start": 94723,
-          "remaining": 89477
+          "remaining": 89180
         },
         {
           "prize": 50.0,
           "start": 178342,
-          "remaining": 168515
+          "remaining": 167968
         },
         {
           "prize": 40.0,
           "start": 184316,
-          "remaining": 174130
+          "remaining": 173600
         },
         {
           "prize": 30.0,
           "start": 282452,
-          "remaining": 267036
+          "remaining": 266226
         }
       ],
-      "roi_remaining": 0.7959,
+      "roi_remaining": 0.7963,
       "roi_original": 0.7885,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -110,40 +110,40 @@
         {
           "prize": 500.0,
           "start": 618,
-          "remaining": 566
+          "remaining": 562
         },
         {
           "prize": 100.0,
           "start": 16032,
-          "remaining": 14403
+          "remaining": 14311
         },
         {
           "prize": 88.0,
           "start": 2198,
-          "remaining": 1994
+          "remaining": 1982
         },
         {
           "prize": 50.0,
           "start": 219939,
-          "remaining": 198340
+          "remaining": 197168
         },
         {
           "prize": 20.0,
           "start": 144334,
-          "remaining": 130242
+          "remaining": 129525
         },
         {
           "prize": 15.0,
           "start": 213530,
-          "remaining": 192782
+          "remaining": 191710
         },
         {
           "prize": 10.0,
           "start": 330382,
-          "remaining": 298671
+          "remaining": 296949
         }
       ],
-      "roi_remaining": 0.7521,
+      "roi_remaining": 0.7522,
       "roi_original": 0.7505,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -177,45 +177,45 @@
         {
           "prize": 500.0,
           "start": 785,
-          "remaining": 714
+          "remaining": 710
         },
         {
           "prize": 250.0,
           "start": 1985,
-          "remaining": 1791
+          "remaining": 1788
         },
         {
           "prize": 100.0,
           "start": 4749,
-          "remaining": 4305
+          "remaining": 4279
         },
         {
           "prize": 50.0,
           "start": 72914,
-          "remaining": 66167
+          "remaining": 65774
         },
         {
           "prize": 25.0,
           "start": 82075,
-          "remaining": 74553
+          "remaining": 74151
         },
         {
           "prize": 15.0,
           "start": 167881,
-          "remaining": 152412
+          "remaining": 151557
         },
         {
           "prize": 10.0,
           "start": 295256,
-          "remaining": 268701
+          "remaining": 267226
         },
         {
           "prize": 5.0,
           "start": 467633,
-          "remaining": 425887
+          "remaining": 423595
         }
       ],
-      "roi_remaining": 0.7219,
+      "roi_remaining": 0.722,
       "roi_original": 0.7212,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -249,45 +249,45 @@
         {
           "prize": 500.0,
           "start": 88,
-          "remaining": 78
+          "remaining": 77
         },
         {
           "prize": 100.0,
           "start": 488,
-          "remaining": 430
+          "remaining": 423
         },
         {
           "prize": 40.0,
           "start": 3822,
-          "remaining": 3385
+          "remaining": 3351
         },
         {
           "prize": 20.0,
           "start": 29444,
-          "remaining": 25889
+          "remaining": 25686
         },
         {
           "prize": 10.0,
           "start": 38495,
-          "remaining": 33919
+          "remaining": 33624
         },
         {
           "prize": 5.0,
           "start": 67683,
-          "remaining": 59695
+          "remaining": 59183
         },
         {
           "prize": 4.0,
           "start": 113508,
-          "remaining": 100318
+          "remaining": 99570
         },
         {
           "prize": 2.0,
           "start": 248826,
-          "remaining": 220611
+          "remaining": 218906
         }
       ],
-      "roi_remaining": 0.6197,
+      "roi_remaining": 0.6195,
       "roi_original": 0.6199,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -311,35 +311,35 @@
         {
           "prize": 50.0,
           "start": 423,
-          "remaining": 335
+          "remaining": 327
         },
         {
           "prize": 20.0,
           "start": 3230,
-          "remaining": 2534
+          "remaining": 2504
         },
         {
           "prize": 10.0,
           "start": 17461,
-          "remaining": 13939
+          "remaining": 13789
         },
         {
           "prize": 5.0,
           "start": 50968,
-          "remaining": 40926
+          "remaining": 40430
         },
         {
           "prize": 2.0,
           "start": 141162,
-          "remaining": 114366
+          "remaining": 113136
         },
         {
           "prize": 1.0,
           "start": 157435,
-          "remaining": 128202
+          "remaining": 126848
         }
       ],
-      "roi_remaining": 0.597,
+      "roi_remaining": 0.5968,
       "roi_original": 0.6012,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -358,17 +358,17 @@
         {
           "prize": 500.0,
           "start": 12822,
-          "remaining": 10414
+          "remaining": 10380
         },
         {
           "prize": 200.0,
           "start": 145873,
-          "remaining": 118500
+          "remaining": 118167
         },
         {
           "prize": 100.0,
           "start": 396291,
-          "remaining": 322421
+          "remaining": 321429
         }
       ],
       "roi_remaining": 0.7751,
@@ -395,35 +395,35 @@
         {
           "prize": 50.0,
           "start": 769,
-          "remaining": 519
+          "remaining": 517
         },
         {
           "prize": 20.0,
           "start": 6982,
-          "remaining": 4924
+          "remaining": 4894
         },
         {
           "prize": 10.0,
           "start": 36791,
-          "remaining": 25859
+          "remaining": 25675
         },
         {
           "prize": 5.0,
           "start": 108678,
-          "remaining": 77588
+          "remaining": 77083
         },
         {
           "prize": 2.0,
           "start": 296341,
-          "remaining": 216542
+          "remaining": 215284
         },
         {
           "prize": 1.0,
           "start": 331632,
-          "remaining": 242332
+          "remaining": 240906
         }
       ],
-      "roi_remaining": 0.5936,
+      "roi_remaining": 0.5935,
       "roi_original": 0.6005,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -452,45 +452,45 @@
         {
           "prize": 500.0,
           "start": 173,
-          "remaining": 141
+          "remaining": 138
         },
         {
           "prize": 100.0,
           "start": 1031,
-          "remaining": 806
+          "remaining": 801
         },
         {
           "prize": 50.0,
           "start": 5531,
-          "remaining": 4338
+          "remaining": 4321
         },
         {
           "prize": 20.0,
           "start": 42771,
-          "remaining": 33879
+          "remaining": 33717
         },
         {
           "prize": 10.0,
           "start": 54759,
-          "remaining": 43528
+          "remaining": 43346
         },
         {
           "prize": 5.0,
           "start": 105772,
-          "remaining": 84472
+          "remaining": 84089
         },
         {
           "prize": 3.0,
           "start": 219326,
-          "remaining": 176097
+          "remaining": 175309
         },
         {
           "prize": 2.0,
           "start": 311692,
-          "remaining": 250247
+          "remaining": 249230
         }
       ],
-      "roi_remaining": 0.6326,
+      "roi_remaining": 0.6323,
       "roi_original": 0.6398,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -519,40 +519,40 @@
         {
           "prize": 300.0,
           "start": 198,
-          "remaining": 141
+          "remaining": 140
         },
         {
           "prize": 100.0,
           "start": 1814,
-          "remaining": 1233
+          "remaining": 1221
         },
         {
           "prize": 60.0,
           "start": 1988,
-          "remaining": 1345
+          "remaining": 1334
         },
         {
           "prize": 30.0,
           "start": 62989,
-          "remaining": 42783
+          "remaining": 42465
         },
         {
           "prize": 10.0,
           "start": 116504,
-          "remaining": 80072
+          "remaining": 79529
         },
         {
           "prize": 6.0,
           "start": 212077,
-          "remaining": 145617
+          "remaining": 144609
         },
         {
           "prize": 3.0,
           "start": 347390,
-          "remaining": 240396
+          "remaining": 238719
         }
       ],
-      "roi_remaining": 0.6807,
+      "roi_remaining": 0.6808,
       "roi_original": 0.6795,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -586,45 +586,45 @@
         {
           "prize": 500.0,
           "start": 990,
-          "remaining": 549
+          "remaining": 543
         },
         {
           "prize": 250.0,
           "start": 1682,
-          "remaining": 953
+          "remaining": 939
         },
         {
           "prize": 100.0,
           "start": 4312,
-          "remaining": 2370
+          "remaining": 2340
         },
         {
           "prize": 50.0,
           "start": 67972,
-          "remaining": 37690
+          "remaining": 37230
         },
         {
           "prize": 25.0,
           "start": 69431,
-          "remaining": 38750
+          "remaining": 38299
         },
         {
           "prize": 15.0,
           "start": 150467,
-          "remaining": 84661
+          "remaining": 83689
         },
         {
           "prize": 10.0,
           "start": 270427,
-          "remaining": 153390
+          "remaining": 151605
         },
         {
           "prize": 5.0,
           "start": 425975,
-          "remaining": 244415
+          "remaining": 241699
         }
       ],
-      "roi_remaining": 0.7272,
+      "roi_remaining": 0.7274,
       "roi_original": 0.7204,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -658,40 +658,40 @@
         {
           "prize": 500.0,
           "start": 919,
-          "remaining": 573
+          "remaining": 569
         },
         {
           "prize": 200.0,
           "start": 2624,
-          "remaining": 1639
+          "remaining": 1626
         },
         {
           "prize": 100.0,
           "start": 7207,
-          "remaining": 4442
+          "remaining": 4411
         },
         {
           "prize": 50.0,
           "start": 190630,
-          "remaining": 117538
+          "remaining": 116632
         },
         {
           "prize": 20.0,
           "start": 243912,
-          "remaining": 151281
+          "remaining": 150124
         },
         {
           "prize": 15.0,
           "start": 122312,
-          "remaining": 76258
+          "remaining": 75700
         },
         {
           "prize": 10.0,
           "start": 299367,
-          "remaining": 186908
+          "remaining": 185457
         }
       ],
-      "roi_remaining": 0.7569,
+      "roi_remaining": 0.7572,
       "roi_original": 0.7505,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -720,35 +720,35 @@
         {
           "prize": 500.0,
           "start": 4547,
-          "remaining": 3870
+          "remaining": 3867
         },
         {
           "prize": 200.0,
           "start": 18152,
-          "remaining": 15446
+          "remaining": 15427
         },
         {
           "prize": 100.0,
           "start": 109643,
-          "remaining": 93308
+          "remaining": 93205
         },
         {
           "prize": 50.0,
           "start": 183636,
-          "remaining": 156407
+          "remaining": 156257
         },
         {
           "prize": 40.0,
           "start": 185546,
-          "remaining": 157986
+          "remaining": 157825
         },
         {
           "prize": 30.0,
           "start": 261032,
-          "remaining": 222367
+          "remaining": 222119
         }
       ],
-      "roi_remaining": 0.7935,
+      "roi_remaining": 0.7937,
       "roi_original": 0.789,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -777,30 +777,30 @@
         {
           "prize": 500.0,
           "start": 1442,
-          "remaining": 909
+          "remaining": 906
         },
         {
           "prize": 100.0,
           "start": 30728,
-          "remaining": 19182
+          "remaining": 19086
         },
         {
           "prize": 50.0,
           "start": 178822,
-          "remaining": 111637
+          "remaining": 111215
         },
         {
           "prize": 20.0,
           "start": 264984,
-          "remaining": 165729
+          "remaining": 165105
         },
         {
           "prize": 10.0,
           "start": 432973,
-          "remaining": 271818
+          "remaining": 270819
         }
       ],
-      "roi_remaining": 0.7526,
+      "roi_remaining": 0.7527,
       "roi_original": 0.7506,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -829,42 +829,42 @@
         {
           "prize": 1000.0,
           "start": 14,
-          "remaining": 9
+          "remaining": 8
         },
         {
           "prize": 500.0,
           "start": 280,
-          "remaining": 153
+          "remaining": 152
         },
         {
           "prize": 150.0,
           "start": 1717,
-          "remaining": 959
+          "remaining": 954
         },
         {
           "prize": 100.0,
           "start": 2505,
-          "remaining": 1422
+          "remaining": 1410
         },
         {
           "prize": 50.0,
           "start": 28131,
-          "remaining": 15738
+          "remaining": 15652
         },
         {
           "prize": 25.0,
           "start": 72979,
-          "remaining": 41296
+          "remaining": 41058
         },
         {
           "prize": 20.0,
           "start": 115230,
-          "remaining": 64980
+          "remaining": 64652
         },
         {
           "prize": 10.0,
           "start": 824740,
-          "remaining": 469442
+          "remaining": 467042
         }
       ],
       "roi_remaining": 0.7134,
@@ -901,55 +901,55 @@
         {
           "prize": 150.0,
           "start": 1308,
-          "remaining": 949
+          "remaining": 947
         },
         {
           "prize": 100.0,
           "start": 2299,
-          "remaining": 1680
+          "remaining": 1674
         },
         {
           "prize": 90.0,
           "start": 4834,
-          "remaining": 3485
+          "remaining": 3476
         },
         {
           "prize": 75.0,
           "start": 8060,
-          "remaining": 5831
+          "remaining": 5819
         },
         {
           "prize": 50.0,
           "start": 11583,
-          "remaining": 8344
+          "remaining": 8310
         },
         {
           "prize": 30.0,
           "start": 64838,
-          "remaining": 46841
+          "remaining": 46678
         },
         {
           "prize": 20.0,
           "start": 76140,
-          "remaining": 55003
+          "remaining": 54817
         },
         {
           "prize": 15.0,
           "start": 122345,
-          "remaining": 88474
+          "remaining": 88171
         },
         {
           "prize": 10.0,
           "start": 359991,
-          "remaining": 260310
+          "remaining": 259405
         },
         {
           "prize": 5.0,
           "start": 474507,
-          "remaining": 343894
+          "remaining": 342767
         }
       ],
-      "roi_remaining": 0.712,
+      "roi_remaining": 0.7121,
       "roi_original": 0.7154,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -988,25 +988,25 @@
         {
           "prize": 100.0,
           "start": 7291,
-          "remaining": 4536
+          "remaining": 4524
         },
         {
           "prize": 50.0,
           "start": 197300,
-          "remaining": 122241
+          "remaining": 121878
         },
         {
           "prize": 20.0,
           "start": 238267,
-          "remaining": 148005
+          "remaining": 147587
         },
         {
           "prize": 10.0,
           "start": 508517,
-          "remaining": 317921
+          "remaining": 317081
         }
       ],
-      "roi_remaining": 0.7515,
+      "roi_remaining": 0.7516,
       "roi_original": 0.7453,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -1040,27 +1040,27 @@
         {
           "prize": 500.0,
           "start": 1254,
-          "remaining": 709
+          "remaining": 705
         },
         {
           "prize": 100.0,
           "start": 7713,
-          "remaining": 4365
+          "remaining": 4347
         },
         {
           "prize": 50.0,
           "start": 251949,
-          "remaining": 144016
+          "remaining": 143538
         },
         {
           "prize": 20.0,
           "start": 178506,
-          "remaining": 102662
+          "remaining": 102304
         },
         {
           "prize": 10.0,
           "start": 516279,
-          "remaining": 298941
+          "remaining": 297987
         }
       ],
       "roi_remaining": 0.7551,
@@ -1097,42 +1097,42 @@
         {
           "prize": 500.0,
           "start": 688,
-          "remaining": 332
+          "remaining": 330
         },
         {
           "prize": 100.0,
           "start": 4118,
-          "remaining": 1991
+          "remaining": 1985
         },
         {
           "prize": 75.0,
           "start": 14400,
-          "remaining": 6944
+          "remaining": 6922
         },
         {
           "prize": 50.0,
           "start": 39440,
-          "remaining": 19194
+          "remaining": 19111
         },
         {
           "prize": 25.0,
           "start": 137126,
-          "remaining": 66998
+          "remaining": 66682
         },
         {
           "prize": 15.0,
           "start": 137126,
-          "remaining": 67380
+          "remaining": 67096
         },
         {
           "prize": 10.0,
           "start": 205689,
-          "remaining": 101616
+          "remaining": 101157
         },
         {
           "prize": 5.0,
           "start": 617067,
-          "remaining": 310271
+          "remaining": 309005
         }
       ],
       "roi_remaining": 0.7114,
@@ -1169,32 +1169,32 @@
         {
           "prize": 50.0,
           "start": 697,
-          "remaining": 362
+          "remaining": 360
         },
         {
           "prize": 20.0,
           "start": 26827,
-          "remaining": 13306
+          "remaining": 13272
         },
         {
           "prize": 10.0,
           "start": 20627,
-          "remaining": 10405
+          "remaining": 10383
         },
         {
           "prize": 5.0,
           "start": 123728,
-          "remaining": 63297
+          "remaining": 63116
         },
         {
           "prize": 2.0,
           "start": 247519,
-          "remaining": 129348
+          "remaining": 128991
         },
         {
           "prize": 1.0,
           "start": 494990,
-          "remaining": 264294
+          "remaining": 263624
         }
       ],
       "roi_remaining": 0.5835,
@@ -1241,35 +1241,35 @@
         {
           "prize": 500.0,
           "start": 1417,
-          "remaining": 791
+          "remaining": 787
         },
         {
           "prize": 200.0,
           "start": 3104,
-          "remaining": 1725
+          "remaining": 1720
         },
         {
           "prize": 100.0,
           "start": 78057,
-          "remaining": 43337
+          "remaining": 43191
         },
         {
           "prize": 50.0,
           "start": 214388,
-          "remaining": 119300
+          "remaining": 118866
         },
         {
           "prize": 25.0,
           "start": 158681,
-          "remaining": 88703
+          "remaining": 88425
         },
         {
           "prize": 20.0,
           "start": 247471,
-          "remaining": 138331
+          "remaining": 137882
         }
       ],
-      "roi_remaining": 0.8207,
+      "roi_remaining": 0.8212,
       "roi_original": 0.7723,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -1303,45 +1303,45 @@
         {
           "prize": 1000.0,
           "start": 10,
-          "remaining": 4
+          "remaining": 3
         },
         {
           "prize": 500.0,
           "start": 850,
-          "remaining": 327
+          "remaining": 326
         },
         {
           "prize": 200.0,
           "start": 2613,
-          "remaining": 1026
+          "remaining": 1023
         },
         {
           "prize": 100.0,
           "start": 6500,
-          "remaining": 2519
+          "remaining": 2504
         },
         {
           "prize": 50.0,
           "start": 221171,
-          "remaining": 86523
+          "remaining": 86006
         },
         {
           "prize": 20.0,
           "start": 187614,
-          "remaining": 74317
+          "remaining": 73896
         },
         {
           "prize": 15.0,
           "start": 187614,
-          "remaining": 75124
+          "remaining": 74680
         },
         {
           "prize": 10.0,
           "start": 312690,
-          "remaining": 126089
+          "remaining": 125321
         }
       ],
-      "roi_remaining": 0.7639,
+      "roi_remaining": 0.7643,
       "roi_original": 0.7507,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -1380,7 +1380,7 @@
         {
           "prize": 500.0,
           "start": 486,
-          "remaining": 306
+          "remaining": 305
         },
         {
           "prize": 140.0,
@@ -1390,35 +1390,35 @@
         {
           "prize": 100.0,
           "start": 4164,
-          "remaining": 2489
+          "remaining": 2488
         },
         {
           "prize": 50.0,
           "start": 50460,
-          "remaining": 30402
+          "remaining": 30320
         },
         {
           "prize": 25.0,
           "start": 73723,
-          "remaining": 44232
+          "remaining": 44131
         },
         {
           "prize": 20.0,
           "start": 133132,
-          "remaining": 80084
+          "remaining": 79908
         },
         {
           "prize": 10.0,
           "start": 362112,
-          "remaining": 219500
+          "remaining": 219004
         },
         {
           "prize": 5.0,
           "start": 412248,
-          "remaining": 250860
+          "remaining": 250344
         }
       ],
-      "roi_remaining": 0.7262,
+      "roi_remaining": 0.7263,
       "roi_original": 0.7243,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -1457,35 +1457,35 @@
         {
           "prize": 100.0,
           "start": 5513,
-          "remaining": 2308
+          "remaining": 2301
         },
         {
           "prize": 50.0,
           "start": 72276,
-          "remaining": 30299
+          "remaining": 30217
         },
         {
           "prize": 25.0,
           "start": 86366,
-          "remaining": 36442
+          "remaining": 36325
         },
         {
           "prize": 15.0,
           "start": 159788,
-          "remaining": 67458
+          "remaining": 67254
         },
         {
           "prize": 10.0,
           "start": 288765,
-          "remaining": 123380
+          "remaining": 123013
         },
         {
           "prize": 5.0,
           "start": 454255,
-          "remaining": 196093
+          "remaining": 195528
         }
       ],
-      "roi_remaining": 0.7094,
+      "roi_remaining": 0.7095,
       "roi_original": 0.7141,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -1524,32 +1524,32 @@
         {
           "prize": 100.0,
           "start": 670,
-          "remaining": 206
+          "remaining": 203
         },
         {
           "prize": 50.0,
           "start": 2297,
-          "remaining": 724
+          "remaining": 716
         },
         {
           "prize": 20.0,
           "start": 25224,
-          "remaining": 8063
+          "remaining": 7985
         },
         {
           "prize": 10.0,
           "start": 126160,
-          "remaining": 41481
+          "remaining": 41148
         },
         {
           "prize": 5.0,
           "start": 189240,
-          "remaining": 63717
+          "remaining": 63214
         },
         {
           "prize": 2.0,
           "start": 441640,
-          "remaining": 155360
+          "remaining": 154212
         }
       ],
       "roi_remaining": 0.6177,
@@ -1571,17 +1571,17 @@
         {
           "prize": 200.0,
           "start": 18893,
-          "remaining": 5998
+          "remaining": 5944
         },
         {
           "prize": 100.0,
           "start": 114032,
-          "remaining": 36151
+          "remaining": 35867
         },
         {
           "prize": 50.0,
           "start": 334309,
-          "remaining": 106768
+          "remaining": 105906
         }
       ],
       "roi_remaining": 0.7492,
@@ -1597,11 +1597,11 @@
       "price": 5.0,
       "url": "https://www.mdlottery.com/games/scratch-offs/",
       "image_url": "https://www.mdlottery.com/wp-content/uploads/2026/06/MultiplyYourMoney_Website_Front_RGB.jpg",
-      "top_prize": 50000.0,
+      "top_prize": 50.0,
       "overall_odds": 3.88,
       "prizes": [
         {
-          "prize": 50000.0,
+          "prize": 50.0,
           "start": 7,
           "remaining": 3
         },
@@ -1618,41 +1618,41 @@
         {
           "prize": 500.0,
           "start": 1192,
-          "remaining": 430
+          "remaining": 429
         },
         {
           "prize": 100.0,
           "start": 5717,
-          "remaining": 2105
+          "remaining": 2104
         },
         {
           "prize": 50.0,
           "start": 72590,
-          "remaining": 26491
+          "remaining": 26432
         },
         {
           "prize": 25.0,
           "start": 82439,
-          "remaining": 30236
+          "remaining": 30159
         },
         {
           "prize": 15.0,
           "start": 159890,
-          "remaining": 58297
+          "remaining": 58140
         },
         {
           "prize": 10.0,
           "start": 288643,
-          "remaining": 107576
+          "remaining": 107284
         },
         {
           "prize": 5.0,
           "start": 453590,
-          "remaining": 170382
+          "remaining": 169895
         }
       ],
-      "roi_remaining": 0.7161,
-      "roi_original": 0.7198,
+      "roi_remaining": 0.6968,
+      "roi_original": 0.7029,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
       "image_path": "images/md_805.jpg"
@@ -1685,35 +1685,35 @@
         {
           "prize": 100.0,
           "start": 2751,
-          "remaining": 1570
+          "remaining": 1567
         },
         {
           "prize": 50.0,
           "start": 6226,
-          "remaining": 3590
+          "remaining": 3589
         },
         {
           "prize": 30.0,
           "start": 33958,
-          "remaining": 19512
+          "remaining": 19475
         },
         {
           "prize": 15.0,
           "start": 104650,
-          "remaining": 60742
+          "remaining": 60642
         },
         {
           "prize": 5.0,
           "start": 397038,
-          "remaining": 231661
+          "remaining": 231300
         },
         {
           "prize": 3.0,
           "start": 328636,
-          "remaining": 192409
+          "remaining": 192065
         }
       ],
-      "roi_remaining": 0.6683,
+      "roi_remaining": 0.6684,
       "roi_original": 0.6759,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -1742,7 +1742,7 @@
         {
           "prize": 10000.0,
           "start": 54,
-          "remaining": 33
+          "remaining": 32
         },
         {
           "prize": 5000.0,
@@ -1762,40 +1762,40 @@
         {
           "prize": 500.0,
           "start": 3211,
-          "remaining": 1774
+          "remaining": 1773
         },
         {
           "prize": 107.0,
           "start": 5148,
-          "remaining": 2884
+          "remaining": 2878
         },
         {
           "prize": 100.0,
           "start": 34161,
-          "remaining": 19058
+          "remaining": 19037
         },
         {
           "prize": 50.0,
           "start": 176947,
-          "remaining": 98845
+          "remaining": 98734
         },
         {
           "prize": 30.0,
           "start": 131656,
-          "remaining": 73785
+          "remaining": 73724
         },
         {
           "prize": 25.0,
           "start": 136557,
-          "remaining": 76622
+          "remaining": 76535
         },
         {
           "prize": 20.0,
           "start": 250376,
-          "remaining": 140180
+          "remaining": 140032
         }
       ],
-      "roi_remaining": 0.7815,
+      "roi_remaining": 0.7813,
       "roi_original": 0.7732,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -1829,12 +1829,12 @@
         {
           "prize": 500.0,
           "start": 1211,
-          "remaining": 593
+          "remaining": 592
         },
         {
           "prize": 200.0,
           "start": 3307,
-          "remaining": 1614
+          "remaining": 1613
         },
         {
           "prize": 107.0,
@@ -1849,27 +1849,27 @@
         {
           "prize": 77.0,
           "start": 11051,
-          "remaining": 5424
+          "remaining": 5417
         },
         {
           "prize": 50.0,
           "start": 198420,
-          "remaining": 97009
+          "remaining": 96897
         },
         {
           "prize": 20.0,
           "start": 169440,
-          "remaining": 83400
+          "remaining": 83312
         },
         {
           "prize": 15.0,
           "start": 215177,
-          "remaining": 105875
+          "remaining": 105773
         },
         {
           "prize": 10.0,
           "start": 343830,
-          "remaining": 169782
+          "remaining": 169601
         }
       ],
       "roi_remaining": 0.7489,
@@ -1906,7 +1906,7 @@
         {
           "prize": 500.0,
           "start": 765,
-          "remaining": 294
+          "remaining": 293
         },
         {
           "prize": 100.0,
@@ -1916,32 +1916,32 @@
         {
           "prize": 57.0,
           "start": 44284,
-          "remaining": 17334
+          "remaining": 17300
         },
         {
           "prize": 50.0,
           "start": 36672,
-          "remaining": 13944
+          "remaining": 13910
         },
         {
           "prize": 25.0,
           "start": 71313,
-          "remaining": 27278
+          "remaining": 27229
         },
         {
           "prize": 15.0,
           "start": 156712,
-          "remaining": 60469
+          "remaining": 60364
         },
         {
           "prize": 10.0,
           "start": 281105,
-          "remaining": 108853
+          "remaining": 108671
         },
         {
           "prize": 5.0,
           "start": 445924,
-          "remaining": 174092
+          "remaining": 173732
         }
       ],
       "roi_remaining": 0.7157,
@@ -1983,45 +1983,45 @@
         {
           "prize": 100.0,
           "start": 2339,
-          "remaining": 1196
+          "remaining": 1194
         },
         {
           "prize": 50.0,
           "start": 8036,
-          "remaining": 4067
+          "remaining": 4063
         },
         {
           "prize": 27.0,
           "start": 8756,
-          "remaining": 4712
+          "remaining": 4710
         },
         {
           "prize": 17.0,
           "start": 40468,
-          "remaining": 20966
+          "remaining": 20922
         },
         {
           "prize": 7.0,
           "start": 62671,
-          "remaining": 32811
+          "remaining": 32762
         },
         {
           "prize": 5.0,
           "start": 104309,
-          "remaining": 54965
+          "remaining": 54869
         },
         {
           "prize": 3.0,
           "start": 238479,
-          "remaining": 127149
+          "remaining": 126964
         },
         {
           "prize": 2.0,
           "start": 325570,
-          "remaining": 174853
+          "remaining": 174543
         }
       ],
-      "roi_remaining": 0.6322,
+      "roi_remaining": 0.6323,
       "roi_original": 0.6405,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -2055,40 +2055,40 @@
         {
           "prize": 100.0,
           "start": 210,
-          "remaining": 105
+          "remaining": 104
         },
         {
           "prize": 50.0,
           "start": 2214,
-          "remaining": 979
+          "remaining": 977
         },
         {
           "prize": 20.0,
           "start": 10302,
-          "remaining": 4594
+          "remaining": 4576
         },
         {
           "prize": 7.0,
           "start": 52271,
-          "remaining": 23962
+          "remaining": 23913
         },
         {
           "prize": 5.0,
           "start": 128070,
-          "remaining": 59141
+          "remaining": 59003
         },
         {
           "prize": 2.0,
           "start": 322720,
-          "remaining": 152707
+          "remaining": 152419
         },
         {
           "prize": 1.0,
           "start": 404579,
-          "remaining": 195349
+          "remaining": 194987
         }
       ],
-      "roi_remaining": 0.5892,
+      "roi_remaining": 0.589,
       "roi_original": 0.6007,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -2127,40 +2127,40 @@
         {
           "prize": 1000.0,
           "start": 1800,
-          "remaining": 1095
+          "remaining": 1094
         },
         {
           "prize": 500.0,
           "start": 10690,
-          "remaining": 6360
+          "remaining": 6357
         },
         {
           "prize": 200.0,
           "start": 36806,
-          "remaining": 21810
+          "remaining": 21799
         },
         {
           "prize": 100.0,
           "start": 73354,
-          "remaining": 43518
+          "remaining": 43480
         },
         {
           "prize": 50.0,
           "start": 146708,
-          "remaining": 87241
+          "remaining": 87179
         },
         {
           "prize": 40.0,
           "start": 220062,
-          "remaining": 130966
+          "remaining": 130865
         },
         {
           "prize": 30.0,
           "start": 293416,
-          "remaining": 174773
+          "remaining": 174625
         }
       ],
-      "roi_remaining": 0.7787,
+      "roi_remaining": 0.7788,
       "roi_original": 0.7875,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -2199,37 +2199,37 @@
         {
           "prize": 500.0,
           "start": 860,
-          "remaining": 354
+          "remaining": 353
         },
         {
           "prize": 200.0,
           "start": 2642,
-          "remaining": 1090
+          "remaining": 1089
         },
         {
           "prize": 100.0,
           "start": 6606,
-          "remaining": 2698
+          "remaining": 2693
         },
         {
           "prize": 50.0,
           "start": 224198,
-          "remaining": 91416
+          "remaining": 91301
         },
         {
           "prize": 20.0,
           "start": 189822,
-          "remaining": 78080
+          "remaining": 77993
         },
         {
           "prize": 15.0,
           "start": 189822,
-          "remaining": 79006
+          "remaining": 78915
         },
         {
           "prize": 10.0,
           "start": 316370,
-          "remaining": 132256
+          "remaining": 132100
         }
       ],
       "roi_remaining": 0.7595,
@@ -2251,20 +2251,20 @@
         {
           "prize": 100.0,
           "start": 28190,
-          "remaining": 524
+          "remaining": 521
         },
         {
           "prize": 50.0,
           "start": 68798,
-          "remaining": 1402
+          "remaining": 1391
         },
         {
           "prize": 25.0,
           "start": 343990,
-          "remaining": 8164
+          "remaining": 8137
         }
       ],
-      "roi_remaining": 0.6916,
+      "roi_remaining": 0.6912,
       "roi_original": 0.72,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -2303,32 +2303,32 @@
         {
           "prize": 50.0,
           "start": 12457,
-          "remaining": 7643
+          "remaining": 7639
         },
         {
           "prize": 25.0,
           "start": 43569,
-          "remaining": 26907
+          "remaining": 26892
         },
         {
           "prize": 15.0,
           "start": 68480,
-          "remaining": 42362
+          "remaining": 42342
         },
         {
           "prize": 10.0,
           "start": 83418,
-          "remaining": 51458
+          "remaining": 51438
         },
         {
           "prize": 5.0,
           "start": 262347,
-          "remaining": 164319
+          "remaining": 164241
         },
         {
           "prize": 3.0,
           "start": 334900,
-          "remaining": 209165
+          "remaining": 209061
         }
       ],
       "roi_remaining": 0.6679,
@@ -2370,45 +2370,45 @@
         {
           "prize": 500.0,
           "start": 1043,
-          "remaining": 348
+          "remaining": 347
         },
         {
           "prize": 200.0,
           "start": 2379,
-          "remaining": 788
+          "remaining": 784
         },
         {
           "prize": 100.0,
           "start": 6960,
-          "remaining": 2212
+          "remaining": 2209
         },
         {
           "prize": 75.0,
           "start": 58966,
-          "remaining": 18930
+          "remaining": 18894
         },
         {
           "prize": 50.0,
           "start": 133792,
-          "remaining": 42641
+          "remaining": 42542
         },
         {
           "prize": 20.0,
           "start": 147676,
-          "remaining": 47766
+          "remaining": 47654
         },
         {
           "prize": 15.0,
           "start": 211145,
-          "remaining": 68864
+          "remaining": 68738
         },
         {
           "prize": 10.0,
           "start": 355727,
-          "remaining": 116697
+          "remaining": 116411
         }
       ],
-      "roi_remaining": 0.7462,
+      "roi_remaining": 0.7463,
       "roi_original": 0.7491,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -2442,42 +2442,42 @@
         {
           "prize": 500.0,
           "start": 1604,
-          "remaining": 597
+          "remaining": 595
         },
         {
           "prize": 200.0,
           "start": 4012,
-          "remaining": 1498
+          "remaining": 1492
         },
         {
           "prize": 100.0,
           "start": 22761,
-          "remaining": 8363
+          "remaining": 8333
         },
         {
           "prize": 75.0,
           "start": 24394,
-          "remaining": 8892
+          "remaining": 8858
         },
         {
           "prize": 50.0,
           "start": 102354,
-          "remaining": 37289
+          "remaining": 37158
         },
         {
           "prize": 20.0,
           "start": 134024,
-          "remaining": 49337
+          "remaining": 49214
         },
         {
           "prize": 15.0,
           "start": 246550,
-          "remaining": 91484
+          "remaining": 91197
         },
         {
           "prize": 10.0,
           "start": 370966,
-          "remaining": 138214
+          "remaining": 137763
         }
       ],
       "roi_remaining": 0.7504,
@@ -2514,40 +2514,40 @@
         {
           "prize": 100.0,
           "start": 1623,
-          "remaining": 400
+          "remaining": 397
         },
         {
           "prize": 50.0,
           "start": 6132,
-          "remaining": 1561
+          "remaining": 1556
         },
         {
           "prize": 20.0,
           "start": 38299,
-          "remaining": 9754
+          "remaining": 9739
         },
         {
           "prize": 10.0,
           "start": 59208,
-          "remaining": 15721
+          "remaining": 15700
         },
         {
           "prize": 5.0,
           "start": 118416,
-          "remaining": 32378
+          "remaining": 32315
         },
         {
           "prize": 3.0,
           "start": 207228,
-          "remaining": 59029
+          "remaining": 58921
         },
         {
           "prize": 2.0,
           "start": 296040,
-          "remaining": 85808
+          "remaining": 85654
         }
       ],
-      "roi_remaining": 0.613,
+      "roi_remaining": 0.6129,
       "roi_original": 0.6413,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -2596,65 +2596,65 @@
         {
           "prize": 250.0,
           "start": 664,
-          "remaining": 80
+          "remaining": 78
         },
         {
           "prize": 100.0,
           "start": 2723,
-          "remaining": 335
+          "remaining": 334
         },
         {
           "prize": 100.0,
           "start": 1903,
-          "remaining": 236
+          "remaining": 234
         },
         {
           "prize": 50.0,
           "start": 36950,
-          "remaining": 4430
+          "remaining": 4408
         },
         {
           "prize": 50.0,
           "start": 42501,
-          "remaining": 5115
+          "remaining": 5084
         },
         {
           "prize": 25.0,
           "start": 39655,
-          "remaining": 4795
+          "remaining": 4776
         },
         {
           "prize": 25.0,
           "start": 41529,
-          "remaining": 5260
+          "remaining": 5225
         },
         {
           "prize": 15.0,
           "start": 88037,
-          "remaining": 10720
+          "remaining": 10672
         },
         {
           "prize": 15.0,
           "start": 99303,
-          "remaining": 12657
+          "remaining": 12592
         },
         {
           "prize": 10.0,
           "start": 135729,
-          "remaining": 16602
+          "remaining": 16522
         },
         {
           "prize": 10.0,
           "start": 182045,
-          "remaining": 23618
+          "remaining": 23522
         },
         {
           "prize": 5.0,
           "start": 498796,
-          "remaining": 70910
+          "remaining": 70592
         }
       ],
-      "roi_remaining": 0.6575,
+      "roi_remaining": 0.6573,
       "roi_original": 0.6793,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -2666,7 +2666,7 @@
       "name": "$5,000,000 LUXE",
       "price": 50.0,
       "url": "https://www.mdlottery.com/games/scratch-offs/",
-      "image_url": "https://www.mdlottery.com/wp-content/uploads/2026/01/5M-Luxe_White_FRONT_Simplified_576w_RGB.jpg",
+      "image_url": "https://www.mdlottery.com/wp-content/uploads/2026/01/5M-Luxe_Black_FRONT_Simplified_576w_RGB.jpg",
       "top_prize": 5000000.0,
       "overall_odds": 2.5,
       "prizes": [
@@ -2693,35 +2693,35 @@
         {
           "prize": 5000.0,
           "start": 1265,
-          "remaining": 781
+          "remaining": 778
         },
         {
           "prize": 400.0,
           "start": 13987,
-          "remaining": 8476
+          "remaining": 8459
         },
         {
           "prize": 150.0,
           "start": 121489,
-          "remaining": 73517
+          "remaining": 73396
         },
         {
           "prize": 100.0,
           "start": 334943,
-          "remaining": 203236
+          "remaining": 202893
         },
         {
           "prize": 75.0,
           "start": 175082,
-          "remaining": 106476
+          "remaining": 106273
         },
         {
           "prize": 50.0,
           "start": 651016,
-          "remaining": 395852
+          "remaining": 395206
         }
       ],
-      "roi_remaining": 0.8002,
+      "roi_remaining": 0.8004,
       "roi_original": 0.7885,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -2755,35 +2755,35 @@
         {
           "prize": 2000.0,
           "start": 1178,
-          "remaining": 517
+          "remaining": 515
         },
         {
           "prize": 500.0,
           "start": 5180,
-          "remaining": 2223
+          "remaining": 2219
         },
         {
           "prize": 300.0,
           "start": 17282,
-          "remaining": 7257
+          "remaining": 7240
         },
         {
           "prize": 100.0,
           "start": 36848,
-          "remaining": 15587
+          "remaining": 15539
         },
         {
           "prize": 50.0,
           "start": 194173,
-          "remaining": 82166
+          "remaining": 81922
         },
         {
           "prize": 25.0,
           "start": 525154,
-          "remaining": 224116
+          "remaining": 223454
         }
       ],
-      "roi_remaining": 0.7867,
+      "roi_remaining": 0.7871,
       "roi_original": 0.773,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -2827,32 +2827,32 @@
         {
           "prize": 200.0,
           "start": 2727,
-          "remaining": 1011
+          "remaining": 1010
         },
         {
           "prize": 100.0,
           "start": 6719,
-          "remaining": 2406
+          "remaining": 2401
         },
         {
           "prize": 50.0,
           "start": 211470,
-          "remaining": 75234
+          "remaining": 75143
         },
         {
           "prize": 20.0,
           "start": 145091,
-          "remaining": 51811
+          "remaining": 51755
         },
         {
           "prize": 15.0,
           "start": 210766,
-          "remaining": 76183
+          "remaining": 76098
         },
         {
           "prize": 10.0,
           "start": 345546,
-          "remaining": 125707
+          "remaining": 125571
         }
       ],
       "roi_remaining": 0.8006,
@@ -2894,7 +2894,7 @@
         {
           "prize": 100.0,
           "start": 3162,
-          "remaining": 1204
+          "remaining": 1202
         },
         {
           "prize": 75.0,
@@ -2904,30 +2904,30 @@
         {
           "prize": 50.0,
           "start": 70688,
-          "remaining": 26592
+          "remaining": 26568
         },
         {
           "prize": 25.0,
           "start": 79990,
-          "remaining": 30250
+          "remaining": 30230
         },
         {
           "prize": 15.0,
           "start": 169159,
-          "remaining": 65041
+          "remaining": 64988
         },
         {
           "prize": 10.0,
           "start": 308837,
-          "remaining": 120475
+          "remaining": 120377
         },
         {
           "prize": 5.0,
           "start": 456844,
-          "remaining": 182061
+          "remaining": 181908
         }
       ],
-      "roi_remaining": 0.7041,
+      "roi_remaining": 0.7042,
       "roi_original": 0.7195,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -2961,27 +2961,27 @@
         {
           "prize": 100.0,
           "start": 8821,
-          "remaining": 3628
+          "remaining": 3624
         },
         {
           "prize": 25.0,
           "start": 54908,
-          "remaining": 22469
+          "remaining": 22418
         },
         {
           "prize": 10.0,
           "start": 137886,
-          "remaining": 56853
+          "remaining": 56730
         },
         {
           "prize": 5.0,
           "start": 287155,
-          "remaining": 120350
+          "remaining": 120157
         },
         {
           "prize": 3.0,
           "start": 409199,
-          "remaining": 178569
+          "remaining": 178284
         }
       ],
       "roi_remaining": 0.6638,
@@ -3028,7 +3028,7 @@
         {
           "prize": 500.0,
           "start": 1212,
-          "remaining": 576
+          "remaining": 575
         },
         {
           "prize": 200.0,
@@ -3038,22 +3038,22 @@
         {
           "prize": 100.0,
           "start": 63773,
-          "remaining": 29837
+          "remaining": 29826
         },
         {
           "prize": 50.0,
           "start": 202032,
-          "remaining": 94858
+          "remaining": 94814
         },
         {
           "prize": 25.0,
           "start": 155405,
-          "remaining": 73530
+          "remaining": 73503
         },
         {
           "prize": 20.0,
           "start": 274495,
-          "remaining": 130012
+          "remaining": 129959
         }
       ],
       "roi_remaining": 0.6579,
@@ -3105,27 +3105,27 @@
         {
           "prize": 100.0,
           "start": 8516,
-          "remaining": 2000
+          "remaining": 1997
         },
         {
           "prize": 50.0,
           "start": 189647,
-          "remaining": 44040
+          "remaining": 44014
         },
         {
           "prize": 20.0,
           "start": 190038,
-          "remaining": 44797
+          "remaining": 44768
         },
         {
           "prize": 15.0,
           "start": 189496,
-          "remaining": 45918
+          "remaining": 45886
         },
         {
           "prize": 10.0,
           "start": 378444,
-          "remaining": 91894
+          "remaining": 91828
         }
       ],
       "roi_remaining": 0.7484,
@@ -3177,30 +3177,30 @@
         {
           "prize": 50.0,
           "start": 71969,
-          "remaining": 4685
+          "remaining": 4679
         },
         {
           "prize": 25.0,
           "start": 72263,
-          "remaining": 4803
+          "remaining": 4792
         },
         {
           "prize": 15.0,
           "start": 163990,
-          "remaining": 11404
+          "remaining": 11380
         },
         {
           "prize": 10.0,
           "start": 302100,
-          "remaining": 21827
+          "remaining": 21782
         },
         {
           "prize": 5.0,
           "start": 480796,
-          "remaining": 40956
+          "remaining": 40869
         }
       ],
-      "roi_remaining": 0.6939,
+      "roi_remaining": 0.6942,
       "roi_original": 0.7201,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -3239,40 +3239,40 @@
         {
           "prize": 100.0,
           "start": 1860,
-          "remaining": 351
+          "remaining": 348
         },
         {
           "prize": 50.0,
           "start": 5295,
-          "remaining": 873
+          "remaining": 872
         },
         {
           "prize": 20.0,
           "start": 32857,
-          "remaining": 5862
+          "remaining": 5851
         },
         {
           "prize": 10.0,
           "start": 67402,
-          "remaining": 11968
+          "remaining": 11947
         },
         {
           "prize": 5.0,
           "start": 128922,
-          "remaining": 23499
+          "remaining": 23465
         },
         {
           "prize": 3.0,
           "start": 271642,
-          "remaining": 54127
+          "remaining": 54052
         },
         {
           "prize": 2.0,
           "start": 300738,
-          "remaining": 61837
+          "remaining": 61730
         }
       ],
-      "roi_remaining": 0.6147,
+      "roi_remaining": 0.6146,
       "roi_original": 0.6409,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -3316,27 +3316,27 @@
         {
           "prize": 20.0,
           "start": 9417,
-          "remaining": 824
+          "remaining": 823
         },
         {
           "prize": 10.0,
           "start": 41280,
-          "remaining": 4925
+          "remaining": 4917
         },
         {
           "prize": 5.0,
           "start": 127190,
-          "remaining": 16114
+          "remaining": 16106
         },
         {
           "prize": 2.0,
           "start": 329296,
-          "remaining": 44809
+          "remaining": 44780
         },
         {
           "prize": 1.0,
           "start": 391333,
-          "remaining": 62416
+          "remaining": 62355
         }
       ],
       "roi_remaining": 0.5351,
@@ -3388,27 +3388,27 @@
         {
           "prize": 200.0,
           "start": 19166,
-          "remaining": 9966
+          "remaining": 9960
         },
         {
           "prize": 100.0,
           "start": 87487,
-          "remaining": 45349
+          "remaining": 45339
         },
         {
           "prize": 50.0,
           "start": 176405,
-          "remaining": 91780
+          "remaining": 91756
         },
         {
           "prize": 40.0,
           "start": 176239,
-          "remaining": 91743
+          "remaining": 91714
         },
         {
           "prize": 30.0,
           "start": 296460,
-          "remaining": 154445
+          "remaining": 154408
         }
       ],
       "roi_remaining": 0.8105,
@@ -3455,35 +3455,35 @@
         {
           "prize": 200.0,
           "start": 2392,
-          "remaining": 524
+          "remaining": 523
         },
         {
           "prize": 100.0,
           "start": 11281,
-          "remaining": 2367
+          "remaining": 2364
         },
         {
           "prize": 50.0,
           "start": 219152,
-          "remaining": 45813
+          "remaining": 45721
         },
         {
           "prize": 20.0,
           "start": 142512,
-          "remaining": 30430
+          "remaining": 30367
         },
         {
           "prize": 15.0,
           "start": 212712,
-          "remaining": 45934
+          "remaining": 45850
         },
         {
           "prize": 10.0,
           "start": 330475,
-          "remaining": 72055
+          "remaining": 71921
         }
       ],
-      "roi_remaining": 0.7424,
+      "roi_remaining": 0.7425,
       "roi_original": 0.7502,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -3527,35 +3527,35 @@
         {
           "prize": 100.0,
           "start": 4643,
-          "remaining": 1023
+          "remaining": 1021
         },
         {
           "prize": 50.0,
           "start": 70503,
-          "remaining": 15275
+          "remaining": 15239
         },
         {
           "prize": 25.0,
           "start": 79589,
-          "remaining": 17655
+          "remaining": 17611
         },
         {
           "prize": 15.0,
           "start": 164453,
-          "remaining": 36703
+          "remaining": 36625
         },
         {
           "prize": 10.0,
           "start": 287240,
-          "remaining": 65305
+          "remaining": 65161
         },
         {
           "prize": 5.0,
           "start": 453796,
-          "remaining": 108231
+          "remaining": 108015
         }
       ],
-      "roi_remaining": 0.695,
+      "roi_remaining": 0.6951,
       "roi_original": 0.7208,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -3604,27 +3604,27 @@
         {
           "prize": 20.0,
           "start": 31605,
-          "remaining": 17431
+          "remaining": 17429
         },
         {
           "prize": 10.0,
           "start": 94815,
-          "remaining": 52842
+          "remaining": 52841
         },
         {
           "prize": 5.0,
           "start": 126420,
-          "remaining": 71283
+          "remaining": 71279
         },
         {
           "prize": 3.0,
           "start": 252840,
-          "remaining": 144706
+          "remaining": 144698
         },
         {
           "prize": 2.0,
           "start": 316050,
-          "remaining": 181833
+          "remaining": 181823
         }
       ],
       "roi_remaining": 0.638,
@@ -3666,40 +3666,40 @@
         {
           "prize": 500.0,
           "start": 4146,
-          "remaining": 566
+          "remaining": 565
         },
         {
           "prize": 250.0,
           "start": 4980,
-          "remaining": 686
+          "remaining": 685
         },
         {
           "prize": 150.0,
           "start": 4984,
-          "remaining": 697
+          "remaining": 693
         },
         {
           "prize": 50.0,
           "start": 112678,
-          "remaining": 15930
+          "remaining": 15886
         },
         {
           "prize": 40.0,
           "start": 206521,
-          "remaining": 28731
+          "remaining": 28652
         },
         {
           "prize": 30.0,
           "start": 192821,
-          "remaining": 27420
+          "remaining": 27345
         },
         {
           "prize": 20.0,
           "start": 196615,
-          "remaining": 28446
+          "remaining": 28370
         }
       ],
-      "roi_remaining": 0.769,
+      "roi_remaining": 0.7693,
       "roi_original": 0.7764,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -3748,22 +3748,22 @@
         {
           "prize": 50.0,
           "start": 196398,
-          "remaining": 57559
+          "remaining": 57553
         },
         {
           "prize": 20.0,
           "start": 143496,
-          "remaining": 43184
+          "remaining": 43182
         },
         {
           "prize": 15.0,
           "start": 196163,
-          "remaining": 59757
+          "remaining": 59749
         },
         {
           "prize": 10.0,
           "start": 336599,
-          "remaining": 103214
+          "remaining": 103209
         }
       ],
       "roi_remaining": 0.7336,
@@ -3800,22 +3800,22 @@
         {
           "prize": 10.0,
           "start": 36989,
-          "remaining": 9064
+          "remaining": 9063
         },
         {
           "prize": 5.0,
           "start": 108068,
-          "remaining": 28554
+          "remaining": 28547
         },
         {
           "prize": 2.0,
           "start": 296861,
-          "remaining": 90737
+          "remaining": 90713
         },
         {
           "prize": 1.0,
           "start": 333783,
-          "remaining": 104845
+          "remaining": 104825
         }
       ],
       "roi_remaining": 0.5563,
@@ -3857,32 +3857,32 @@
         {
           "prize": 50.0,
           "start": 1552,
-          "remaining": 239
+          "remaining": 238
         },
         {
           "prize": 20.0,
           "start": 7907,
-          "remaining": 1396
+          "remaining": 1395
         },
         {
           "prize": 10.0,
           "start": 41618,
-          "remaining": 7880
+          "remaining": 7866
         },
         {
           "prize": 5.0,
           "start": 119376,
-          "remaining": 22201
+          "remaining": 22143
         },
         {
           "prize": 2.0,
           "start": 332050,
-          "remaining": 75262
+          "remaining": 75112
         },
         {
           "prize": 1.0,
           "start": 403149,
-          "remaining": 92232
+          "remaining": 92045
         }
       ],
       "roi_remaining": 0.5455,
@@ -3919,32 +3919,32 @@
         {
           "prize": 400.0,
           "start": 5006,
-          "remaining": 3072
+          "remaining": 3070
         },
         {
           "prize": 200.0,
           "start": 26999,
-          "remaining": 16689
+          "remaining": 16681
         },
         {
           "prize": 100.0,
           "start": 97682,
-          "remaining": 60319
+          "remaining": 60298
         },
         {
           "prize": 50.0,
           "start": 176988,
-          "remaining": 109574
+          "remaining": 109541
         },
         {
           "prize": 40.0,
           "start": 173216,
-          "remaining": 107319
+          "remaining": 107292
         },
         {
           "prize": 30.0,
           "start": 310162,
-          "remaining": 191932
+          "remaining": 191872
         }
       ],
       "roi_remaining": 0.7961,
@@ -3991,7 +3991,7 @@
         {
           "prize": 40.0,
           "start": 221468,
-          "remaining": 96416
+          "remaining": 96414
         },
         {
           "prize": 15.0,
@@ -4001,7 +4001,7 @@
         {
           "prize": 10.0,
           "start": 537925,
-          "remaining": 237889
+          "remaining": 237885
         }
       ],
       "roi_remaining": 0.7489,
@@ -4058,22 +4058,22 @@
         {
           "prize": 25.0,
           "start": 121352,
-          "remaining": 6052
+          "remaining": 6050
         },
         {
           "prize": 15.0,
           "start": 145616,
-          "remaining": 7807
+          "remaining": 7805
         },
         {
           "prize": 10.0,
           "start": 267006,
-          "remaining": 15926
+          "remaining": 15920
         },
         {
           "prize": 5.0,
           "start": 424688,
-          "remaining": 30946
+          "remaining": 30940
         }
       ],
       "roi_remaining": 0.6307,
@@ -4125,7 +4125,7 @@
         {
           "prize": 75.0,
           "start": 8683,
-          "remaining": 2218
+          "remaining": 2217
         },
         {
           "prize": 50.0,
@@ -4135,27 +4135,27 @@
         {
           "prize": 30.0,
           "start": 64826,
-          "remaining": 16932
+          "remaining": 16931
         },
         {
           "prize": 20.0,
           "start": 74335,
-          "remaining": 19313
+          "remaining": 19311
         },
         {
           "prize": 15.0,
           "start": 119790,
-          "remaining": 31305
+          "remaining": 31302
         },
         {
           "prize": 10.0,
           "start": 358642,
-          "remaining": 93674
+          "remaining": 93670
         },
         {
           "prize": 5.0,
           "start": 474480,
-          "remaining": 125416
+          "remaining": 125407
         }
       ],
       "roi_remaining": 0.7189,
@@ -4202,7 +4202,7 @@
         {
           "prize": 50.0,
           "start": 196629,
-          "remaining": 50314
+          "remaining": 50313
         },
         {
           "prize": 20.0,
@@ -4346,17 +4346,17 @@
         {
           "prize": 15.0,
           "start": 164988,
-          "remaining": 4350
+          "remaining": 4349
         },
         {
           "prize": 10.0,
           "start": 302345,
-          "remaining": 10053
+          "remaining": 10051
         },
         {
           "prize": 5.0,
           "start": 481090,
-          "remaining": 21971
+          "remaining": 21961
         }
       ],
       "roi_remaining": 0.6284,
@@ -4418,20 +4418,20 @@
         {
           "prize": 5.0,
           "start": 126012,
-          "remaining": 8531
+          "remaining": 8530
         },
         {
           "prize": 3.0,
           "start": 252024,
-          "remaining": 19850
+          "remaining": 19847
         },
         {
           "prize": 2.0,
           "start": 315030,
-          "remaining": 26518
+          "remaining": 26507
         }
       ],
-      "roi_remaining": 0.5912,
+      "roi_remaining": 0.5913,
       "roi_original": 0.6415,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -4485,12 +4485,12 @@
         {
           "prize": 50.0,
           "start": 98364,
-          "remaining": 41904
+          "remaining": 41902
         },
         {
           "prize": 40.0,
           "start": 514289,
-          "remaining": 218585
+          "remaining": 218582
         }
       ],
       "roi_remaining": 0.7636,
@@ -4557,17 +4557,17 @@
         {
           "prize": 20.0,
           "start": 131785,
-          "remaining": 33504
+          "remaining": 33503
         },
         {
           "prize": 10.0,
           "start": 359719,
-          "remaining": 94201
+          "remaining": 94199
         },
         {
           "prize": 5.0,
           "start": 412305,
-          "remaining": 109172
+          "remaining": 109169
         }
       ],
       "roi_remaining": 0.7043,
@@ -4629,7 +4629,7 @@
         {
           "prize": 20.0,
           "start": 693999,
-          "remaining": 218549
+          "remaining": 218540
         }
       ],
       "roi_remaining": 0.7954,
@@ -4666,45 +4666,45 @@
         {
           "prize": 500.0,
           "start": 1185,
-          "remaining": 350
+          "remaining": 349
         },
         {
           "prize": 100.0,
           "start": 4152,
-          "remaining": 1215
+          "remaining": 1214
         },
         {
           "prize": 75.0,
           "start": 4641,
-          "remaining": 1335
+          "remaining": 1334
         },
         {
           "prize": 50.0,
           "start": 70811,
-          "remaining": 20449
+          "remaining": 20428
         },
         {
           "prize": 25.0,
           "start": 79202,
-          "remaining": 23115
+          "remaining": 23084
         },
         {
           "prize": 15.0,
           "start": 152532,
-          "remaining": 44229
+          "remaining": 44183
         },
         {
           "prize": 10.0,
           "start": 296779,
-          "remaining": 86613
+          "remaining": 86515
         },
         {
           "prize": 5.0,
           "start": 453708,
-          "remaining": 134626
+          "remaining": 134500
         }
       ],
-      "roi_remaining": 0.7148,
+      "roi_remaining": 0.7147,
       "roi_original": 0.7202,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -4728,7 +4728,7 @@
         {
           "prize": 100.0,
           "start": 108350,
-          "remaining": 2009
+          "remaining": 2008
         },
         {
           "prize": 50.0,
@@ -4795,12 +4795,12 @@
         {
           "prize": 20.0,
           "start": 108943,
-          "remaining": 35955
+          "remaining": 35954
         },
         {
           "prize": 10.0,
           "start": 798368,
-          "remaining": 267073
+          "remaining": 267067
         }
       ],
       "roi_remaining": 0.7296,
@@ -4852,7 +4852,7 @@
         {
           "prize": 15.0,
           "start": 102555,
-          "remaining": 33676
+          "remaining": 33675
         },
         {
           "prize": 5.0,
@@ -4862,7 +4862,7 @@
         {
           "prize": 3.0,
           "start": 328519,
-          "remaining": 110594
+          "remaining": 110593
         }
       ],
       "roi_remaining": 0.6887,
@@ -4934,7 +4934,7 @@
         {
           "prize": 5.0,
           "start": 450052,
-          "remaining": 123032
+          "remaining": 123031
         }
       ],
       "roi_remaining": 0.7349,
@@ -5006,15 +5006,15 @@
         {
           "prize": 3.0,
           "start": 238862,
-          "remaining": 51075
+          "remaining": 51072
         },
         {
           "prize": 2.0,
           "start": 325747,
-          "remaining": 71187
+          "remaining": 71183
         }
       ],
-      "roi_remaining": 0.608,
+      "roi_remaining": 0.6081,
       "roi_original": 0.6407,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -5073,7 +5073,7 @@
         {
           "prize": null,
           "start": 30248,
-          "remaining": 2005
+          "remaining": 2004
         },
         {
           "prize": 50.0,
@@ -5103,20 +5103,20 @@
         {
           "prize": null,
           "start": 106611,
-          "remaining": 7436
+          "remaining": 7435
         },
         {
           "prize": 10.0,
           "start": 164938,
-          "remaining": 12858
+          "remaining": 12857
         },
         {
           "prize": 5.0,
           "start": 429810,
-          "remaining": 38319
+          "remaining": 38317
         }
       ],
-      "roi_remaining": 0.5974,
+      "roi_remaining": 0.5975,
       "roi_original": 0.6352,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -5170,7 +5170,7 @@
         {
           "prize": 50.0,
           "start": 10531,
-          "remaining": 5423
+          "remaining": 5422
         },
         {
           "prize": 30.0,
@@ -5185,7 +5185,7 @@
         {
           "prize": 15.0,
           "start": 63060,
-          "remaining": 32403
+          "remaining": 32402
         },
         {
           "prize": 10.0,
@@ -5195,12 +5195,12 @@
         {
           "prize": 5.0,
           "start": 220658,
-          "remaining": 114116
+          "remaining": 114114
         },
         {
           "prize": 3.0,
           "start": 378360,
-          "remaining": 196910
+          "remaining": 196902
         }
       ],
       "roi_remaining": 0.6696,
@@ -5242,40 +5242,40 @@
         {
           "prize": 500.0,
           "start": 881,
-          "remaining": 235
+          "remaining": 234
         },
         {
           "prize": 200.0,
           "start": 1380,
-          "remaining": 349
+          "remaining": 348
         },
         {
           "prize": 100.0,
           "start": 6602,
-          "remaining": 1638
+          "remaining": 1636
         },
         {
           "prize": 50.0,
           "start": 142423,
-          "remaining": 35252
+          "remaining": 35178
         },
         {
           "prize": 20.0,
           "start": 103119,
-          "remaining": 26208
+          "remaining": 26135
         },
         {
           "prize": 15.0,
           "start": 113894,
-          "remaining": 29752
+          "remaining": 29677
         },
         {
           "prize": 10.0,
           "start": 227804,
-          "remaining": 59704
+          "remaining": 59559
         }
       ],
-      "roi_remaining": 0.7613,
+      "roi_remaining": 0.7616,
       "roi_original": 0.7495,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -5319,7 +5319,7 @@
         {
           "prize": 40.0,
           "start": 6141,
-          "remaining": 1228
+          "remaining": 1227
         },
         {
           "prize": 20.0,
@@ -5329,25 +5329,25 @@
         {
           "prize": 10.0,
           "start": 56353,
-          "remaining": 11363
+          "remaining": 11362
         },
         {
           "prize": 5.0,
           "start": 96018,
-          "remaining": 23664
+          "remaining": 23660
         },
         {
           "prize": 4.0,
           "start": 171346,
-          "remaining": 43776
+          "remaining": 43774
         },
         {
           "prize": 2.0,
           "start": 377158,
-          "remaining": 96187
+          "remaining": 96181
         }
       ],
-      "roi_remaining": 0.5841,
+      "roi_remaining": 0.584,
       "roi_original": 0.6199,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -5396,30 +5396,30 @@
         {
           "prize": 500.0,
           "start": 14581,
-          "remaining": 3139
+          "remaining": 3125
         },
         {
           "prize": 200.0,
           "start": 123400,
-          "remaining": 26093
+          "remaining": 26017
         },
         {
           "prize": 100.0,
           "start": 328426,
-          "remaining": 69959
+          "remaining": 69738
         },
         {
           "prize": 75.0,
           "start": 164213,
-          "remaining": 35130
+          "remaining": 35020
         },
         {
           "prize": 50.0,
           "start": 656852,
-          "remaining": 141027
+          "remaining": 140581
         }
       ],
-      "roi_remaining": 0.8422,
+      "roi_remaining": 0.8428,
       "roi_original": 0.788,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -5463,45 +5463,45 @@
         {
           "prize": 500.0,
           "start": 5022,
-          "remaining": 1662
+          "remaining": 1661
         },
         {
           "prize": 200.0,
           "start": 9703,
-          "remaining": 3238
+          "remaining": 3228
         },
         {
           "prize": 100.0,
           "start": 41194,
-          "remaining": 13687
+          "remaining": 13667
         },
         {
           "prize": 75.0,
           "start": 33626,
-          "remaining": 11285
+          "remaining": 11258
         },
         {
           "prize": 50.0,
           "start": 116181,
-          "remaining": 38796
+          "remaining": 38746
         },
         {
           "prize": 30.0,
           "start": 80979,
-          "remaining": 27065
+          "remaining": 27018
         },
         {
           "prize": 25.0,
           "start": 169693,
-          "remaining": 56768
+          "remaining": 56704
         },
         {
           "prize": 20.0,
           "start": 288343,
-          "remaining": 96101
+          "remaining": 95952
         }
       ],
-      "roi_remaining": 0.7613,
+      "roi_remaining": 0.7614,
       "roi_original": 0.7577,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -5560,17 +5560,17 @@
         {
           "prize": 15.0,
           "start": 136936,
-          "remaining": 18470
+          "remaining": 18469
         },
         {
           "prize": 10.0,
           "start": 308079,
-          "remaining": 42466
+          "remaining": 42465
         },
         {
           "prize": 5.0,
           "start": 479330,
-          "remaining": 72712
+          "remaining": 72710
         }
       ],
       "roi_remaining": 0.6877,
@@ -5632,17 +5632,17 @@
         {
           "prize": 5.0,
           "start": 126376,
-          "remaining": 11940
+          "remaining": 11939
         },
         {
           "prize": 4.0,
           "start": 189623,
-          "remaining": 17459
+          "remaining": 17453
         },
         {
           "prize": 2.0,
           "start": 347416,
-          "remaining": 38465
+          "remaining": 38461
         }
       ],
       "roi_remaining": 0.5405,
@@ -5716,7 +5716,7 @@
         {
           "prize": 100.0,
           "start": 140308,
-          "remaining": 105382
+          "remaining": 105381
         },
         {
           "prize": 50.0,
@@ -5726,12 +5726,12 @@
         {
           "prize": 40.0,
           "start": 293048,
-          "remaining": 220229
+          "remaining": 220226
         },
         {
           "prize": 30.0,
           "start": 442761,
-          "remaining": 333175
+          "remaining": 333174
         }
       ],
       "roi_remaining": 0.7873,
@@ -5825,32 +5825,32 @@
         {
           "prize": 500.0,
           "start": 15354,
-          "remaining": 7877
+          "remaining": 7872
         },
         {
           "prize": 200.0,
           "start": 58842,
-          "remaining": 30066
+          "remaining": 30058
         },
         {
           "prize": 100.0,
           "start": 152900,
-          "remaining": 78208
+          "remaining": 78168
         },
         {
           "prize": 50.0,
           "start": 285730,
-          "remaining": 146257
+          "remaining": 146202
         },
         {
           "prize": 40.0,
           "start": 281956,
-          "remaining": 144612
+          "remaining": 144546
         },
         {
           "prize": 30.0,
           "start": 420599,
-          "remaining": 215902
+          "remaining": 215825
         }
       ],
       "roi_remaining": 0.8409,
@@ -5887,22 +5887,22 @@
         {
           "prize": 50.0,
           "start": 8588,
-          "remaining": 712
+          "remaining": 711
         },
         {
           "prize": 30.0,
           "start": 76704,
-          "remaining": 5877
+          "remaining": 5872
         },
         {
           "prize": 9.0,
           "start": 251046,
-          "remaining": 21856
+          "remaining": 21826
         },
         {
           "prize": 3.0,
           "start": 493756,
-          "remaining": 54275
+          "remaining": 54217
         }
       ],
       "roi_remaining": 0.5858,
@@ -5944,20 +5944,20 @@
         {
           "prize": 200.0,
           "start": 19994,
-          "remaining": 8911
+          "remaining": 8909
         },
         {
           "prize": 150.0,
           "start": 214507,
-          "remaining": 95886
+          "remaining": 95872
         },
         {
           "prize": 100.0,
           "start": 1529297,
-          "remaining": 683268
+          "remaining": 683134
         }
       ],
-      "roi_remaining": 0.8002,
+      "roi_remaining": 0.8003,
       "roi_original": 0.7907,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
@@ -6041,7 +6041,7 @@
         {
           "prize": 3.0,
           "start": 504637,
-          "remaining": 32858
+          "remaining": 32857
         }
       ],
       "roi_remaining": 0.6577,
@@ -6083,7 +6083,7 @@
         {
           "prize": 100.0,
           "start": 171250,
-          "remaining": 108016
+          "remaining": 108013
         },
         {
           "prize": 50.0,
@@ -6207,25 +6207,25 @@
         {
           "prize": 100.0,
           "start": 136336,
-          "remaining": 71429
+          "remaining": 71410
         },
         {
           "prize": 50.0,
           "start": 374898,
-          "remaining": 196636
+          "remaining": 196580
         },
         {
           "prize": 25.0,
           "start": 204556,
-          "remaining": 107579
+          "remaining": 107538
         },
         {
           "prize": 20.0,
           "start": 409008,
-          "remaining": 215238
+          "remaining": 215176
         }
       ],
-      "roi_remaining": 0.7901,
+      "roi_remaining": 0.7902,
       "roi_original": 0.7788,
       "roi_method": "estimate: winners x overall odds",
       "link_type": "listing",
