@@ -1,258 +1,258 @@
 {
   "MI": {
-    "checked_at": "2026-12-24T16:34:13+00:00",
+    "checked_at": "2026-12-25T16:38:38+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:56:57+00:00",
     "count": 103
   },
   "NE": {
-    "checked_at": "2026-12-24T16:34:13+00:00",
+    "checked_at": "2026-12-25T16:38:39+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:57:08+00:00",
     "count": 27
   },
   "AR": {
-    "checked_at": "2026-12-24T16:34:05+00:00",
+    "checked_at": "2026-12-25T16:38:29+00:00",
     "status": "skipped",
     "tier": "C",
     "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
   },
   "AZ": {
-    "checked_at": "2026-12-24T16:34:05+00:00",
+    "checked_at": "2026-12-25T16:38:29+00:00",
     "status": "skipped",
     "tier": "C",
     "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
   },
   "CA": {
-    "checked_at": "2026-12-24T16:34:05+00:00",
+    "checked_at": "2026-12-25T16:38:29+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:35:11+00:00",
     "count": 54
   },
   "CO": {
-    "checked_at": "2026-12-24T16:34:05+00:00",
+    "checked_at": "2026-12-25T16:38:29+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:35:14+00:00",
     "count": 85
   },
   "CT": {
-    "checked_at": "2026-12-24T16:34:05+00:00",
+    "checked_at": "2026-12-25T16:38:29+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:35:42+00:00",
     "count": 84
   },
   "DC": {
-    "checked_at": "2026-12-24T16:34:05+00:00",
+    "checked_at": "2026-12-25T16:38:29+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:36:22+00:00",
     "count": 257
   },
   "DE": {
-    "checked_at": "2026-12-24T16:34:05+00:00",
+    "checked_at": "2026-12-25T16:38:30+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:36:31+00:00",
     "count": 37
   },
   "FL": {
-    "checked_at": "2026-12-24T16:34:05+00:00",
+    "checked_at": "2026-12-25T16:38:30+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:36:57+00:00",
     "count": 78
   },
   "GA": {
-    "checked_at": "2026-12-24T16:34:06+00:00",
+    "checked_at": "2026-12-25T16:38:30+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:39:06+00:00",
     "count": 140
   },
   "IA": {
-    "checked_at": "2026-12-24T16:34:06+00:00",
+    "checked_at": "2026-12-25T16:38:30+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:39:09+00:00",
     "count": 53
   },
   "ID": {
-    "checked_at": "2026-12-24T16:34:06+00:00",
+    "checked_at": "2026-12-25T16:38:31+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:39:11+00:00",
     "count": 36
   },
   "IL": {
-    "checked_at": "2026-12-24T16:34:06+00:00",
+    "checked_at": "2026-12-25T16:38:31+00:00",
     "status": "skipped",
     "tier": "C",
     "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
   },
   "IN": {
-    "checked_at": "2026-12-24T16:34:06+00:00",
+    "checked_at": "2026-12-25T16:38:31+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:39:18+00:00",
     "count": 82
   },
   "KS": {
-    "checked_at": "2026-12-24T16:34:06+00:00",
+    "checked_at": "2026-12-25T16:38:31+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:53:31+00:00",
     "count": 109
   },
   "KY": {
-    "checked_at": "2026-12-24T16:34:06+00:00",
+    "checked_at": "2026-12-25T16:38:31+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:53:35+00:00",
     "count": 87
   },
   "LA": {
-    "checked_at": "2026-12-24T16:34:07+00:00",
+    "checked_at": "2026-12-25T16:38:32+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:56:29+00:00",
     "count": 31
   },
   "MA": {
-    "checked_at": "2026-12-24T16:34:07+00:00",
+    "checked_at": "2026-12-25T16:38:32+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)"
   },
   "MD": {
-    "checked_at": "2026-12-24T16:34:07+00:00",
+    "checked_at": "2026-12-25T16:38:32+00:00",
     "status": "ok",
     "tier": "A",
     "count": 93,
-    "last_success": "2026-12-24T16:34:13+00:00",
+    "last_success": "2026-12-25T16:38:38+00:00",
     "direct_links": 0
   },
   "MN": {
-    "checked_at": "2026-12-24T16:34:13+00:00",
+    "checked_at": "2026-12-25T16:38:38+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)"
   },
   "MO": {
-    "checked_at": "2026-12-24T16:34:13+00:00",
+    "checked_at": "2026-12-25T16:38:39+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:57:03+00:00",
     "count": 73
   },
   "MS": {
-    "checked_at": "2026-12-24T16:34:13+00:00",
+    "checked_at": "2026-12-25T16:38:39+00:00",
     "status": "skipped",
     "tier": "C",
     "note": "WAF state \u2014 use `pipeline.py local` from your PC; old data kept"
   },
   "NC": {
-    "checked_at": "2026-12-24T16:34:13+00:00",
+    "checked_at": "2026-12-25T16:38:39+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:57:05+00:00",
     "count": 71
   },
   "NH": {
-    "checked_at": "2026-12-24T16:34:14+00:00",
+    "checked_at": "2026-12-25T16:38:39+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:57:17+00:00",
     "count": 88
   },
   "NJ": {
-    "checked_at": "2026-12-24T16:34:14+00:00",
+    "checked_at": "2026-12-25T16:38:40+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:57:26+00:00",
     "count": 71
   },
   "NM": {
-    "checked_at": "2026-12-24T16:34:14+00:00",
+    "checked_at": "2026-12-25T16:38:40+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:57:29+00:00",
     "count": 60
   },
   "NY": {
-    "checked_at": "2026-12-24T16:34:14+00:00",
+    "checked_at": "2026-12-25T16:38:40+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T19:57:55+00:00",
     "count": 45
   },
   "OH": {
-    "checked_at": "2026-12-24T16:34:14+00:00",
+    "checked_at": "2026-12-25T16:38:40+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T20:19:05+00:00",
     "count": 159
   },
   "OK": {
-    "checked_at": "2026-12-24T16:34:14+00:00",
+    "checked_at": "2026-12-25T16:38:40+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T20:19:16+00:00",
     "count": 4
   },
   "PA": {
-    "checked_at": "2026-12-24T16:34:15+00:00",
+    "checked_at": "2026-12-25T16:38:41+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-14T01:52:21+00:00",
     "count": 68
   },
   "RI": {
-    "checked_at": "2026-12-24T16:34:15+00:00",
+    "checked_at": "2026-12-25T16:38:41+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T20:19:30+00:00",
     "count": 48
   },
   "SC": {
-    "checked_at": "2026-12-24T16:34:15+00:00",
+    "checked_at": "2026-12-25T16:38:41+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T20:19:33+00:00",
     "count": 39
   },
   "SD": {
-    "checked_at": "2026-12-24T16:34:15+00:00",
+    "checked_at": "2026-12-25T16:38:41+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T20:19:42+00:00",
     "count": 6
   },
   "TX": {
-    "checked_at": "2026-12-24T16:34:15+00:00",
+    "checked_at": "2026-12-25T16:38:41+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T20:26:27+00:00",
     "count": 79
   },
   "VA": {
-    "checked_at": "2026-12-24T16:34:15+00:00",
+    "checked_at": "2026-12-25T16:38:42+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T20:38:50+00:00",
     "count": 92
   },
   "WA": {
-    "checked_at": "2026-12-24T16:34:16+00:00",
+    "checked_at": "2026-12-25T16:38:42+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T20:40:08+00:00",
     "count": 61
   },
   "WV": {
-    "checked_at": "2026-12-24T16:34:16+00:00",
+    "checked_at": "2026-12-25T16:38:42+00:00",
     "status": "error",
     "note": "RuntimeError: 0 games (no debug info)",
     "last_success": "2026-12-16T20:41:04+00:00",
